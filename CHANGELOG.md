@@ -1,0 +1,46 @@
+# Changelog
+
+## 2.3
+
+I tidied up all the settings. It took longer than falling asleep.
+
+- **Which apps to quit.** Everybody except the chosen ones, or only the chosen ones. Guests can now be sent home selectively.
+- **The menu in the menu bar has grown up.** New blocks, an icon and a theme of its own, and under every button the time the Mac will be asleep by.
+- **The Fairy Tale theme.** A forest at night, fireflies and a castle. No princess: she has set the timer and is asleep.
+- **Buttons in order.** Minutes on top, hours below. No more maths at bedtime.
+- **Opens together with the Mac.** So that nobody forgets to go to bed. It can be turned off, no hard feelings.
+
+## 2.2
+
+I drank so much coffee that I stopped sleeping. It seemed fair to teach the Mac the same trick.
+
+- **Caffeine.** Not sleepy? Press it and the Mac stays up: for an hour, or until the coffee runs out.
+- **One sleep screen instead of two.** Two ways to go to bed only kept people from going to bed.
+- **A menu in the menu bar.** Falling asleep now takes one click. I timed it.
+- **Build that menu yourself.** I could not decide what you need most, so I left it to you.
+- **The Aurora theme.** The real northern lights are far from me, so I drew some.
+- **Orange instead of yellow.** The old one looked as if it had not slept either.
+
+## 2.1
+
+The window was hiding behind the Dock. I found it and we had a talk.
+
+- **The window remembers its place.** It opens where you left it.
+- **The app does not leave.** Close the window and it waits in the menu bar. Loyal.
+- **Settings in a window of their own.** They were cramped. Now they have their own room.
+- **Updates inside the app.** No need to go and get them: they come by themselves.
+
+## 2.0
+
+Just putting the Mac to sleep was not enough. Now it gets ready for bed better than I do.
+
+- **Seven things before bed.** Pause, sound, apps, Wi-Fi, Bluetooth, screen lock and sleep itself. Brushing your teeth is still up to you.
+- **Everything is back in the morning.** Wi-Fi, Bluetooth and sound return as if nothing had happened.
+- **Sleep on a low battery.** The Mac dozes off by itself instead of falling face down on the keyboard.
+- **40 languages.** I do not speak all of them. The app does.
+
+## 1.0
+
+I fell asleep to a film, and the Mac finished it without me. And the next one too.
+
+- **Sleep timer.** Pauses the film, locks the screen and puts the Mac to sleep. No more spoilers.

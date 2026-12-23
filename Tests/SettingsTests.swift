@@ -1,0 +1,120 @@
+// Night Off. © 2026 Karat. All rights reserved. See LICENSE.md.
+
+import Foundation
+
+@MainActor func settingsTests() async {
+    let name = "com.ab.nightoff.tests.\(getpid())"
+    let defaults = UserDefaults(suiteName: name)!
+    defer { defaults.removePersistentDomain(forName: name) }
+
+    await test("out of the box") {
+        let s = Settings(defaults: defaults)
+        equal(s.theme, .nightOff); expect(!s.followsSystem); equal(s.dayTheme, .light); equal(s.nightTheme, .dark)
+        equal(s.language, .system); equal(s.icon, .night); equal(s.warning, 60)
+        equal(s.actions, .standard); equal(s.actions.order, [.sleep, .lock, .pause, .mute, .wifi, .bluetooth, .quitApps]); equal(s.selection, [.sleep, .lock, .pause])
+        expect(s.restoresAfterWake); expect(!s.sleepsOnLowBattery); equal(s.lowBatteryLevel, 10)
+        equal(s.buttons, [300, 900, 1800, 3600, 7200, 10_800], "minutes in the first row, hours in the second")
+        equal(s.caffeineButtons, [1800, 3600, 7200, 14_400, 28_800]); equal(s.caffeineTime, 3600)
+        expect(s.keepsDisplayOn && !s.staysAwakeShut)
+        equal(s.panel, PanelLayout()); equal(s.ownTime, 2700); equal(s.ownClock, 23 * 60)
+        expect(s.showsInMenuBar && s.showsCaffeineTime); equal(s.menuBarSign, .logo); equal(s.menuBarTime, .words)
+        equal(s.quitRule, QuitRule()); expect(!s.hasSetLoginItem)
+        expect(s.clock.isLive && s.target(now: Date()) == nil, "nothing to start yet")
+    }
+    await test("every choice is remembered") {
+        let s = Settings(defaults: defaults)
+        s.ownTime = 5400; s.warning = 0; s.language = .es419; s.theme = .aurora; s.icon = .aurora
+        s.followsSystem = true; s.dayTheme = .nightOff; s.nightTheme = .aurora
+        s.setDefault(.lock, false); s.setDefault(.wifi, true); s.restoresAfterWake = false; s.sleepsOnLowBattery = true; s.lowBatteryLevel = 25
+        s.lowBatteryHasWorked = true
+        s.setButtons([60, 5]); s.setCaffeineButtons([600, 60]); s.caffeineTime = 60; s.keepsDisplayOn = false; s.staysAwakeShut = true
+        s.panel.choose(.quick); s.panel.setTimes([1200], for: .sleepIn); s.ownClock = 95
+        s.showsInMenuBar = false; s.menuBarSign = .zzz; s.menuBarTime = .digits; s.showsCaffeineTime = false; s.hasSetLoginItem = true
+        s.quitRule.choose(ChosenApp(id: "com.apple.Safari", name: "Safari"), true)
+        let again = Settings(defaults: defaults)
+        equal(again.ownTime, 5400); equal(again.warning, 0); equal(again.language, .es419)
+        equal(again.theme, .aurora); equal(again.icon, .aurora); equal(again.selection, [.sleep, .pause, .wifi])
+        expect(again.followsSystem); equal(again.dayTheme, .nightOff); equal(again.nightTheme, .aurora)
+        expect(!again.restoresAfterWake); expect(again.sleepsOnLowBattery); equal(again.lowBatteryLevel, 25); expect(again.lowBatteryHasWorked)
+        equal(again.buttons, [60, 5]); equal(again.caffeineButtons, [600, 60]); equal(again.caffeineTime, 60)
+        expect(!again.keepsDisplayOn && again.staysAwakeShut)
+        equal(again.panel, s.panel); equal(again.ownClock, 95)
+        expect(!again.showsInMenuBar && !again.showsCaffeineTime && again.hasSetLoginItem); equal(again.menuBarSign, .zzz); equal(again.menuBarTime, .digits)
+        equal(again.quitRule, s.quitRule)
+        defaults.removePersistentDomain(forName: name)
+    }
+    await test("the theme goes along with macOS only when it is asked to") {
+        let s = Settings(defaults: defaults)
+        for isDark in [false, true] { s.isSystemDark = isDark; equal(s.shownTheme, .nightOff) }
+        s.followsSystem = true
+        equal(s.shownTheme, .dark)
+        s.isSystemDark = false
+        equal(s.shownTheme, .light)
+        s.dayTheme = .aurora
+        equal(s.shownTheme, .aurora); equal(s.theme, .nightOff, "the usual one is kept")
+        defaults.removePersistentDomain(forName: name)
+    }
+    await test("the buttons: no zeros, no repetitions, not too many, the order is kept") {
+        equal(QuickButtons.clean([0, 900, 60, 900, -5, 86_400, 1], limit: 6), [900, 60, 1])
+        equal(QuickButtons.clean([1, 2, 3, 4, 5, 6, 7, 8], limit: 6), [1, 2, 3, 4, 5, 6])
+        equal(QuickButtons.rows([1, 2, 3, 4]), [[1, 2, 3], [4]])
+        equal(QuickButtons.rows([]), [])
+        let s = Settings(defaults: defaults)
+        s.setCaffeineButtons([1, 2, 3, 4, 5, 6])
+        equal(s.caffeineButtons, [1, 2, 3, 4, 5], "\"No limit\" is the sixth")
+        defaults.removePersistentDomain(forName: name)
+    }
+    await test("the chosen time of Caffeine is always one of its buttons") {
+        let s = Settings(defaults: defaults)
+        s.setCaffeineButtons([600, 1200])
+        equal(s.caffeineTime, 600, "one hour is gone")
+        s.caffeineTime = 0
+        s.setCaffeineButtons([])
+        equal(s.caffeineTime, 0, "\"No limit\" is always there")
+        defaults.removePersistentDomain(forName: name)
+    }
+    await test("zero is not remembered") {
+        let s = Settings(defaults: defaults)
+        s.ownTime = 0
+        equal(Settings(defaults: defaults).ownTime, 2700)
+        defaults.removePersistentDomain(forName: name)
+    }
+    await test("no buttons for sleep and lock: nothing to restore after") {
+        let s = Settings(defaults: defaults)
+        expect(s.canRestoreAfterWake)
+        s.remove(.sleep)
+        expect(s.canRestoreAfterWake)
+        s.remove(.lock)
+        expect(!s.canRestoreAfterWake)
+        defaults.removePersistentDomain(forName: name)
+    }
+    await test("sysadminctl answers") {
+        equal(ScreenLock.parse("2026-12-22 sysadminctl[1:2] screenLock delay is immediate"), .immediately)
+        equal(ScreenLock.parse("screenLock delay is 300 seconds"), .delayed)
+        equal(ScreenLock.parse("screenLock is off"), .off)
+        equal(ScreenLock.parse(""), .unknown)
+    }
+    await test("Finder and Night Off are never asked to quit") {
+        let list = RunningPrograms.toQuit(QuitRule())
+        expect(!list.contains { $0.pid == getpid() })
+        expect(!list.contains { $0.name == "Finder" })
+        guard let one = list.first(where: { !$0.id.isEmpty }) else { return }
+        var rule = QuitRule()
+        rule.choose(ChosenApp(id: one.id, name: one.name), true)
+        expect(!RunningPrograms.toQuit(rule).contains { $0.id == one.id }, "it is to stay open")
+        rule.mode = .only
+        equal(RunningPrograms.toQuit(rule), [], "nothing is chosen in this mode")
+        rule.choose(ChosenApp(id: one.id, name: one.name), true)
+        equal(Set(RunningPrograms.toQuit(rule).map(\.id)), [one.id])
+    }
+    await test("Tandem Sound only passes the sound on: it does not count as playing") {
+        expect(!AudioActivity.soundingApps().contains { $0.name.contains("Tandem") })
+        expect(AudioActivity.isBystander("com.ab.tandemsound"))
+        expect(!AudioActivity.isBystander("com.ab.nightoff"))
+        expect(!AudioActivity.isBystander("com.google.Chrome.helper"))
+    }
+    await test("a sound of a notification does not count as playing") {
+        expect(AudioActivity.isBystander("com.apple.systemsoundserverd"))
+        expect(!AudioActivity.isBystander("com.apple.Music"))
+    }
+}

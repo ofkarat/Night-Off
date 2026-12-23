@@ -1,0 +1,251 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSBluetoothAlwaysUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off turns Bluetooth off when the time is up and back on after the Mac wakes up."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off вимикає Bluetooth, коли мине час, і вмикає його знову після пробудження Mac."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off отключает Bluetooth, когда выйдет время, и включает его снова после пробуждения Мака."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off deaktiviert Bluetooth, wenn die Zeit abgelaufen ist, und aktiviert es nach dem Ruhezustand des Mac wieder."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off désactive le Bluetooth une fois le temps écoulé et le réactive lorsque le Mac sort de veille."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off desactiva Bluetooth cuando termina el tiempo y vuelve a activarlo cuando el Mac sale del reposo."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off desactiva Bluetooth cuando termina el tiempo y vuelve a activarlo cuando la Mac sale del reposo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off disattiva il Bluetooth allo scadere del tempo e lo riattiva quando il Mac esce dallo standby."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Night Off desativa o Bluetooth quando o tempo termina e o ativa novamente depois que o Mac desperta."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Night Off desativa o Bluetooth quando o tempo termina e volta a ativá‑lo depois de o Mac ser reativado."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off schakelt Bluetooth uit als de tijd om is en schakelt het weer in als de Mac uit de sluimerstand komt."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off wyłącza Bluetooth, gdy czas minie, i włącza go ponownie po obudzeniu Maca."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off po vypršení času vypne Bluetooth a po probuzení Macu ho znovu zapne."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off po uplynutí času vypne Bluetooth a po zobudení Macu ho znova zapne."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off izklopi Bluetooth, ko se čas izteče, in ga znova vklopi, ko se Mac zbudi."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off isključuje Bluetooth kad vrijeme istekne i ponovno ga uključuje nakon buđenja Maca."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Night Off az idő lejártakor kikapcsolja a Bluetootht, majd a Mac ébredése után újra bekapcsolja."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off dezactivează Bluetooth când expiră timpul și îl reactivează după trezirea Mac‑ului."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off изключва Bluetooth, когато времето изтече, и го включва отново след събуждането на Mac."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Night Off απενεργοποιεί το Bluetooth όταν λήξει ο χρόνος και το ενεργοποιεί ξανά μετά την αφύπνιση του Mac."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off, süre dolduğunda Bluetooth’u kapatır ve Mac uyandıktan sonra yeniden açar."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off stänger av Bluetooth när tiden är ute och slår på det igen när Mac-datorn har vaknat."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off slår Bluetooth fra, når tiden udløber, og til igen, når din Mac er vågnet."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off slår av Bluetooth når tiden er ute, og slår det på igjen når Macen har våknet."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off laittaa Bluetoothin pois päältä, kun aika päättyy, ja takaisin päälle, kun Mac on herännyt."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off lülitab Bluetoothi välja, kui aeg saab läbi, ja uuesti sisse, kui Mac on ärganud."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off izslēdz Bluetooth, kad laiks ir beidzies, un atkal ieslēdz to pēc Mac pamošanās."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„Night Off“ išjungia „Bluetooth“, kai laikas baigiasi, ir vėl jį įjungia „Mac“ kompiuteriui pabudus."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El Night Off desactiva el Bluetooth quan s’acaba el temps i el torna a activar quan el Mac surt del repòs."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Offは、時間になるとBluetoothをオフにし、Macのスリープ解除後に再びオンにします。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off는 시간이 되면 Bluetooth를 끄고, Mac이 깨어난 후 다시 켭니다."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "时间一到，Night Off会关闭蓝牙，并在Mac唤醒后重新打开。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "時間一到，Night Off會關閉藍牙，並在Mac喚醒後重新開啟。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off tắt Bluetooth khi hết giờ và bật lại sau khi Mac thức dậy."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off จะปิดบลูทูธเมื่อครบเวลา และเปิดอีกครั้งหลังจากเครื่อง Mac ตื่น"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off mematikan Bluetooth saat waktu habis dan menyalakannya kembali setelah Mac bangun."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off menyahaktifkan Bluetooth apabila masa tamat dan mengaktifkannya semula selepas Mac bangun."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off समय पूरा होने पर Bluetooth बंद करता है और Mac के सक्रिय होने पर उसे फिर से चालू करता है।"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يوقف Night Off تشغيل Bluetooth عند انتهاء الوقت، ويعيد تشغيله بعد خروج Mac من الإسبات."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Off מכבה את ה-Bluetooth בתום הזמן ומפעיל אותו שוב אחרי שה-Mac מתעורר."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
