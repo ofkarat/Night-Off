@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.4
+
+There was only one way to say good night to the app. Now there are three.
+
+- **The red button is up to you.** The app goes up into the menu bar, stays in the Dock or leaves for good. In the first two cases it is not asleep, it is only pretending.
+- **Settings that do not crumple.** Their window could be squeezed like a pillow. Now it stops while every button still fits.
+- **Updates without the lecture.** Their window used to read out the whole page from GitHub, instructions included. Now it only tells you what is new.
+
 ## 2.3
 
 I tidied up all the settings. It took longer than falling asleep.

@@ -232,6 +232,27 @@ struct WordButtonStyle: ButtonStyle {
     }
 }
 
+/// A whole row that can be pressed: it lights up under the pointer.
+struct RowButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View { Face(configuration: configuration) }
+
+    private struct Face: View {
+        let configuration: Configuration
+        @Environment(\.palette) private var palette
+        @Environment(\.isFocused) private var isFocused
+        @UIState private var isHovered = false
+
+        var body: some View {
+            let shape = RoundedRectangle(cornerRadius: 9, style: .continuous)
+            configuration.label
+                .background { if isHovered || configuration.isPressed { shape.fill((configuration.isPressed ? palette.buttonPressed : palette.button).color).padding(.vertical, 3).padding(.horizontal, -4) } }
+                .focusRing(shape, isFocused)
+                .contentShape(shape)
+                .onHover { isHovered = $0 }
+        }
+    }
+}
+
 // MARK: - Switches
 
 /// Two or more choices side by side: "Sleep | Caffeine".

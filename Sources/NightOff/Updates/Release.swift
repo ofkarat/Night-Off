@@ -36,16 +36,10 @@ struct Release: Codable, Equatable {
     }
 
     var version: Version
-    /// The description of the release, as plain lines.
-    var notes: [String]
+    /// The description of the release, in Markdown.
+    var text: String
     /// Nil: there is no disk image in it that could be checked.
     var file: File?
-
-    init(version: Version, notes: [String], file: File?) {
-        self.version = version
-        self.notes = notes
-        self.file = file
-    }
 
     /// The answer of https://api.github.com/repos/<owner>/<name>/releases/latest.
     init?(answer: Data) {
@@ -57,7 +51,7 @@ struct Release: Codable, Equatable {
         }
         guard let answer = try? JSONDecoder().decode(Answer.self, from: answer), let version = Version(answer.tag_name) else { return nil }
         self.version = version
-        notes = Self.lines(answer.body ?? "")
+        text = String((answer.body ?? "").prefix(4000))
         let images = answer.assets.filter { $0.name.lowercased().hasSuffix(".dmg") }
         let image = images.first { $0.name.contains(version.text) } ?? images.first
         if let image, let digest = image.digest?.lowercased(), digest.hasPrefix("sha256:"), digest.count == 71 {
@@ -65,12 +59,41 @@ struct Release: Codable, Equatable {
         }
     }
 
+    // MARK: The description
+
     static let point = "• "
+    /// The headings of the news; the version may come after them.
+    private static let titles = ["en": "what's new", "ru": "что нового", "uk": "що нового"]
+
+    /// The whole description, as plain lines.
+    var notes: [String] { Self.lines(text) }
+
+    /// Only what is new, in the given language or in English. A description without such a part is shown as a whole.
+    func news(in language: String) -> [String] {
+        for title in [Self.titles[language], Self.titles["en"]].compactMap({ $0 }) {
+            let news = part(under: title)
+            if !news.isEmpty { return news }
+        }
+        return notes
+    }
+
+    /// From a heading to the next one.
+    private func part(under title: String) -> [String] {
+        let all = text.split(whereSeparator: \.isNewline)
+        guard let start = all.firstIndex(where: { line in
+            guard Self.isHeading(line), let words = Self.lines(String(line)).first else { return false }
+            let plain = words.lowercased().replacingOccurrences(of: "[’‘ʼ`´]", with: "'", options: .regularExpression)
+            return plain.hasPrefix(title) && plain.dropFirst(title.count).first?.isLetter != true
+        }) else { return [] }
+        return Self.lines(all[(start + 1)...].prefix { !Self.isHeading($0) }.joined(separator: "\n"))
+    }
+
+    private static func isHeading(_ line: Substring) -> Bool { line.range(of: "^ {0,3}#{1,6}\\s", options: .regularExpression) != nil }
 
     /// Markdown without its marks; the points of a list begin with "point".
-    static func lines(_ markdown: String) -> [String] {
+    private static func lines(_ markdown: String) -> [String] {
         let options = AttributedString.MarkdownParsingOptions(interpretedSyntax: .inlineOnlyPreservingWhitespace)
-        return markdown.prefix(4000).split(whereSeparator: \.isNewline).compactMap { raw in
+        return markdown.split(whereSeparator: \.isNewline).compactMap { raw in
             var line = raw.trimmingCharacters(in: .whitespaces)
             var mark = ""
             if line.hasPrefix("#") {

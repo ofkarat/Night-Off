@@ -3,28 +3,29 @@
 import AppKit
 import SwiftUI
 
-/// The small plate shown before sleep. It floats above full-screen video in any program and on any desktop,
-/// never takes the keyboard focus and makes no sound: the user may already be asleep.
+/// A small plate in the corner of the screen: the warning before sleep, and where the app has gone. It floats above
+/// full-screen video in any program and on any desktop, never takes the keyboard focus and makes no sound: the user may already be asleep.
 @MainActor
-final class WarningPanelController {
-    private let timer: SleepTimer
+final class PlateController<Content: View> {
     private let settings: Settings
-    private let charge: () -> Int
+    private let content: () -> Content
     /// One per display: the film may be on any of them.
     private(set) var panels: [NSPanel] = []
     private var observer: NSObjectProtocol?
+    private let end = OneShot()
 
-    init(timer: SleepTimer, settings: Settings, charge: @escaping () -> Int = { 0 }) {
-        self.timer = timer
+    init(settings: Settings, content: @escaping () -> Content) {
         self.settings = settings
-        self.charge = charge
+        self.content = content
     }
 
     var isShown: Bool { !panels.isEmpty }
 
-    func show() {
+    /// "seconds": the plate leaves by itself.
+    func show(for seconds: TimeInterval? = nil) {
         guard panels.isEmpty else { return }
         place(fading: true)
+        if let seconds { end.set(after: seconds, leeway: 0.5) { [weak self] in self?.hide() } }
         // A display may be connected or taken away while the plate is on.
         observer = NotificationCenter.default.addObserver(forName: NSApplication.didChangeScreenParametersNotification, object: nil, queue: .main) { [weak self] _ in
             MainActor.assumeIsolated {
@@ -36,17 +37,18 @@ final class WarningPanelController {
         }
     }
 
-    func hide() {
+    func hide(fading: Bool = true) {
+        end.cancel()
         if let observer { NotificationCenter.default.removeObserver(observer) }
         observer = nil
         let old = panels
         panels = []
-        for panel in old { fade(panel, to: 0) { panel.orderOut(nil) } }
+        for panel in old { if fading { fade(panel, to: 0) { panel.orderOut(nil) } } else { panel.orderOut(nil) } }
     }
 
     private func place(fading: Bool) {
         for screen in NSScreen.screens {
-            let panel = Self.makePanel(timer: timer, settings: settings, charge: charge())
+            let panel = makePanel()
             let area = screen.visibleFrame
             let x = Loc.isRightToLeft ? area.minX + 24 : area.maxX - panel.frame.width - 24
             panel.setFrameOrigin(NSPoint(x: x, y: area.maxY - panel.frame.height - 24))
@@ -70,7 +72,7 @@ final class WarningPanelController {
         } completionHandler: { done?() }
     }
 
-    static func makePanel(timer: SleepTimer, settings: Settings, charge: Int = 0) -> NSPanel {
+    private func makePanel() -> NSPanel {
         let panel = QuietPanel(contentRect: .zero, styleMask: [.borderless, .nonactivatingPanel], backing: .buffered, defer: false)
         panel.collectionBehavior = [.canJoinAllSpaces, .fullScreenAuxiliary, .stationary, .ignoresCycle]
         panel.isFloatingPanel = true
@@ -85,9 +87,9 @@ final class WarningPanelController {
         panel.animationBehavior = .none
         panel.isMovableByWindowBackground = true
         panel.title = "Night Off"
-        let content = FirstClickHostingView(rootView: Themed(settings: settings) { WarningView(timer: timer, settings: settings, charge: charge) })
-        panel.contentView = content
-        panel.setContentSize(content.fittingSize)
+        let view = FirstClickHostingView(rootView: Themed(settings: settings, content: content))
+        panel.contentView = view
+        panel.setContentSize(view.fittingSize)
         return panel
     }
 }
@@ -102,19 +104,36 @@ private final class FirstClickHostingView<Content: View>: NSHostingView<Content>
     override func acceptsFirstMouse(for event: NSEvent?) -> Bool { true }
 }
 
+/// The color and the shape of all plates.
+private struct PlateFace: ViewModifier {
+    @Environment(\.palette) private var palette
+
+    func body(content: Content) -> some View {
+        let shape = RoundedRectangle(cornerRadius: 20, style: .continuous)
+        content
+            .padding(16)
+            .background(palette.panel.color, in: shape)
+            .overlay(shape.strokeBorder(palette.line.color, lineWidth: 1))
+    }
+}
+
+/// The moon at the beginning of a plate.
+private struct PlateSign: View {
+    @Environment(\.palette) private var palette
+    var body: some View { Image(nsImage: AppImages.moon(height: 19)).foregroundStyle(palette.accent.color).accessibilityHidden(true) }
+}
+
+/// Before sleep: how much time is left, and the way to stay awake.
 struct WarningView: View {
     let timer: SleepTimer
     let settings: Settings
-    let charge: Int
+    var charge = 0
     @Environment(\.palette) private var palette
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 20, style: .continuous)
         VStack(alignment: .leading, spacing: 12) {
             HStack(spacing: 10) {
-                Image(nsImage: AppImages.moon(height: 19))
-                    .foregroundStyle(palette.accent.color)
-                    .accessibilityHidden(true)
+                PlateSign()
                 // The widest digits keep the place, so that the plate does not change its size.
                 Text(verbatim: line(width))
                     .font(.system(size: 14, weight: .medium))
@@ -138,11 +157,9 @@ struct WarningView: View {
             }
             .buttonStyle(ChipButtonStyle(height: 32))
         }
-        .padding(16)
-        .frame(minWidth: 280)
+        .frame(minWidth: 248)
+        .modifier(PlateFace())
         .fixedSize()
-        .background(palette.panel.color, in: shape)
-        .overlay(shape.strokeBorder(palette.line.color, lineWidth: 1))
     }
 
     private var width: String { timer.secondsLeft >= 600 ? "00:00" : "0:00" }
@@ -153,6 +170,32 @@ struct WarningView: View {
         case .battery: return L("Charge %1$@. The Mac will fall asleep in %2$@", Fmt.percent(charge), time)
         case .user: return settings.selection.contains(.sleep) ? L("The Mac will fall asleep in %@", time) : L("Goes off in %@", time)
         }
+    }
+}
+
+/// The icon has left the Dock for the first time: nobody should think that the app is gone. A click opens the settings.
+struct NoticeView: View {
+    let open: () -> Void
+    @Environment(\.palette) private var palette
+
+    var body: some View {
+        Button(action: open) {
+            HStack(alignment: .top, spacing: 10) {
+                PlateSign()
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(verbatim: L("I am up here, in the menu bar")).font(.system(size: 14, weight: .medium))
+                    Text(verbatim: L("The icon has left the Dock so as not to be in the way. You can choose otherwise: General, the red button."))
+                        .font(.system(size: 12.5))
+                        .foregroundStyle(palette.secondary.color)
+                }
+                .multilineTextAlignment(.leading)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .frame(width: 290)
+            .modifier(PlateFace())
+        }
+        .buttonStyle(.plain)
     }
 }
 

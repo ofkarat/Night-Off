@@ -24,6 +24,19 @@ struct VersionNews: Identifiable {
     var story: Story { Loc.code == "ru" ? ru : Loc.code == "uk" ? uk : en }
 
     static let all = [
+        VersionNews(version: "2.4", en: Story("There was only one way to say good night to the app. Now there are three.", [
+            ("The red button is up to you.", "The app goes up into the menu bar, stays in the Dock or leaves for good. In the first two cases it is not asleep, it is only pretending."),
+            ("Settings that do not crumple.", "Their window could be squeezed like a pillow. Now it stops while every button still fits."),
+            ("Updates without the lecture.", "Their window used to read out the whole page from GitHub, instructions included. Now it only tells you what is new."),
+        ]), ru: Story("Попрощаться с программой на ночь можно было только одним способом. Теперь их три.", [
+            ("Красная кнопка слушается тебя.", "Программа уходит в строку меню, остаётся в Dock или закрывается совсем. В первых двух случаях она не спит, а только притворяется."),
+            ("Настройки больше не мнутся.", "Их окно можно было сжать, как подушку. Теперь оно останавливается, пока все кнопки ещё помещаются."),
+            ("Обновления без лекций.", "Раньше их окно зачитывало всю страницу с GitHub вместе с инструкцией. Теперь рассказывает только о новом."),
+        ]), uk: Story("Попрощатися з програмою на ніч можна було лише одним способом. Тепер їх три.", [
+            ("Червона кнопка слухається тебе.", "Програма йде в рядок меню, залишається в Dock або закривається зовсім. У перших двох випадках вона не спить, а лише прикидається."),
+            ("Параметри більше не мнуться.", "Їхнє вікно можна було стиснути, як подушку. Тепер воно зупиняється, поки всі кнопки ще вміщаються."),
+            ("Оновлення без лекцій.", "Раніше їхнє вікно зачитувало всю сторінку з GitHub разом з інструкцією. Тепер розповідає лише про нове."),
+        ])),
         VersionNews(version: "2.3", en: Story("I tidied up all the settings. It took longer than falling asleep.", [
             ("Which apps to quit.", "Everybody except the chosen ones, or only the chosen ones. Guests can now be sent home selectively."),
             ("The menu in the menu bar has grown up.", "New blocks, an icon and a theme of its own, and under every button the time the Mac will be asleep by."),

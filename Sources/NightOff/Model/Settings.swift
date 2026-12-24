@@ -81,10 +81,18 @@ final class Settings: ObservableObject {
 
     // MARK: Windows
 
+    @Published var closing: CloseAction { didSet { defaults.set(closing.rawValue, forKey: "closing") } }
+
     /// The main window was open when it was last heard of: a launch at login brings it back only then.
     var isWindowOpen: Bool {
         get { defaults.object(forKey: "windowIsOpen") as? Bool ?? true }
         set { if newValue != isWindowOpen { defaults.set(newValue, forKey: "windowIsOpen") } }
+    }
+
+    /// The first time the icon leaves the Dock, the app says where it has gone.
+    var hasSaidWhereItIs: Bool {
+        get { defaults.bool(forKey: "saidWhereItIs") }
+        set { defaults.set(newValue, forKey: "saidWhereItIs") }
     }
 
     /// Night Off has asked macOS once to open it at login. From then on the switch belongs to the user.
@@ -123,6 +131,7 @@ final class Settings: ObservableObject {
         menuBarTime = defaults.string(forKey: "menuBarTime").flatMap(MenuBarTime.init) ?? .words
         showsCaffeineTime = defaults.object(forKey: "menuBarCaffeineTime") as? Bool ?? true
         panel = PanelLayout(stored: defaults.object(forKey: "panel"))
+        closing = defaults.string(forKey: "closing").flatMap(CloseAction.init) ?? .menuBar
         ownClock = min(max(defaults.object(forKey: "ownClock") as? Int ?? 23 * 60, 0), 24 * 60 - 1)
         ownTime = Schedule.clamp(seconds: defaults.object(forKey: "ownTime") as? Int ?? 2700)
         Loc.apply(language)

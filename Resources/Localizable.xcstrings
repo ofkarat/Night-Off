@@ -3186,6 +3186,251 @@
         }
       }
     },
+    "As with most apps: the dot under the icon shows that it is running.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As with most apps: the dot under the icon shows that it is running."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Як у більшості програм: крапка під іконкою показує, що я працюю."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Как у большинства программ: точка под значком показывает, что я работаю."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wie bei den meisten Apps: Der Punkt unter dem Symbol zeigt, dass ich laufe."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comme la plupart des apps : le point sous l’icône montre que je suis en marche."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como en la mayoría de las apps: el punto bajo el icono indica que estoy en marcha."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como en la mayoría de las apps: el punto bajo el ícono indica que estoy en marcha."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come quasi tutte le app: il punto sotto l’icona mostra che sono in funzione."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como na maioria dos apps: o ponto embaixo do ícone mostra que estou em execução."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como na maioria das aplicações: o ponto por baixo do ícone mostra que estou em execução."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoals bij de meeste apps: de stip onder het symbool laat zien dat ik actief ben."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak w większości aplikacji: kropka pod ikoną pokazuje, że działam."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jako u většiny aplikací: tečka pod ikonou ukazuje, že běžím."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ako pri väčšine apiek: bodka pod ikonou ukazuje, že bežím."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kot pri večini aplikacij: pika pod ikono kaže, da delujem."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kao kod većine aplikacija: točka ispod ikone pokazuje da radim."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mint a legtöbb appnál: az ikon alatti pont mutatja, hogy futok."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ca la majoritatea aplicațiilor: punctul de sub pictogramă arată că rulez."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Както при повечето приложения: точката под иконата показва, че работя."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Όπως στις περισσότερες εφαρμογές: η κουκκίδα κάτω από το εικονίδιο δείχνει ότι λειτουργώ."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çoğu uygulamada olduğu gibi: simgenin altındaki nokta çalıştığımı gösterir."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Som med de flesta appar: punkten under symbolen visar att jag är igång."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Som med de fleste apps: Prikken under symbolet viser, at jeg kører."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Som med de fleste apper: Prikken under symbolet viser at jeg kjører."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuten useimmissa apeissa: piste kuvakkeen alla kertoo, että olen käynnissä."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nagu enamikul rakendustel: täpp ikooni all näitab, et töötan."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kā vairumam lietotņu: punkts zem ikonas rāda, ka es darbojos."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaip ir dauguma programų: taškas po piktograma rodo, kad veikiu."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Com la majoria d’apps: el punt sota la icona indica que estic en marxa."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ほとんどのアプリと同じように、アイコンの下の点が動作中であることを示します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대부분의 앱처럼 아이콘 아래의 점이 실행 중임을 보여 줍니다."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "和大多数App一样：图标下的圆点表示正在运行。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "和大多數App一樣：圖像下方的圓點表示正在執行。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Như hầu hết ứng dụng: dấu chấm dưới biểu tượng cho biết tôi đang chạy."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เหมือนแอปส่วนใหญ่: จุดใต้ไอคอนแสดงว่ากำลังทำงาน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seperti kebanyakan app: titik di bawah ikon menunjukkan bahwa saya berjalan."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seperti kebanyakan app: titik di bawah ikon menunjukkan saya sedang berjalan."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ज़्यादातर ऐप्स की तरह: आइकॉन के नीचे की बिंदी बताती है कि मैं चल रहा हूँ।"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كما في معظم التطبيقات: تُظهر النقطة أسفل الأيقونة أنني قيد التشغيل."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "כמו ברוב היישומים: הנקודה מתחת לאייקון מראה שאני פועל."
+          }
+        }
+      }
+    },
     "At a charge of": {
       "extractionState": "manual",
       "localizations": {
@@ -18131,6 +18376,251 @@
         }
       }
     },
+    "Goes to the menu bar": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Goes to the menu bar"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Іде в рядок меню"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Уходит в строку меню"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geht in die Menüleiste"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passe dans la barre des menus"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se va a la barra de menús"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se va a la barra de menús"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Va nella barra dei menu"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vai para a barra de menus"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vai para a barra de menus"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gaat naar de menubalk"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przechodzi na pasek menu"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Přejde do řádku nabídek"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prejde do lišty"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gre v menijsko vrstico"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ide na traku s izbornicima"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A menüsorba megy"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trece în bara de meniu"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отива в лентата с менюта"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πηγαίνει στη γραμμή μενού"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menü çubuğuna gider"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Går till menyraden"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Går til menulinjen"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Går til menylinjen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siirtyy valikkoriville"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Läheb menüüribale"
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pāriet uz izvēlņu joslu"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pereina į meniu juostą"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Va a la barra de menús"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニューバーに移る"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "메뉴 막대로 이동"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "进入菜单栏"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "進入選單列"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chuyển lên thanh menu"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไปอยู่ในแถบเมนู"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pindah ke bar menu"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beralih ke bar menu"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मेनू बार में चला जाता है"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ينتقل إلى شريط القائمة"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "עובר לשורת התפריטים"
+          }
+        }
+      }
+    },
     "Graphite": {
       "extractionState": "manual",
       "localizations": {
@@ -19107,6 +19597,251 @@
           "stringUnit": {
             "state": "translated",
             "value": "הסתרת יישומים אחרים"
+          }
+        }
+      }
+    },
+    "I am up here, in the menu bar": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I am up here, in the menu bar"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Я тут, у рядку меню"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Я здесь, в строке меню"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ich bin hier oben, in der Menüleiste"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je suis là-haut, dans la barre des menus"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estoy aquí arriba, en la barra de menús"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estoy aquí arriba, en la barra de menús"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sono quassù, nella barra dei menu"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estou aqui em cima, na barra de menus"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estou aqui em cima, na barra de menus"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ik zit hier, in de menubalk"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jestem tu, na pasku menu"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jsem tady nahoře, v řádku nabídek"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Som tu hore, v lište"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu zgoraj sem, v menijski vrstici"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ovdje sam gore, na traci s izbornicima"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Itt vagyok fent, a menüsorban"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sunt aici sus, în bara de meniu"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тук горе съм, в лентата с менюта"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εδώ πάνω είμαι, στη γραμμή μενού"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buradayım, menü çubuğunda"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jag är här uppe, i menyraden"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeg er heroppe i menulinjen"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeg er her oppe, i menylinjen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Olen täällä ylhäällä valikkorivillä"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Olen siin üleval, menüüribal"
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esmu šeit augšā, izvēlņu joslā"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aš čia, viršuje, meniu juostoje"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soc aquí dalt, a la barra de menús"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ここ、メニューバーにいます"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저 여기 메뉴 막대에 있어요"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我在这里，菜单栏上"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我在這裡，選單列上"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tôi ở trên này, trong thanh menu"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อยู่บนนี้ ในแถบเมนู"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saya di atas sini, di bar menu"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saya di atas ini, dalam bar menu"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मैं यहाँ ऊपर मेनू बार में हूँ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنا هنا في الأعلى، في شريط القائمة"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "אני כאן למעלה, בשורת התפריטים"
           }
         }
       }
@@ -35281,6 +36016,251 @@
         }
       }
     },
+    "Quits for good": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quits for good"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Закривається зовсім"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Закрывается совсем"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird ganz beendet"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitte pour de bon"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se cierra del todo"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se cierra del todo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si chiude del tutto"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha de vez"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha de vez"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopt helemaal"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kończy działanie na dobre"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukončí se úplně"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukončí sa úplne"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapre se povsem"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zatvara se potpuno"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Végleg kilép"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se închide de tot"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Затваря се напълно"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τερματίζεται οριστικά"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamamen kapanır"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avslutas helt"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slutter helt"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avsluttes helt"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lopettaa kokonaan"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sulgub täielikult"
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aizveras pavisam"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Užsidaro visiškai"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Es tanca del tot"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完全に終了する"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "완전히 종료"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "彻底退出"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "徹底結束"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thoát hẳn"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ออกจากแอปเลย"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ditutup sepenuhnya"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ditutup sepenuhnya"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पूरी तरह बंद हो जाता है"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يُنهى تمامًا"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "נסגר לגמרי"
+          }
+        }
+      }
+    },
     "Ready-made layouts": {
       "extractionState": "manual",
       "localizations": {
@@ -42141,6 +43121,251 @@
         }
       }
     },
+    "Stays in the Dock": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stays in the Dock"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Залишається в Dock"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Остаётся в Dock"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bleibt im Dock"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reste dans le Dock"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se queda en el Dock"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se queda en el Dock"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resta nel Dock"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fica no Dock"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fica na Dock"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blijft in het Dock"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zostaje w Docku"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zůstane v Docku"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zostane v Docku"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostane v Docku"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostaje u Docku"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Dockban marad"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rămâne în Dock"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Остава в Dock"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μένει στο Dock"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dock’ta kalır"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stannar i Dock"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bliver i Dock"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blir i Dock"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jää Dockiin"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jääb Docki"
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paliek Dock"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lieka „Dock“"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Es queda al Dock"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dockに残る"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dock에 남기"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "留在程序坞"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "留在Dock"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ở lại trong Dock"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อยู่ใน Dock ต่อไป"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tetap di Dock"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kekal dalam Dock"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dock में रहता है"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يبقى في Dock"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "נשאר ב-Dock"
+          }
+        }
+      }
+    },
     "Support": {
       "extractionState": "manual",
       "localizations": {
@@ -45571,6 +46796,741 @@
         }
       }
     },
+    "The icon has left the Dock so as not to be in the way. You can choose otherwise: General, the red button.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The icon has left the Dock so as not to be in the way. You can choose otherwise: General, the red button."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Іконка пішла з Dock, щоб не заважати. Можна й інакше: «Загальні», розділ про червону кнопку."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Значок ушёл из Dock, чтобы не мешать. Можно и иначе: «Основные», раздел про красную кнопку."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Symbol hat das Dock verlassen, um nicht im Weg zu sein. Es geht auch anders: „Allgemein“, die rote Taste."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’icône a quitté le Dock pour ne pas gêner. Vous pouvez en décider autrement : Général, le bouton rouge."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El icono ha salido del Dock para no estorbar. Puedes elegir otra cosa: General, el botón rojo."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El ícono salió del Dock para no estorbar. Puedes elegir otra cosa: General, el botón rojo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’icona ha lasciato il Dock per non dare fastidio. Puoi scegliere diversamente: Generali, il pulsante rosso."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O ícone saiu do Dock para não atrapalhar. Dá para escolher diferente: Geral, o botão vermelho."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O ícone saiu da Dock para não estorvar. Pode escolher de outra forma: Geral, o botão vermelho."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het symbool is uit het Dock gegaan om niet in de weg te zitten. Het kan ook anders: Algemeen, de rode knop."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona zniknęła z Docka, żeby nie przeszkadzać. Możesz wybrać inaczej: Ogólne, czerwony przycisk."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona odešla z Docku, aby nepřekážela. Můžete to mít i jinak: Obecné, červené tlačítko."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona odišla z Docku, aby neprekážala. Môžete to mať aj inak: Všeobecné, červené tlačidlo."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona je zapustila Dock, da ne bi bila v napoto. Lahko izberete drugače: Splošno, rdeči gumb."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona je napustila Dock da ne smeta. Možete odabrati i drukčije: Općenito, crvena tipka."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az ikon elhagyta a Dockot, hogy ne legyen útban. Másképp is választhat: Általános, a piros gomb."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pictograma a părăsit Dockul ca să nu încurce. Puteți alege altfel: General, butonul roșu."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Иконата напусна Dock, за да не пречи. Може и иначе: „Общи“, червеният бутон."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το εικονίδιο έφυγε από το Dock για να μην ενοχλεί. Μπορείτε να επιλέξετε αλλιώς: Γενικά, το κόκκινο κουμπί."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simge, yolunuza çıkmamak için Dock’tan ayrıldı. Başka türlüsünü de seçebilirsiniz: Genel, kırmızı düğme."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolen har lämnat Dock för att inte vara i vägen. Du kan välja något annat: Allmänt, den röda knappen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolet har forladt Dock for ikke at være i vejen. Du kan vælge noget andet: Generelt, den røde knap."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolet har forlatt Dock for ikke å være i veien. Du kan velge noe annet: Generelt, den røde knappen."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuvake poistui Dockista, ettei se olisi tiellä. Voit valita toisinkin: Yleiset, punainen painike."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikoon lahkus Dockist, et mitte ees olla. Võite valida ka teisiti: Üldine, punane nupp."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona pameta Dock, lai netraucētu. Var izvēlēties arī citādi: Vispārīgi, sarkanā poga."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Piktograma paliko „Dock“, kad netrukdytų. Galite pasirinkti ir kitaip: „Bendrieji“, raudonas mygtukas."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La icona ha sortit del Dock per no fer nosa. Pots triar una altra cosa: General, el botó vermell."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "じゃまにならないよう、アイコンはDockから消えました。変更もできます：「一般」の赤いボタン。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "방해되지 않도록 아이콘이 Dock을 떠났습니다. 다르게 선택할 수도 있습니다: 일반, 빨간색 버튼."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "图标离开了程序坞，以免碍事。你也可以另作选择：“通用”，红色按钮。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "圖像離開了Dock，以免礙事。你也可以另作選擇：「一般」，紅色按鈕。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biểu tượng đã rời Dock để không vướng. Bạn có thể chọn khác: Cài đặt chung, nút màu đỏ."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไอคอนออกจาก Dock แล้วเพื่อไม่ให้เกะกะ คุณเลือกแบบอื่นได้: ทั่วไป ปุ่มสีแดง"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikon meninggalkan Dock agar tidak mengganggu. Anda bisa memilih cara lain: Umum, tombol merah."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikon meninggalkan Dock supaya tidak mengganggu. Anda boleh memilih cara lain: Umum, butang merah."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आइकॉन Dock से हट गया है ताकि रास्ते में न आए। आप कुछ और भी चुन सकते हैं: सामान्य, लाल बटन।"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غادرت الأيقونة Dock كي لا تعيقك. يمكنك اختيار غير ذلك: عام، الزر الأحمر."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "האייקון יצא מה-Dock כדי לא להפריע. אפשר לבחור אחרת: ״כללי״, הכפתור האדום."
+          }
+        }
+      }
+    },
+    "The icon in the menu bar is off, so I stay in the Dock.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The icon in the menu bar is off, so I stay in the Dock."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Іконку в рядку меню вимкнено, тому я залишаюся в Dock."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Значок в строке меню выключен, поэтому я остаюсь в Dock."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Symbol in der Menüleiste ist ausgeschaltet, darum bleibe ich im Dock."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’icône de la barre des menus est désactivée, je reste donc dans le Dock."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El icono de la barra de menús está desactivado, así que me quedo en el Dock."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El ícono de la barra de menús está desactivado, así que me quedo en el Dock."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’icona nella barra dei menu è disattivata, perciò resto nel Dock."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O ícone na barra de menus está desativado, por isso fico no Dock."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O ícone na barra de menus está desativado, por isso fico na Dock."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het symbool in de menubalk staat uit, dus ik blijf in het Dock."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona na pasku menu jest wyłączona, więc zostaję w Docku."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona v řádku nabídek je vypnutá, proto zůstávám v Docku."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona v lište je vypnutá, preto zostávam v Docku."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona v menijski vrstici je izklopljena, zato ostanem v Docku."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona na traci s izbornicima je isključena, pa ostajem u Docku."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A menüsor ikonja ki van kapcsolva, ezért a Dockban maradok."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pictograma din bara de meniu este dezactivată, așa că rămân în Dock."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Иконата в лентата с менюта е изключена, затова оставам в Dock."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το εικονίδιο στη γραμμή μενού είναι απενεργοποιημένο, γι’ αυτό μένω στο Dock."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menü çubuğundaki simge kapalı, bu yüzden Dock’ta kalıyorum."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolen i menyraden är avstängd, så jag stannar i Dock."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolet i menulinjen er slået fra, så jeg bliver i Dock."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolet i menylinjen er slått av, så jeg blir i Dock."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valikkorivin kuvake on pois päältä, joten jään Dockiin."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menüüriba ikoon on välja lülitatud, seega jään Docki."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona izvēlņu joslā ir izslēgta, tāpēc palieku Dock."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Piktograma meniu juostoje išjungta, todėl lieku „Dock“."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La icona de la barra de menús està desactivada, per això em quedo al Dock."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニューバーのアイコンがオフなので、Dockに残ります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "메뉴 막대의 아이콘이 꺼져 있어서 Dock에 남습니다."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "菜单栏中的图标已关闭，所以我留在程序坞。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選單列中的圖像已關閉，所以我留在Dock。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biểu tượng trên thanh menu đang tắt nên tôi ở lại trong Dock."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไอคอนในแถบเมนูปิดอยู่ จึงอยู่ใน Dock ต่อไป"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikon di bar menu dimatikan, jadi saya tetap di Dock."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikon dalam bar menu dimatikan, jadi saya kekal dalam Dock."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मेनू बार का आइकॉन बंद है, इसलिए मैं Dock में रहता हूँ।"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أيقونة شريط القائمة معطّلة، لذلك أبقى في Dock."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "האייקון בשורת התפריטים כבוי, ולכן אני נשאר ב-Dock."
+          }
+        }
+      }
+    },
+    "The icon leaves the Dock. The app waits in the menu bar, takes next to nothing and is back in a second.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The icon leaves the Dock. The app waits in the menu bar, takes next to nothing and is back in a second."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Іконка йде з Dock. Програма чекає в рядку меню, майже нічого не витрачає і повертається за секунду."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Значок уходит из Dock. Программа ждёт в строке меню, почти ничего не тратит и возвращается за секунду."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Symbol verlässt das Dock. Die App wartet in der Menüleiste, braucht so gut wie nichts und ist in einer Sekunde zurück."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’icône quitte le Dock. L’app attend dans la barre des menus, ne consomme presque rien et revient en une seconde."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El icono sale del Dock. La app espera en la barra de menús, no gasta casi nada y vuelve en un segundo."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El ícono sale del Dock. La app espera en la barra de menús, no gasta casi nada y vuelve en un segundo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’icona lascia il Dock. L’app aspetta nella barra dei menu, non consuma quasi nulla e torna in un secondo."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O ícone sai do Dock. O app espera na barra de menus, quase não gasta nada e volta em um segundo."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O ícone sai da Dock. A aplicação espera na barra de menus, quase não gasta nada e volta num segundo."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het symbool verlaat het Dock. De app wacht in de menubalk, verbruikt bijna niets en is in een seconde terug."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona znika z Docka. Aplikacja czeka na pasku menu, prawie nic nie zużywa i wraca w sekundę."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona zmizí z Docku. Aplikace čeká v řádku nabídek, skoro nic nespotřebuje a za sekundu je zpátky."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona zmizne z Docku. Apka čaká v lište, takmer nič nespotrebuje a o sekundu je späť."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona zapusti Dock. Aplikacija čaka v menijski vrstici, ne porabi skoraj nič in je v sekundi nazaj."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona napušta Dock. Aplikacija čeka na traci s izbornicima, ne troši gotovo ništa i vraća se za sekundu."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az ikon elhagyja a Dockot. Az app a menüsorban vár, szinte semmit sem fogyaszt, és egy másodperc alatt visszatér."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pictograma părăsește Dockul. Aplicația așteaptă în bara de meniu, nu consumă aproape nimic și revine într‑o secundă."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Иконата напуска Dock. Приложението чака в лентата с менюта, не харчи почти нищо и се връща за секунда."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το εικονίδιο φεύγει από το Dock. Η εφαρμογή περιμένει στη γραμμή μενού, δεν καταναλώνει σχεδόν τίποτα και επιστρέφει σε ένα δευτερόλεπτο."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simge Dock’tan ayrılır. Uygulama menü çubuğunda bekler, neredeyse hiçbir şey harcamaz ve bir saniyede geri gelir."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolen lämnar Dock. Appen väntar i menyraden, drar nästan ingenting och är tillbaka på en sekund."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolet forlader Dock. Appen venter i menulinjen, bruger næsten ingenting og er tilbage på et sekund."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolet forlater Dock. Appen venter i menylinjen, bruker nesten ingenting og er tilbake på et sekund."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuvake poistuu Dockista. Appi odottaa valikkorivillä, ei kuluta juuri mitään ja palaa sekunnissa."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikoon lahkub Dockist. Rakendus ootab menüüribal, ei kuluta peaaegu midagi ja on sekundiga tagasi."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikona pamet Dock. Lietotne gaida izvēlņu joslā, gandrīz neko nepatērē un atgriežas sekundes laikā."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Piktograma palieka „Dock“. Programa laukia meniu juostoje, beveik nieko nenaudoja ir grįžta per sekundę."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La icona surt del Dock. L’app espera a la barra de menús, no gasta gairebé res i torna en un segon."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アイコンはDockから消えます。アプリはメニューバーで待機し、ほとんど何も消費せず、1秒で戻ります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아이콘이 Dock을 떠납니다. 앱은 메뉴 막대에서 기다리며 거의 아무것도 쓰지 않고 1초 만에 돌아옵니다."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "图标离开程序坞。App在菜单栏中等候，几乎不占资源，一秒即可回来。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "圖像離開Dock。App在選單列中等候，幾乎不耗資源，一秒就能回來。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biểu tượng rời Dock. Ứng dụng chờ trên thanh menu, hầu như không tốn gì và trở lại trong một giây."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไอคอนออกจาก Dock แอปรออยู่ในแถบเมนู แทบไม่ใช้ทรัพยากร และกลับมาภายในหนึ่งวินาที"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikon meninggalkan Dock. App menunggu di bar menu, hampir tidak memakan apa pun, dan kembali dalam sedetik."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikon meninggalkan Dock. App menunggu dalam bar menu, hampir tidak menggunakan apa-apa dan kembali dalam sesaat."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आइकॉन Dock से हट जाता है। ऐप मेनू बार में इंतज़ार करता है, लगभग कुछ ख़र्च नहीं करता और एक सेकंड में लौट आता है।"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغادر الأيقونة Dock. ينتظر التطبيق في شريط القائمة، ولا يستهلك شيئًا تقريبًا، ويعود خلال ثانية."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "האייקון יוצא מה-Dock. היישום ממתין בשורת התפריטים, כמעט לא צורך דבר וחוזר תוך שנייה."
+          }
+        }
+      }
+    },
     "The last block stays": {
       "extractionState": "manual",
       "localizations": {
@@ -47041,6 +49001,251 @@
         }
       }
     },
+    "The red button of the window": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The red button of the window"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Червона кнопка вікна"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Красная кнопка окна"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die rote Taste des Fensters"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le bouton rouge de la fenêtre"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El botón rojo de la ventana"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El botón rojo de la ventana"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il pulsante rosso della finestra"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O botão vermelho da janela"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O botão vermelho da janela"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De rode knop van het venster"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czerwony przycisk okna"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Červené tlačítko okna"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Červené tlačidlo okna"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rdeči gumb okna"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crvena tipka prozora"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az ablak piros gombja"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Butonul roșu al ferestrei"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Червеният бутон на прозореца"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το κόκκινο κουμπί του παραθύρου"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pencerenin kırmızı düğmesi"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fönstrets röda knapp"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vinduets røde knap"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Den røde knappen i vinduet"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikkunan punainen painike"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Akna punane nupp"
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loga sarkanā poga"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raudonas lango mygtukas"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El botó vermell de la finestra"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウインドウの赤いボタン"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "윈도우의 빨간색 버튼"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "窗口的红色按钮"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "視窗的紅色按鈕"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nút màu đỏ của cửa sổ"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ปุ่มสีแดงของหน้าต่าง"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tombol merah jendela"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Butang merah tetingkap"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "विंडो का लाल बटन"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الزر الأحمر للنافذة"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הכפתור האדום של החלון"
+          }
+        }
+      }
+    },
     "The time under every button": {
       "extractionState": "manual",
       "localizations": {
@@ -47772,6 +49977,251 @@
           "stringUnit": {
             "state": "translated",
             "value": "ערכת נושא"
+          }
+        }
+      }
+    },
+    "Then neither the timer nor Caffeine nor the menu bar work.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Then neither the timer nor Caffeine nor the menu bar work."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тоді не працюють ні таймер, ні кофеїн, ні рядок меню."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тогда не работают ни таймер, ни кофеин, ни строка меню."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dann funktionieren weder Timer noch Koffein noch die Menüleiste."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dans ce cas, ni le minuteur, ni la caféine, ni la barre des menus ne fonctionnent."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entonces no funcionan ni el temporizador, ni la cafeína, ni la barra de menús."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entonces no funcionan ni el temporizador, ni la cafeína, ni la barra de menús."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allora non funzionano né il timer, né la caffeina, né la barra dei menu."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aí não funcionam nem o timer, nem a cafeína, nem a barra de menus."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nesse caso não funcionam nem o temporizador, nem a cafeína, nem a barra de menus."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dan werken de timer, cafeïne en de menubalk niet."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wtedy nie działają ani minutnik, ani kofeina, ani pasek menu."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pak nefunguje ani časovač, ani kofein, ani řádek nabídek."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Potom nefunguje ani časovač, ani kofeín, ani lišta."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Potem ne delujejo ne časovnik, ne kofein, ne menijska vrstica."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tada ne rade ni brojač, ni kofein, ni traka s izbornicima."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Akkor sem az időzítő, sem a koffein, sem a menüsor nem működik."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atunci nu funcționează nici temporizatorul, nici cofeina, nici bara de meniu."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тогава не работят нито таймерът, нито кофеинът, нито лентата с менюта."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τότε δεν λειτουργούν ούτε ο χρονοδιακόπτης ούτε η καφεΐνη ούτε η γραμμή μενού."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O zaman ne sayaç ne kafein ne de menü çubuğu çalışır."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Då fungerar varken timern, koffeinet eller menyraden."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Så virker hverken timeren, koffeinen eller menulinjen."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Da virker verken timeren, koffeinen eller menylinjen."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silloin eivät toimi ajastin, kofeiini eikä valikkorivi."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siis ei tööta taimer, kofeiin ega menüüriba."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tad nedarbojas ne taimeris, ne kofeīns, ne izvēlņu josla."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tada neveikia nei laikmatis, nei kofeinas, nei meniu juosta."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aleshores no funcionen ni el temporitzador, ni la cafeïna, ni la barra de menús."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "その場合、タイマーもカフェインもメニューバーも働きません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "그러면 타이머도, 카페인도, 메뉴 막대도 작동하지 않습니다."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这样计时器、咖啡因和菜单栏都不起作用。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這樣計時器、咖啡因和選單列都不起作用。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khi đó hẹn giờ, Caffeine và thanh menu đều không hoạt động."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เมื่อนั้นทั้งตัวตั้งเวลา คาเฟอีน และแถบเมนูจะไม่ทำงาน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maka timer, kafein, dan bar menu tidak berfungsi."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ketika itu pemasa, kafein dan bar menu tidak berfungsi."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तब न टाइमर काम करता है, न कैफ़ीन, न मेनू बार।"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عندها لا يعمل المؤقت ولا الكافيين ولا شريط القائمة."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "אז לא פועלים הטיימר, הקפאין ושורת התפריטים."
           }
         }
       }

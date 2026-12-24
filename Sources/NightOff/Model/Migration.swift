@@ -5,6 +5,8 @@ import Foundation
 /// Brings the settings of older versions over to the current ones and removes the old keys.
 enum Migration {
     static func run(_ defaults: UserDefaults) {
+        // Whoever has used an older version knows where the app goes without a window.
+        if defaults.object(forKey: "saidWhereItIs") == nil { defaults.set(traces.contains { defaults.object(forKey: $0) != nil }, forKey: "saidWhereItIs") }
         actions(defaults)
         // The quick buttons of "Countdown" go on as the only ones.
         if let list = defaults.array(forKey: "durationButtons"), defaults.object(forKey: "buttons") == nil { defaults.set(list, forKey: "buttons") }
@@ -32,6 +34,8 @@ enum Migration {
 
     static let oldKeys = NightAction.allCases.map(\.oldKey)
         + ["mode", "minutes", "clockTime", "duration", "durationActions", "clockActions", "durationButtons", "additionButtons"]
+    /// What an older version leaves behind: the first launch of 2.3, the daily check of 2.1 and later, the choices of the user.
+    private static let traces = oldKeys + ["loginItemIsSet", "nextUpdateCheck", "checksForUpdates", "windowIsOpen", "mainWindow", "language", "theme", "icon", "warning", "actions", "buttons", "menuBar"]
 }
 
 private extension NightAction {

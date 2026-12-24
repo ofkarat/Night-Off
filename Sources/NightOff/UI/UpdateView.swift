@@ -28,7 +28,7 @@ struct UpdateView: View {
     @ViewBuilder private var middle: some View {
         switch updates.stage {
         case .offer:
-            if let notes = updates.found?.notes, !notes.isEmpty { description(notes) }
+            if let news = updates.found?.news(in: Loc.code), !news.isEmpty { description(news) }
         case .downloading(let part):
             progress(L("Downloading…"), part)
         case .installing:

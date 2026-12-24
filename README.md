@@ -65,7 +65,7 @@ Night Off, Light, Dark, Aurora and Fairy Tale, with a forest at night and firefl
 ## And also
 
 - Your own quick buttons and your own set of actions.
-- Stays out of the way: close the window, and the icon leaves the Dock while the app goes on working in the menu bar.
+- You decide what the red button does: the app goes up into the menu bar and leaves the Dock, stays in the Dock, or quits.
 - Opens together with the Mac, so that the timer is always at hand. You can turn it off in Settings.
 - 40 languages. The app speaks the language of your Mac, or any other you choose.
 - Built with Swift for macOS. No subscriptions, ads, accounts or tracking.
@@ -164,7 +164,7 @@ Night Off, Светлая, Тёмная, Сияние и Сказка: ночн�
 ## И ещё
 
 - Свои быстрые кнопки и свой набор действий.
-- Не мешает: закрой окно, и значок уйдёт из Dock, а программа продолжит работать в строке меню.
+- Ты решаешь, что делает красная кнопка: программа уходит в строку меню и не занимает место в Dock, остаётся в Dock или закрывается совсем.
 - Программа открывается вместе с Маком, чтобы таймер был под рукой. Это можно выключить.
 - 40 языков. Программа говорит на языке твоего Мака или на любом другом, который ты выберешь.
 - Без подписок, рекламы, аккаунтов и слежки.

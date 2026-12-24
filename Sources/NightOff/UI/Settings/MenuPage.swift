@@ -123,7 +123,7 @@ private struct MenuBuilder: View {
         return HStack(spacing: 10) {
             if block.hasTimes {
                 Button { edited = block } label: { face(block, isOn) }
-                    .buttonStyle(BlockStyle())
+                    .buttonStyle(RowButtonStyle())
                     .accessibilityLabel(Text(verbatim: block.title))
                     .accessibilityValue(Text(verbatim: times(block).joined(separator: Fmt.comma)))
                     .popover(isPresented: Binding(get: { edited == block }, set: { if !$0, edited == block { edited = nil } }), arrowEdge: .bottom) {
@@ -201,27 +201,6 @@ private struct MenuBuilder: View {
                     .frame(maxWidth: 58, minHeight: 36)
                     .background((configuration.isPressed ? palette.buttonPressed : isHovered ? palette.buttonHover : palette.button).color, in: shape)
                     .overlay { if isSelected { shape.inset(by: 1).stroke(palette.accent.color, lineWidth: 2) } }
-                    .focusRing(shape, isFocused)
-                    .contentShape(shape)
-                    .onHover { isHovered = $0 }
-            }
-        }
-    }
-
-    /// The row lights up under the pointer: it can be pressed.
-    private struct BlockStyle: ButtonStyle {
-        func makeBody(configuration: Configuration) -> some View { Face(configuration: configuration) }
-
-        private struct Face: View {
-            let configuration: Configuration
-            @Environment(\.palette) private var palette
-            @Environment(\.isFocused) private var isFocused
-            @UIState private var isHovered = false
-
-            var body: some View {
-                let shape = RoundedRectangle(cornerRadius: 9, style: .continuous)
-                configuration.label
-                    .background { if isHovered || configuration.isPressed { shape.fill((configuration.isPressed ? palette.buttonPressed : palette.button).color).padding(.vertical, 3).padding(.horizontal, -4) } }
                     .focusRing(shape, isFocused)
                     .contentShape(shape)
                     .onHover { isHovered = $0 }

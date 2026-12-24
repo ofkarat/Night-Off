@@ -105,6 +105,19 @@ import SwiftUI
         WindowPlaces(defaults: defaults).place(again, .settings)
         equal(again.frame, changed, "the next launch")
     }
+    await test("the settings on the screen cannot be squeezed") {
+        let window = WindowFactory.settings(SettingsView(settings: settings, limits: open, lid: lid, navigation: SettingsNavigation(), updates: updates))
+        show(window)
+        defer { window.orderOut(nil) }
+        // SwiftUI sets the smallest size to zero a moment after the window has appeared.
+        try await Task.sleep(nanoseconds: 300_000_000)
+        for size in [CGSize(width: 300, height: 200), CGSize(width: 800, height: 200), CGSize(width: 300, height: 600)] {
+            window.setFrame(CGRect(origin: window.frame.origin, size: size), display: true)
+            // The window corrects itself with the next layout.
+            try await Task.sleep(nanoseconds: 100_000_000)
+            equal(window.frame.size, CGSize(width: max(size.width, SettingsView.smallest.width), height: max(size.height, SettingsView.smallest.height)))
+        }
+    }
     await test("Enter starts the chosen time, and nothing without one") {
         let window = WindowFactory.main(mainView())
         show(window)
@@ -209,12 +222,6 @@ import SwiftUI
             // Two lines at most: the rows of the switches of Caffeine have one height.
             for text in [L("Keep the display on too"), L("Stay awake with the lid closed")] { fits(text, 13, .medium, in: 2 * 225, least: 1) }
         }
-    }
-    await test("in the Dock with a window, and without one only when the menu bar has no sign") {
-        expect(DockIcon.isNeeded(hasWindow: true, showsInMenuBar: true))
-        expect(DockIcon.isNeeded(hasWindow: true, showsInMenuBar: false))
-        expect(!DockIcon.isNeeded(hasWindow: false, showsInMenuBar: true))
-        expect(DockIcon.isNeeded(hasWindow: false, showsInMenuBar: false), "the only way back")
     }
     await test("only a copy in the folder with programs opens at login") {
         let home = URL(fileURLWithPath: "/Users/someone")

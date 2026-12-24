@@ -48,7 +48,7 @@ import Foundation
         let changes = try String(contentsOf: repository.appendingPathComponent("CHANGELOG.md"), encoding: .utf8)
         let lines = changes.components(separatedBy: .newlines).filter { !$0.isEmpty && !$0.hasPrefix("# ") }
         equal(lines, VersionNews.all.flatMap { ["## " + $0.version, $0.en.intro] + $0.en.points.map { "- **\($0.title)** \($0.text)" } })
-        equal(VersionNews.all.map(\.version), ["2.3", "2.2", "2.1", "2.0", "1.0"])
+        equal(VersionNews.all.map(\.version), ["2.4", "2.3", "2.2", "2.1", "2.0", "1.0"])
         equal(VersionNews.all.first?.version, try String(contentsOf: repository.appendingPathComponent("VERSION"), encoding: .utf8).trimmingCharacters(in: .whitespacesAndNewlines))
         for news in VersionNews.all {
             for story in [news.ru, news.uk] { equal(story.points.count, news.en.points.count) }

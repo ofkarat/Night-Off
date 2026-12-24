@@ -29,8 +29,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
                                                        settings: settings, panel: panel,
                                                        openWindow: { [weak self] in self?.showMainWindow() },
                                                        openSettings: { [weak self] in self?.showSettings(nil) })
-    private lazy var warning = WarningPanelController(timer: timer, settings: settings)
-    private lazy var batteryWarning = WarningPanelController(timer: battery, settings: settings) { [weak self] in self?.power.reading?.level ?? 0 }
+    private lazy var warning = PlateController(settings: settings) { [unowned self] in WarningView(timer: timer, settings: settings) }
+    private lazy var batteryWarning = PlateController(settings: settings) { [unowned self] in WarningView(timer: battery, settings: settings, charge: power.reading?.level ?? 0) }
+    private lazy var notice = PlateController(settings: settings) { [unowned self] in NoticeView { [weak self] in self?.showSettings(.general) } }
     private let mainNavigation = MainNavigation()
     private let navigation = SettingsNavigation()
     private var mainWindow: NSWindow?
@@ -122,6 +123,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
         // One thing at a time on the screen: the panel takes the place of the windows.
         panel.onOpen = { [weak self] in
             guard let self else { return }
+            self.notice.hide(fading: false)
             for window in self.windows.map(\.window) where window.isVisible { self.putAway(window) }
         }
         panel.onChange = { [weak self] in self?.panelChanged() }
@@ -307,6 +309,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
         let warn = !low && timer.phase == .running && settings.warning > 0 && timer.secondsLeft <= settings.warning
         if warn { warning.show() } else { warning.hide() }
         if low { batteryWarning.show() } else { batteryWarning.hide() }
+        if warn || low { notice.hide(fading: false) }
         // The time is up while the question about quitting waits for an answer: the answer is no longer needed.
         if timer.phase != .running, let question { question.window.sheetParent?.endSheet(question.window, returnCode: .cancel) }
         // A timer comes before an update.
@@ -386,28 +389,36 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
             window.endSheet(sheet)
             sheet.orderOut(nil)
         }
-        if window === mainWindow { settings.isWindowOpen = false }
-        window.close()
+        if mayClose(window, closedBy: .app) { window.close() }
     }
 
     /// Whether the icon has just come back.
     private func enterDock() -> Bool {
         guard NSApp.activationPolicy() != .regular else { return false }
+        notice.hide()
         NSApp.setActivationPolicy(.regular)
         DockIcon.show(settings.icon)
         return true
     }
 
-    /// Nothing is open: the icon leaves the Dock, unless the user keeps it there. The app goes on in the menu bar.
+    /// Nothing is open: the icon leaves the Dock, unless it has to stay there. The app goes on in the menu bar.
     private func leaveDock() {
         // The next window may be on its way already.
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { [self] in
             guard !panel.isShown, NSApp.activationPolicy() == .regular,
-                  !DockIcon.isNeeded(hasWindow: !windows.isEmpty, showsInMenuBar: settings.showsInMenuBar) else { return }
+                  !DockIcon.isNeeded(hasWindow: !windows.isEmpty, showsInMenuBar: settings.showsInMenuBar, closing: settings.closing) else { return }
             NSApp.setActivationPolicy(.accessory)
             // macOS puts everything of the app away with the icon, but the plate before sleep must stay.
             for plate in warning.panels + batteryWarning.panels { plate.orderFrontRegardless() }
+            sayWhereItIs()
         }
+    }
+
+    /// Only the first time, and never next to the warning before sleep.
+    private func sayWhereItIs() {
+        guard !settings.hasSaidWhereItIs, !warning.isShown, !batteryWarning.isShown else { return }
+        settings.hasSaidWhereItIs = true
+        notice.show(for: 12)
     }
 
     @objc private func openSettings() { showSettings(nil) }
@@ -425,10 +436,23 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
         bringForward(settingsWindow, .settings)
     }
 
-    /// The red button and Command-W only put the window away: the app goes on in the menu bar.
-    func windowShouldClose(_ sender: NSWindow) -> Bool {
-        if sender === mainWindow { settings.isWindowOpen = false }
-        return true
+    /// The red button and Command-W.
+    func windowShouldClose(_ sender: NSWindow) -> Bool { mayClose(sender, closedBy: .user) }
+
+    /// Quitting begins right here, while the window is still open: in a block of the main queue nothing could be given back.
+    private func mayClose(_ window: NSWindow, closedBy closer: CloseAction.Closer) -> Bool {
+        let kind = window === mainWindow ? WindowPlaces.Kind.main : .settings
+        switch settings.closing.outcome(for: kind, hasTimer: timer.phase != .idle, closedBy: closer) {
+        case .close:
+            if kind == .main { settings.isWindowOpen = false }
+            return true
+        case .ask:
+            askToQuit(closing: window)
+        case .quit:
+            settings.isWindowOpen = false
+            NSApp.terminate(nil)
+        }
+        return false
     }
 
     /// A closed window goes away for good, with everything it has drawn. The next one is built anew.
@@ -493,7 +517,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
 
     /// Shows the new version in an open window. By itself only once for every version, and never while a timer runs.
     private func offerUpdate(byHand: Bool) {
-        guard updates.found != nil, byHand || updates.isFresh, isIdle, updateSheet == nil else { return }
+        guard updates.found != nil, byHand || updates.isFresh, isIdle, updateSheet == nil, !mayQuit else { return }
         let open = windows.map(\.window).filter { $0.isVisible && !$0.isMiniaturized }
         // By itself it does not interrupt what the user reads in another sheet.
         guard byHand || open.allSatisfy({ $0.attachedSheet == nil }) else { return }
@@ -518,9 +542,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
 
     // MARK: Quitting
 
+    /// Straight from the run loop: what is given back needs the main queue, and the caller may be holding it.
     private func quit() {
         mayQuit = true
-        NSApp.terminate(nil)
+        RunLoop.main.perform(inModes: [.common]) { MainActor.assumeIsolated { NSApp.terminate(nil) } }
     }
 
     func applicationShouldTerminate(_ sender: NSApplication) -> NSApplication.TerminateReply {
@@ -549,12 +574,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
         return .terminateLater
     }
 
-    /// The question belongs to a window: when none is open, the main one comes back for it.
-    private func askToQuit() {
+    /// The question belongs to a window: the one that is being closed, or any open one. When none is open, the main one comes back for it.
+    private func askToQuit(closing window: NSWindow? = nil) {
         guard question == nil else { return }
         let open = windows.map(\.window).filter { $0.isVisible && !$0.isMiniaturized }
         if open.isEmpty { showMainWindow() } else { NSApp.activate() }
-        guard var parent = open.first(where: \.isKeyWindow) ?? open.first ?? mainWindow else { return }
+        guard var parent = window ?? open.first(where: \.isKeyWindow) ?? open.first ?? mainWindow else { return }
         while let sheet = parent.attachedSheet { parent = sheet }
         let alert = NSAlert()
         alert.messageText = L("The timer is running. Quit and cancel it?")
@@ -564,6 +589,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
         alert.beginSheetModal(for: parent) { [self] answer in
             question = nil
             guard answer == .alertFirstButtonReturn else { return }
+            if window != nil { settings.isWindowOpen = false }
             timer.cancel()
             quit()
         }

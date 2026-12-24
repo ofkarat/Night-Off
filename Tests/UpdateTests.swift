@@ -176,6 +176,17 @@ private func answer(_ tag: String, file: URL? = nil, data: Data = Data(), digest
         expect(Release(answer: answer("2.2", file: URL(string: "https://github.com/a.dmg")!, digest: "md5:1"))?.file == nil, "no SHA-256")
         expect(Release(answer: Data("<html>".utf8)) == nil)
     }
+    await test("of the description only the news, in the language of the app") {
+        func news(_ text: String, _ language: String) -> [String]? { Release(answer: answer("2.4", notes: text))?.news(in: language) }
+        let text = "Hello\n### What's new in 2.4\nThree ways.\n\n- **One.** Two\n### Что нового в 2.4\nТри способа.\n### Що нового у 2.4\nТри способи.\n### Install\nOpen the file."
+        equal(news(text, "en"), ["Three ways.", "• One. Two"])
+        equal(news(text, "ru"), ["Три способа."]); equal(news(text, "uk"), ["Три способи."])
+        equal(news(text, "de"), ["Three ways.", "• One. Two"], "no German: English")
+        equal(news("## WHAT’S NEW\r\nOne\r\n## Install\r\nTwo", "ru"), ["One"], "no Russian: English, any case and any apostrophe")
+        equal(news("## Что нового\nОдин", "de"), ["Что нового", "Один"], "neither German nor English: everything")
+        equal(news("What's new\nOne\n## What's newest\nTwo", "en"), ["What's new", "One", "What's newest", "Two"], "no such heading: everything")
+        equal(news("", "en"), [])
+    }
     await test("the one address the app asks, and only files from GitHub") {
         let source = UpdateSource()
         equal(source.latest.absoluteString, "https://api.github.com/repos/ofkarat/Night-Off/releases/latest")

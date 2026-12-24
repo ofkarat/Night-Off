@@ -50,6 +50,19 @@ struct GeneralPage: View {
                     }
                 }
             }
+            Part(title: L("The red button of the window")) {
+                Card(padding: 0) {
+                    VStack(spacing: 0) {
+                        ForEach(CloseAction.allCases, id: \.self) { action in
+                            if action != CloseAction.allCases.first { Divide() }
+                            ChoiceRow(title: action.title, note: action.note(showsInMenuBar: settings.showsInMenuBar), isChosen: settings.closing == action) { settings.closing = action }
+                        }
+                    }
+                    .padding(.horizontal, 14)
+                }
+                .accessibilityElement(children: .contain)
+                .accessibilityLabel(Text(verbatim: L("The red button of the window")))
+            }
             Card(padding: 0) {
                 VStack(spacing: 0) {
                     SettingsRow(title: L("Open at login"), note: loginNeedsApproval ? L("Allow Night Off in System Settings, General, Login Items") : nil) {
@@ -105,6 +118,51 @@ struct GeneralPage: View {
     }
 
     static func warningTitle(_ seconds: Int) -> String { seconds == 0 ? L("Do not warn") : Fmt.words(seconds) }
+}
+
+extension CloseAction {
+    var title: String {
+        switch self {
+        case .menuBar: return L("Goes to the menu bar")
+        case .dock: return L("Stays in the Dock")
+        case .quit: return L("Quits for good")
+        }
+    }
+
+    func note(showsInMenuBar: Bool) -> String {
+        switch self {
+        case .menuBar where !showsInMenuBar: return L("The icon in the menu bar is off, so I stay in the Dock.")
+        case .menuBar: return L("The icon leaves the Dock. The app waits in the menu bar, takes next to nothing and is back in a second.")
+        case .dock: return L("As with most apps: the dot under the icon shows that it is running.")
+        case .quit: return L("Then neither the timer nor Caffeine nor the menu bar work.")
+        }
+    }
+}
+
+/// One of several answers, with an explanation.
+private struct ChoiceRow: View {
+    let title: String
+    let note: String
+    let isChosen: Bool
+    let action: () -> Void
+    @Environment(\.palette) private var palette
+
+    var body: some View {
+        Button(action: action) {
+            SettingsRow(title: title, note: note, sign: { mark }) { EmptyView() }.multilineTextAlignment(.leading)
+        }
+        .buttonStyle(RowButtonStyle())
+        .accessibilityLabel(Text(verbatim: title))
+        .accessibilityHint(Text(verbatim: note))
+        .accessibilityAddTraits(isChosen ? .isSelected : [])
+    }
+
+    /// The line grows inwards: a choice moves nothing.
+    private var mark: some View {
+        Circle()
+            .strokeBorder((isChosen ? palette.accent : palette.secondary).color, lineWidth: isChosen ? 5.5 : 1.5)
+            .frame(width: 18, height: 18)
+    }
 }
 
 /// A picture with its name under it: a theme or an icon.

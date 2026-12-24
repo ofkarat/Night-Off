@@ -8,9 +8,9 @@ import AppKit
 enum DockIcon {
     private static let changed = Notification.Name("com.ab.nightoff.icon")
 
-    /// With a window the app is in the Dock like any other. Without one the menu bar is enough, but somebody who has
-    /// hidden the sign there as well would have no way back.
-    static func isNeeded(hasWindow: Bool, showsInMenuBar: Bool) -> Bool { hasWindow || !showsInMenuBar }
+    /// With a window the app is in the Dock like any other. Without one the menu bar is enough, unless the user wants the icon
+    /// to stay. Somebody who has hidden the sign in the menu bar as well would have no way back.
+    static func isNeeded(hasWindow: Bool, showsInMenuBar: Bool, closing: CloseAction) -> Bool { hasWindow || closing == .dock || !showsInMenuBar }
 
     static func show(_ icon: AppIcon) {
         NSApp.applicationIconImage = AppImages.icon(icon)

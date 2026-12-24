@@ -13,15 +13,16 @@ enum WindowFactory {
     }
 
     static func settings(_ view: SettingsView) -> NSWindow {
-        let window = make(view, title: view.navigation.tab.title, size: SettingsView.size, style: .resizable)
-        window.minSize = SettingsView.smallest
+        let window = make(view, title: view.navigation.tab.title, size: SettingsView.size, style: .resizable), smallest = SettingsView.smallest
+        window.minSize = smallest
         // macOS adds the height of the toolbar to whatever it is given.
-        window.minSize.height = SettingsView.smallest.height - (window.minSize.height - SettingsView.smallest.height)
+        window.floor = CGSize(width: smallest.width, height: smallest.height - (window.minSize.height - smallest.height))
+        window.minSize = window.floor
         return window
     }
 
     /// The window has the size it is given, whatever its content is.
-    private static func make<Content: View>(_ view: Content, title: String, size: CGSize, style: NSWindow.StyleMask = []) -> NSWindow {
+    private static func make<Content: View>(_ view: Content, title: String, size: CGSize, style: NSWindow.StyleMask = []) -> TurnedWindow {
         let frame = CGRect(origin: .zero, size: size)
         let window = TurnedWindow(contentRect: frame, styleMask: style.union([.titled, .closable, .miniaturizable, .fullSizeContentView]), backing: .buffered, defer: true)
         window.title = title
@@ -71,5 +72,11 @@ enum WindowFactory {
 }
 
 private final class TurnedWindow: NSWindow {
+    /// SwiftUI sets both sizes to zero as soon as the window is shown: they never go below this one.
+    var floor = CGSize.zero
+    override var minSize: NSSize { get { super.minSize } set { super.minSize = raised(newValue) } }
+    override var contentMinSize: NSSize { get { super.contentMinSize } set { super.contentMinSize = raised(newValue) } }
+    private func raised(_ size: NSSize) -> NSSize { NSSize(width: max(size.width, floor.width), height: max(size.height, floor.height)) }
+
     override var windowTitlebarLayoutDirection: NSUserInterfaceLayoutDirection { Loc.isRightToLeft ? .rightToLeft : .leftToRight }
 }
