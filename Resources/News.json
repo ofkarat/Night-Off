@@ -1,0 +1,5321 @@
+{
+ "languages": {
+  "en": "English",
+  "uk": "Українська",
+  "ru": "Русский",
+  "de": "Deutsch",
+  "fr": "Français",
+  "es": "Español",
+  "es-419": "Español (Latinoamérica)",
+  "it": "Italiano",
+  "pt-BR": "Português (Brasil)",
+  "pt-PT": "Português (Portugal)",
+  "nl": "Nederlands",
+  "pl": "Polski",
+  "cs": "Čeština",
+  "sk": "Slovenčina",
+  "sl": "Slovenščina",
+  "hr": "Hrvatski",
+  "hu": "Magyar",
+  "ro": "Română",
+  "bg": "Български",
+  "el": "Ελληνικά",
+  "tr": "Türkçe",
+  "sv": "Svenska",
+  "da": "Dansk",
+  "nb": "Norsk bokmål",
+  "fi": "Suomi",
+  "et": "Eesti",
+  "lv": "Latviešu",
+  "lt": "Lietuvių",
+  "ca": "Català",
+  "ja": "日本語",
+  "ko": "한국어",
+  "zh-Hans": "简体中文",
+  "zh-Hant": "繁體中文",
+  "vi": "Tiếng Việt",
+  "th": "ไทย",
+  "id": "Indonesia",
+  "ms": "Bahasa Melayu",
+  "hi": "हिन्दी",
+  "ar": "العربية",
+  "he": "עברית"
+ },
+ "versions": [
+  {
+   "version": "2.5",
+   "stories": {
+    "en": {
+     "intro": "Now I brag about every update in 40 languages. The word “modesty” got lost in translation.",
+     "points": [
+      {
+       "title": "News in your language.",
+       "text": "The update window and the What's New page now speak the same language as the rest of the app. If a joke falls flat, blame the interpreter."
+      }
+     ]
+    },
+    "uk": {
+     "intro": "Тепер я хвалюся оновленнями 40 мовами. Слово «скромність» загубилося під час перекладу.",
+     "points": [
+      {
+       "title": "Новини твоєю мовою.",
+       "text": "Вікно оновлення і сторінка «Що нового» тепер говорять тією ж мовою, що й уся програма. Якщо жарт не смішний, винен перекладач."
+      }
+     ]
+    },
+    "ru": {
+     "intro": "Теперь я хвастаюсь обновлениями на 40 языках. Слово «скромность» потерялось при переводе.",
+     "points": [
+      {
+       "title": "Новости на твоём языке.",
+       "text": "Окно обновления и страница «Что нового» теперь говорят на том же языке, что и вся программа. Если шутка не смешная, виноват переводчик."
+      }
+     ]
+    },
+    "de": {
+     "intro": "Jetzt prahle ich mit jedem Update in 40 Sprachen. Das Wort „Bescheidenheit“ ging bei der Übersetzung verloren.",
+     "points": [
+      {
+       "title": "Neuigkeiten in deiner Sprache.",
+       "text": "Das Update-Fenster und die Seite „Neue Funktionen“ sprechen jetzt dieselbe Sprache wie der Rest der App. Wenn ein Witz nicht zündet, ist der Dolmetscher schuld."
+      }
+     ]
+    },
+    "fr": {
+     "intro": "Maintenant, je me vante de chaque mise à jour en 40 langues. Le mot « modestie » s’est perdu dans la traduction.",
+     "points": [
+      {
+       "title": "Les nouveautés dans ta langue.",
+       "text": "La fenêtre de mise à jour et la page « Nouveautés » parlent maintenant la même langue que le reste de l’app. Si une blague tombe à plat, c’est la faute de l’interprète."
+      }
+     ]
+    },
+    "es": {
+     "intro": "Ahora presumo de cada actualización en 40 idiomas. La palabra «modestia» se perdió en la traducción.",
+     "points": [
+      {
+       "title": "Las novedades, en tu idioma.",
+       "text": "La ventana de actualización y la página «Novedades» hablan ahora el mismo idioma que el resto de la app. Si un chiste no tiene gracia, la culpa es del intérprete."
+      }
+     ]
+    },
+    "es-419": {
+     "intro": "Ahora presumo de cada actualización en 40 idiomas. La palabra “modestia” se perdió en la traducción.",
+     "points": [
+      {
+       "title": "Las novedades, en tu idioma.",
+       "text": "La ventana de actualización y la página “Novedades” hablan ahora el mismo idioma que el resto de la app. Si un chiste no da risa, la culpa es del intérprete."
+      }
+     ]
+    },
+    "it": {
+     "intro": "Ora mi vanto di ogni aggiornamento in 40 lingue. La parola “modestia” si è persa nella traduzione.",
+     "points": [
+      {
+       "title": "Le novità nella tua lingua.",
+       "text": "La finestra di aggiornamento e la pagina “Novità” ora parlano la stessa lingua del resto dell’app. Se una battuta non fa ridere, è colpa dell’interprete."
+      }
+     ]
+    },
+    "pt-BR": {
+     "intro": "Agora eu me gabo de cada atualização em 40 idiomas. A palavra “modéstia” se perdeu na tradução.",
+     "points": [
+      {
+       "title": "Novidades no seu idioma.",
+       "text": "A janela de atualização e a página “Novidades” agora falam o mesmo idioma que o resto do app. Se a piada não tiver graça, a culpa é do intérprete."
+      }
+     ]
+    },
+    "pt-PT": {
+     "intro": "Agora gabo‑me de cada atualização em 40 línguas. A palavra «modéstia» perdeu‑se na tradução.",
+     "points": [
+      {
+       "title": "Novidades na tua língua.",
+       "text": "A janela de atualização e a página «Novidades» falam agora a mesma língua que o resto da aplicação. Se a piada não tiver graça, a culpa é do intérprete."
+      }
+     ]
+    },
+    "nl": {
+     "intro": "Nu schep ik over elke update op in 40 talen. Het woord ‘bescheidenheid’ ging bij het vertalen verloren.",
+     "points": [
+      {
+       "title": "Nieuws in jouw taal.",
+       "text": "Het updatevenster en de pagina ‘Wat is er nieuw’ spreken nu dezelfde taal als de rest van de app. Is een grap niet grappig, dan ligt het aan de tolk."
+      }
+     ]
+    },
+    "pl": {
+     "intro": "Teraz chwalę się każdym uaktualnieniem w 40 językach. Słowo „skromność” zaginęło w tłumaczeniu.",
+     "points": [
+      {
+       "title": "Nowości w twoim języku.",
+       "text": "Okno uaktualnienia i strona „Co nowego” mówią teraz tym samym językiem co reszta aplikacji. Jeśli żart nie śmieszy, to wina tłumacza."
+      }
+     ]
+    },
+    "cs": {
+     "intro": "Teď se chlubím každou aktualizací ve 40 jazycích. Slovo „skromnost“ se ztratilo v překladu.",
+     "points": [
+      {
+       "title": "Novinky ve tvém jazyce.",
+       "text": "Okno aktualizace a stránka „Co je nového“ teď mluví stejným jazykem jako zbytek aplikace. Když vtip není vtipný, může za to tlumočník."
+      }
+     ]
+    },
+    "sk": {
+     "intro": "Teraz sa chválim každou aktualizáciou v 40 jazykoch. Slovo „skromnosť“ sa stratilo v preklade.",
+     "points": [
+      {
+       "title": "Novinky v tvojom jazyku.",
+       "text": "Okno aktualizácie a stránka „Čo je nové“ teraz hovoria rovnakým jazykom ako zvyšok apky. Ak vtip nie je vtipný, môže za to tlmočník."
+      }
+     ]
+    },
+    "sl": {
+     "intro": "Zdaj se z vsako posodobitvijo hvalim v 40 jezikih. Beseda »skromnost« se je izgubila pri prevajanju.",
+     "points": [
+      {
+       "title": "Novosti v tvojem jeziku.",
+       "text": "Okno za posodobitev in stran »Kaj je novega« zdaj govorita isti jezik kot preostali del aplikacije. Če šala ni smešna, je kriv prevajalec."
+      }
+     ]
+    },
+    "hr": {
+     "intro": "Sada se svakim ažuriranjem hvalim na 40 jezika. Riječ „skromnost“ izgubila se u prijevodu.",
+     "points": [
+      {
+       "title": "Novosti na tvom jeziku.",
+       "text": "Prozor ažuriranja i stranica „Što je novo“ sada govore istim jezikom kao i ostatak aplikacije. Ako šala nije smiješna, kriv je prevoditelj."
+      }
+     ]
+    },
+    "hu": {
+     "intro": "Most már 40 nyelven dicsekszem minden frissítéssel. A „szerénység” szó elveszett a fordításban.",
+     "points": [
+      {
+       "title": "Újdonságok a te nyelveden.",
+       "text": "A frissítés ablaka és az „Újdonságok” oldal mostantól ugyanazon a nyelven beszél, mint az app többi része. Ha egy vicc nem ül, a tolmács a hibás."
+      }
+     ]
+    },
+    "ro": {
+     "intro": "Acum mă laud cu fiecare actualizare în 40 de limbi. Cuvântul „modestie” s‑a pierdut la traducere.",
+     "points": [
+      {
+       "title": "Noutăți în limba ta.",
+       "text": "Fereastra de actualizare și pagina „Noutăți” vorbesc acum aceeași limbă ca restul aplicației. Dacă o glumă nu are haz, e vina interpretului."
+      }
+     ]
+    },
+    "bg": {
+     "intro": "Вече се хваля с всяко обновление на 40 езика. Думата „скромност“ се изгуби при превода.",
+     "points": [
+      {
+       "title": "Новини на твоя език.",
+       "text": "Прозорецът за обновление и страницата „Какво ново“ вече говорят на същия език като останалата част от приложението. Ако някоя шега не е смешна, виновен е преводачът."
+      }
+     ]
+    },
+    "el": {
+     "intro": "Τώρα καμαρώνω για κάθε ενημέρωση σε 40 γλώσσες. Η λέξη «σεμνότητα» χάθηκε στη μετάφραση.",
+     "points": [
+      {
+       "title": "Τα νέα στη γλώσσα σου.",
+       "text": "Το παράθυρο ενημέρωσης και η σελίδα «Τι νέο υπάρχει» μιλούν πια την ίδια γλώσσα με την υπόλοιπη εφαρμογή. Αν ένα αστείο δεν είναι αστείο, φταίει ο διερμηνέας."
+      }
+     ]
+    },
+    "tr": {
+     "intro": "Artık her güncellemeyle 40 dilde övünüyorum. “Alçakgönüllülük” kelimesi çeviride kayboldu.",
+     "points": [
+      {
+       "title": "Haberler senin dilinde.",
+       "text": "Güncelleme penceresi ve “Yenilikler” sayfası artık uygulamanın geri kalanıyla aynı dili konuşuyor. Şaka komik değilse suç çevirmende."
+      }
+     ]
+    },
+    "sv": {
+     "intro": "Nu skryter jag om varje uppdatering på 40 språk. Ordet ”blygsamhet” försvann i översättningen.",
+     "points": [
+      {
+       "title": "Nyheter på ditt språk.",
+       "text": "Uppdateringsfönstret och sidan ”Nyheter” talar nu samma språk som resten av appen. Om ett skämt faller platt är det tolkens fel."
+      }
+     ]
+    },
+    "da": {
+     "intro": "Nu praler jeg med hver opdatering på 40 sprog. Ordet “beskedenhed” gik tabt i oversættelsen.",
+     "points": [
+      {
+       "title": "Nyheder på dit sprog.",
+       "text": "Opdateringsvinduet og siden “Nyheder” taler nu samme sprog som resten af appen. Hvis en vittighed falder til jorden, er det tolkens skyld."
+      }
+     ]
+    },
+    "nb": {
+     "intro": "Nå skryter jeg av hver oppdatering på 40 språk. Ordet «beskjedenhet» ble borte i oversettelsen.",
+     "points": [
+      {
+       "title": "Nyheter på ditt språk.",
+       "text": "Oppdateringsvinduet og siden «Nyheter» snakker nå samme språk som resten av appen. Hvis en vits ikke er morsom, er det tolkens feil."
+      }
+     ]
+    },
+    "fi": {
+     "intro": "Nyt kehuskelen jokaisella päivityksellä 40 kielellä. Sana ”vaatimattomuus” katosi käännöksessä.",
+     "points": [
+      {
+       "title": "Uutiset sinun kielelläsi.",
+       "text": "Päivitysikkuna ja sivu ”Uutta” puhuvat nyt samaa kieltä kuin muu appi. Jos vitsi ei naurata, vika on tulkin."
+      }
+     ]
+    },
+    "et": {
+     "intro": "Nüüd kiitlen iga uuendusega 40 keeles. Sõna „tagasihoidlikkus“ läks tõlkes kaduma.",
+     "points": [
+      {
+       "title": "Uudised sinu keeles.",
+       "text": "Uuenduse aken ja leht „Mis on uut“ räägivad nüüd sama keelt mis ülejäänud rakendus. Kui nali naerma ei aja, on süüdi tõlk."
+      }
+     ]
+    },
+    "lv": {
+     "intro": "Tagad es lielos ar katru atjauninājumu 40 valodās. Vārds „pieticība” tulkojumā pazuda.",
+     "points": [
+      {
+       "title": "Jaunumi tavā valodā.",
+       "text": "Atjaunināšanas logs un lapa „Kas jauns” tagad runā tajā pašā valodā kā pārējā lietotne. Ja joks nav smieklīgs, vainīgs ir tulks."
+      }
+     ]
+    },
+    "lt": {
+     "intro": "Dabar kiekvienu naujinimu giriuosi 40 kalbų. Žodis „kuklumas“ pasimetė verčiant.",
+     "points": [
+      {
+       "title": "Naujienos tavo kalba.",
+       "text": "Naujinimo langas ir puslapis „Kas naujo“ dabar kalba ta pačia kalba kaip ir visa programa. Jei pokštas nejuokingas, kaltas vertėjas."
+      }
+     ]
+    },
+    "ca": {
+     "intro": "Ara presumeixo de cada actualització en 40 idiomes. La paraula «modèstia» s’ha perdut en la traducció.",
+     "points": [
+      {
+       "title": "Les novetats, en el teu idioma.",
+       "text": "La finestra d’actualització i la pàgina «Novetats» parlen ara el mateix idioma que la resta de l’app. Si un acudit no fa gràcia, la culpa és de l’intèrpret."
+      }
+     ]
+    },
+    "ja": {
+     "intro": "これからはアップデートのたびに40言語で自慢します。「謙虚」という言葉は翻訳の途中でなくしました。",
+     "points": [
+      {
+       "title": "お知らせもきみの言語で。",
+       "text": "アップデートのウインドウと「新機能」のページが、アプリのほかの部分と同じ言語で話すようになりました。冗談がすべっていたら、通訳のせいです。"
+      }
+     ]
+    },
+    "ko": {
+     "intro": "이제 업데이트할 때마다 40개 언어로 자랑해요. ‘겸손’이라는 단어는 번역하다 잃어버렸어요.",
+     "points": [
+      {
+       "title": "내 언어로 보는 소식.",
+       "text": "업데이트 윈도우와 ‘새로운 기능’ 페이지가 이제 앱의 나머지 부분과 같은 언어로 말해요. 농담이 재미없다면 통역사 탓이에요."
+      }
+     ]
+    },
+    "zh-Hans": {
+     "intro": "现在每次更新我都用40种语言吹嘘。“谦虚”这个词在翻译时弄丢了。",
+     "points": [
+      {
+       "title": "用你的语言讲新鲜事。",
+       "text": "更新窗口和“新功能”页面现在和App其他部分说同一种语言。要是笑话不好笑，那是翻译的错。"
+      }
+     ]
+    },
+    "zh-Hant": {
+     "intro": "現在每次更新我都用40種語言吹噓。「謙虛」這個詞在翻譯時弄丟了。",
+     "points": [
+      {
+       "title": "用你的語言說新消息。",
+       "text": "更新視窗和「新功能」頁面現在和App其他部分說同一種語言。要是笑話不好笑，那是翻譯的錯。"
+      }
+     ]
+    },
+    "vi": {
+     "intro": "Giờ mình khoe từng bản cập nhật bằng 40 ngôn ngữ. Từ “khiêm tốn” đã thất lạc khi dịch.",
+     "points": [
+      {
+       "title": "Tin mới bằng ngôn ngữ của bạn.",
+       "text": "Cửa sổ cập nhật và trang “Có gì mới” giờ nói cùng ngôn ngữ với phần còn lại của ứng dụng. Nếu câu đùa không buồn cười, lỗi là của phiên dịch viên."
+      }
+     ]
+    },
+    "th": {
+     "intro": "ตอนนี้ผมอวดทุกอัปเดตได้ 40 ภาษาแล้ว คำว่า “ถ่อมตัว” หล่นหายไประหว่างแปล",
+     "points": [
+      {
+       "title": "ข่าวในภาษาของคุณ",
+       "text": "หน้าต่างอัปเดตและหน้า “มีอะไรใหม่” พูดภาษาเดียวกับส่วนอื่นของแอปแล้ว ถ้ามุกไหนไม่ขำ ให้โทษล่าม"
+      }
+     ]
+    },
+    "id": {
+     "intro": "Sekarang aku menyombongkan setiap pembaruan dalam 40 bahasa. Kata “rendah hati” hilang saat diterjemahkan.",
+     "points": [
+      {
+       "title": "Kabar baru dalam bahasamu.",
+       "text": "Jendela pembaruan dan halaman “Yang Baru” sekarang berbicara dalam bahasa yang sama dengan bagian lain app ini. Kalau leluconnya tidak lucu, salahkan penerjemahnya."
+      }
+     ]
+    },
+    "ms": {
+     "intro": "Sekarang saya bermegah dengan setiap kemas kini dalam 40 bahasa. Perkataan “rendah diri” hilang semasa diterjemah.",
+     "points": [
+      {
+       "title": "Berita dalam bahasa awak.",
+       "text": "Tetingkap kemas kini dan halaman “Perkara Baharu” kini bertutur dalam bahasa yang sama dengan bahagian lain app ini. Kalau jenaka tidak lucu, salahkan jurubahasa."
+      }
+     ]
+    },
+    "hi": {
+     "intro": "अब मैं हर अपडेट की शेख़ी 40 भाषाओं में बघारता हूँ। “विनम्रता” शब्द अनुवाद में कहीं खो गया।",
+     "points": [
+      {
+       "title": "ख़बरें तुम्हारी भाषा में।",
+       "text": "अपडेट की विंडो और “नया क्या है” पेज अब वही भाषा बोलते हैं जो बाक़ी ऐप बोलता है। अगर मज़ाक़ पर हँसी न आए, तो ग़लती दुभाषिए की है।"
+      }
+     ]
+    },
+    "ar": {
+     "intro": "صرتُ أتباهى بكل تحديث بـ 40 لغة. أما كلمة «التواضع» فضاعت في الترجمة.",
+     "points": [
+      {
+       "title": "الأخبار بلغتك.",
+       "text": "نافذة التحديث وصفحة «ما الجديد» تتحدثان الآن لغة بقية التطبيق نفسها. وإن لم تُضحكك نكتة، فالذنب ذنب المترجم."
+      }
+     ]
+    },
+    "he": {
+     "intro": "עכשיו אני מתרברב בכל עדכון ב-40 שפות. המילה ״צניעות״ אבדה בתרגום.",
+     "points": [
+      {
+       "title": "החדשות בשפה שלך.",
+       "text": "חלון העדכון והעמוד ״מה חדש״ מדברים עכשיו באותה שפה כמו שאר היישום. אם בדיחה לא מצחיקה, המתורגמן אשם."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "version": "2.4",
+   "stories": {
+    "en": {
+     "intro": "There was only one way to say good night to the app. Now there are three.",
+     "points": [
+      {
+       "title": "The red button is up to you.",
+       "text": "The app goes up into the menu bar, stays in the Dock or leaves for good. In the first two cases it is not asleep, it is only pretending."
+      },
+      {
+       "title": "Settings that do not crumple.",
+       "text": "Their window could be squeezed like a pillow. Now it stops while every button still fits."
+      },
+      {
+       "title": "Updates without the lecture.",
+       "text": "Their window used to read out the whole page from GitHub, instructions included. Now it only tells you what is new."
+      }
+     ]
+    },
+    "uk": {
+     "intro": "Попрощатися з програмою на ніч можна було лише одним способом. Тепер їх три.",
+     "points": [
+      {
+       "title": "Червона кнопка слухається тебе.",
+       "text": "Програма йде в рядок меню, залишається в Dock або закривається зовсім. У перших двох випадках вона не спить, а лише прикидається."
+      },
+      {
+       "title": "Параметри більше не мнуться.",
+       "text": "Їхнє вікно можна було стиснути, як подушку. Тепер воно зупиняється, поки всі кнопки ще вміщаються."
+      },
+      {
+       "title": "Оновлення без лекцій.",
+       "text": "Раніше їхнє вікно зачитувало всю сторінку з GitHub разом з інструкцією. Тепер розповідає лише про нове."
+      }
+     ]
+    },
+    "ru": {
+     "intro": "Попрощаться с программой на ночь можно было только одним способом. Теперь их три.",
+     "points": [
+      {
+       "title": "Красная кнопка слушается тебя.",
+       "text": "Программа уходит в строку меню, остаётся в Dock или закрывается совсем. В первых двух случаях она не спит, а только притворяется."
+      },
+      {
+       "title": "Настройки больше не мнутся.",
+       "text": "Их окно можно было сжать, как подушку. Теперь оно останавливается, пока все кнопки ещё помещаются."
+      },
+      {
+       "title": "Обновления без лекций.",
+       "text": "Раньше их окно зачитывало всю страницу с GitHub вместе с инструкцией. Теперь рассказывает только о новом."
+      }
+     ]
+    },
+    "de": {
+     "intro": "Bisher konnte man der App nur auf eine Art gute Nacht sagen. Jetzt sind es drei.",
+     "points": [
+      {
+       "title": "Die rote Taste hört auf dich.",
+       "text": "Die App geht in die Menüleiste, bleibt im Dock oder wird ganz beendet. In den ersten beiden Fällen schläft sie nicht, sie tut nur so."
+      },
+      {
+       "title": "Einstellungen, die nicht knittern.",
+       "text": "Ihr Fenster ließ sich zusammendrücken wie ein Kissen. Jetzt ist Schluss, bevor die erste Taste nicht mehr hineinpasst."
+      },
+      {
+       "title": "Updates ohne Vortrag.",
+       "text": "Früher las ihr Fenster die ganze GitHub-Seite vor, samt Anleitung. Jetzt erzählt es nur noch, was neu ist."
+      }
+     ]
+    },
+    "fr": {
+     "intro": "Il n’y avait qu’une façon de dire bonne nuit à l’app. Maintenant, il y en a trois.",
+     "points": [
+      {
+       "title": "Le bouton rouge t’obéit.",
+       "text": "L’app passe dans la barre des menus, reste dans le Dock ou quitte pour de bon. Dans les deux premiers cas, elle ne dort pas, elle fait semblant."
+      },
+      {
+       "title": "Des réglages infroissables.",
+       "text": "On pouvait écraser leur fenêtre comme un oreiller. Maintenant, elle s’arrête avant que les boutons ne débordent."
+      },
+      {
+       "title": "Des mises à jour sans sermon.",
+       "text": "Avant, leur fenêtre lisait toute la page GitHub à voix haute, mode d’emploi compris. Maintenant, elle ne raconte que les nouveautés."
+      }
+     ]
+    },
+    "es": {
+     "intro": "Solo había una forma de darle las buenas noches a la app. Ahora hay tres.",
+     "points": [
+      {
+       "title": "El botón rojo te hace caso.",
+       "text": "La app se va a la barra de menús, se queda en el Dock o se cierra del todo. En los dos primeros casos no duerme, solo se hace la dormida."
+      },
+      {
+       "title": "Ajustes que no se arrugan.",
+       "text": "Su ventana se podía estrujar como una almohada. Ahora se detiene antes de que algún botón se quede fuera."
+      },
+      {
+       "title": "Actualizaciones sin sermones.",
+       "text": "Antes su ventana leía en voz alta toda la página de GitHub, instrucciones incluidas. Ahora solo cuenta lo nuevo."
+      }
+     ]
+    },
+    "es-419": {
+     "intro": "Solo había una forma de darle las buenas noches a la app. Ahora hay tres.",
+     "points": [
+      {
+       "title": "El botón rojo te hace caso.",
+       "text": "La app se va a la barra de menús, se queda en el Dock o se cierra del todo. En los dos primeros casos no duerme, solo se hace la dormida."
+      },
+      {
+       "title": "Una configuración que no se arruga.",
+       "text": "Su ventana se podía aplastar como una almohada. Ahora se detiene antes de que algún botón se quede afuera."
+      },
+      {
+       "title": "Actualizaciones sin sermones.",
+       "text": "Antes su ventana leía en voz alta toda la página de GitHub, con instrucciones y todo. Ahora solo cuenta lo nuevo."
+      }
+     ]
+    },
+    "it": {
+     "intro": "C’era un solo modo di dare la buonanotte all’app. Ora ce ne sono tre.",
+     "points": [
+      {
+       "title": "Il pulsante rosso ti dà retta.",
+       "text": "L’app va nella barra dei menu, resta nel Dock o si chiude del tutto. Nei primi due casi non dorme, fa solo finta."
+      },
+      {
+       "title": "Impostazioni che non si stropicciano.",
+       "text": "La loro finestra si poteva schiacciare come un cuscino. Ora si ferma prima che qualche pulsante resti fuori."
+      },
+      {
+       "title": "Aggiornamenti senza la predica.",
+       "text": "Prima la loro finestra leggeva ad alta voce tutta la pagina di GitHub, istruzioni comprese. Ora racconta solo le novità."
+      }
+     ]
+    },
+    "pt-BR": {
+     "intro": "Só havia um jeito de dar boa-noite ao app. Agora são três.",
+     "points": [
+      {
+       "title": "O botão vermelho obedece a você.",
+       "text": "O app vai para a barra de menus, fica no Dock ou fecha de vez. Nos dois primeiros casos ele não está dormindo, só está fingindo."
+      },
+      {
+       "title": "Ajustes que não amassam.",
+       "text": "Dava para espremer a janela deles como um travesseiro. Agora ela para antes que algum botão fique de fora."
+      },
+      {
+       "title": "Atualizações sem sermão.",
+       "text": "Antes a janela delas lia em voz alta a página inteira do GitHub, com instruções e tudo. Agora só conta o que há de novo."
+      }
+     ]
+    },
+    "pt-PT": {
+     "intro": "Só havia uma maneira de dar as boas‑noites à aplicação. Agora há três.",
+     "points": [
+      {
+       "title": "O botão vermelho faz o que tu queres.",
+       "text": "A aplicação vai para a barra de menus, fica na Dock ou fecha de vez. Nos dois primeiros casos não está a dormir, só está a fingir."
+      },
+      {
+       "title": "Definições que não se amarrotam.",
+       "text": "Podias espremer a janela delas como uma almofada. Agora ela para antes que algum botão fique de fora."
+      },
+      {
+       "title": "Atualizações sem sermão.",
+       "text": "Antes, a janela delas lia em voz alta a página inteira do GitHub, com instruções e tudo. Agora só conta o que há de novo."
+      }
+     ]
+    },
+    "nl": {
+     "intro": "Je kon de app maar op één manier welterusten zeggen. Nu op drie.",
+     "points": [
+      {
+       "title": "De rode knop luistert naar jou.",
+       "text": "De app gaat naar de menubalk, blijft in het Dock of stopt helemaal. In de eerste twee gevallen slaapt hij niet, hij doet alsof."
+      },
+      {
+       "title": "Instellingen die niet kreuken.",
+       "text": "Je kon hun venster samenknijpen als een kussen. Nu stopt het voordat een knop er niet meer in past."
+      },
+      {
+       "title": "Updates zonder preek.",
+       "text": "Vroeger las hun venster de hele GitHub-pagina voor, inclusief handleiding. Nu vertelt het alleen nog wat er nieuw is."
+      }
+     ]
+    },
+    "pl": {
+     "intro": "Aplikacji można było powiedzieć dobranoc tylko na jeden sposób. Teraz są trzy.",
+     "points": [
+      {
+       "title": "Czerwony przycisk słucha się ciebie.",
+       "text": "Aplikacja przechodzi na pasek menu, zostaje w Docku albo kończy działanie na dobre. W dwóch pierwszych przypadkach nie śpi, tylko udaje."
+      },
+      {
+       "title": "Ustawienia, które się nie gniotą.",
+       "text": "Ich okno dało się zgnieść jak poduszkę. Teraz zatrzymuje się, póki wszystkie przyciski jeszcze się mieszczą."
+      },
+      {
+       "title": "Uaktualnienia bez wykładu.",
+       "text": "Dawniej ich okno odczytywało całą stronę z GitHuba razem z instrukcją. Teraz opowiada tylko o nowościach."
+      }
+     ]
+    },
+    "cs": {
+     "intro": "Aplikaci šlo popřát dobrou noc jen jedním způsobem. Teď jsou tři.",
+     "points": [
+      {
+       "title": "Červené tlačítko tě poslouchá.",
+       "text": "Aplikace přejde do řádku nabídek, zůstane v Docku, nebo se ukončí úplně. V prvních dvou případech nespí, jen to předstírá."
+      },
+      {
+       "title": "Nastavení, které se nemačká.",
+       "text": "Jeho okno šlo zmáčknout jako polštář. Teď se zastaví, dokud se do něj všechna tlačítka ještě vejdou."
+      },
+      {
+       "title": "Aktualizace bez přednášek.",
+       "text": "Dřív jejich okno předčítalo celou stránku z GitHubu i s návodem. Teď mluví jen o tom, co je nové."
+      }
+     ]
+    },
+    "sk": {
+     "intro": "Apke sa dalo zaželať dobrú noc len jedným spôsobom. Teraz sú tri.",
+     "points": [
+      {
+       "title": "Červené tlačidlo ťa počúva.",
+       "text": "Apka prejde do lišty, zostane v Docku alebo sa ukončí úplne. V prvých dvoch prípadoch nespí, len to predstiera."
+      },
+      {
+       "title": "Nastavenia, ktoré sa nekrčia.",
+       "text": "Ich okno sa dalo stlačiť ako vankúš. Teraz sa zastaví, kým sa doň všetky tlačidlá ešte zmestia."
+      },
+      {
+       "title": "Aktualizácie bez prednášok.",
+       "text": "Kedysi ich okno predčítalo celú stránku z GitHubu aj s návodom. Teraz hovorí len o tom, čo je nové."
+      }
+     ]
+    },
+    "sl": {
+     "intro": "Aplikaciji se je dalo zaželeti lahko noč samo na en način. Zdaj so trije.",
+     "points": [
+      {
+       "title": "Rdeči gumb te uboga.",
+       "text": "Aplikacija gre v menijsko vrstico, ostane v Docku ali se zapre povsem. V prvih dveh primerih ne spi, samo dela se, da spi."
+      },
+      {
+       "title": "Nastavitve, ki se ne mečkajo.",
+       "text": "Njihovo okno se je dalo stisniti kot blazino. Zdaj se ustavi, dokler so vsi gumbi še na svojem mestu."
+      },
+      {
+       "title": "Posodobitve brez predavanj.",
+       "text": "Prej je njihovo okno na glas bralo celo stran z GitHuba, skupaj z navodili. Zdaj pove samo, kaj je novega."
+      }
+     ]
+    },
+    "hr": {
+     "intro": "Aplikaciji se laku noć moglo zaželjeti samo na jedan način. Sada ih je tri.",
+     "points": [
+      {
+       "title": "Crvena tipka sluša tebe.",
+       "text": "Aplikacija ide na traku s izbornicima, ostaje u Docku ili se zatvara potpuno. U prva dva slučaja ne spava, samo se pretvara."
+      },
+      {
+       "title": "Postavke koje se ne gužvaju.",
+       "text": "Njihov se prozor mogao stisnuti kao jastuk. Sada se zaustavi dok još ima mjesta za sve tipke."
+      },
+      {
+       "title": "Ažuriranja bez predavanja.",
+       "text": "Prije je njihov prozor naglas čitao cijelu stranicu s GitHuba, zajedno s uputama. Sada govori samo o novostima."
+      }
+     ]
+    },
+    "hu": {
+     "intro": "Eddig csak egyféleképpen lehetett jó éjszakát kívánni az appnak. Most már háromféleképpen.",
+     "points": [
+      {
+       "title": "A piros gomb rád hallgat.",
+       "text": "Az app a menüsorba megy, a Dockban marad, vagy végleg kilép. Az első két esetben nem alszik, csak úgy tesz."
+      },
+      {
+       "title": "Beállítások, amelyek nem gyűrődnek.",
+       "text": "Az ablakukat össze lehetett nyomni, mint egy párnát. Most megáll, amíg még minden gomb elfér benne."
+      },
+      {
+       "title": "Frissítések kiselőadás nélkül.",
+       "text": "Régen az ablakuk az egész GitHub-oldalt felolvasta, útmutatóval együtt. Most csak az újdonságokról mesél."
+      }
+     ]
+    },
+    "ro": {
+     "intro": "Exista un singur fel de a‑i spune aplicației noapte bună. Acum sunt trei.",
+     "points": [
+      {
+       "title": "Butonul roșu te ascultă pe tine.",
+       "text": "Aplicația trece în bara de meniu, rămâne în Dock sau se închide de tot. În primele două cazuri nu doarme, doar se preface."
+      },
+      {
+       "title": "Configurări care nu se șifonează.",
+       "text": "Fereastra lor se putea strivi ca o pernă. Acum se oprește înainte ca vreun buton să rămână pe dinafară."
+      },
+      {
+       "title": "Actualizări fără predici.",
+       "text": "Înainte, fereastra lor citea cu voce tare toată pagina de pe GitHub, cu instrucțiuni cu tot. Acum povestește doar ce e nou."
+      }
+     ]
+    },
+    "bg": {
+     "intro": "Можеше да пожелаеш лека нощ на приложението само по един начин. Вече са три.",
+     "points": [
+      {
+       "title": "Червеният бутон слуша теб.",
+       "text": "Приложението отива в лентата с менюта, остава в Dock или се затваря напълно. В първите два случая не спи, а само се преструва."
+      },
+      {
+       "title": "Настройки, които не се мачкат.",
+       "text": "Прозорецът им можеше да се смачка като възглавница. Сега спира, докато всички бутони още се побират."
+      },
+      {
+       "title": "Обновления без лекции.",
+       "text": "Преди прозорецът им четеше на глас цялата страница от GitHub заедно с инструкциите. Сега разказва само за новото."
+      }
+     ]
+    },
+    "el": {
+     "intro": "Υπήρχε μόνο ένας τρόπος να πεις καληνύχτα στην εφαρμογή. Τώρα υπάρχουν τρεις.",
+     "points": [
+      {
+       "title": "Το κόκκινο κουμπί ακούει εσένα.",
+       "text": "Η εφαρμογή πηγαίνει στη γραμμή μενού, μένει στο Dock ή τερματίζεται οριστικά. Στις δύο πρώτες περιπτώσεις δεν κοιμάται, απλώς κάνει πως κοιμάται."
+      },
+      {
+       "title": "Ρυθμίσεις που δεν τσαλακώνονται.",
+       "text": "Μπορούσες να ζουλήξεις το παράθυρό τους σαν μαξιλάρι. Τώρα σταματά εκεί που χωρούν ακόμη όλα τα κουμπιά."
+      },
+      {
+       "title": "Ενημερώσεις χωρίς διάλεξη.",
+       "text": "Παλιά το παράθυρό τους διάβαζε ολόκληρη τη σελίδα του GitHub, μαζί με τις οδηγίες. Τώρα λέει μόνο τι νέο υπάρχει."
+      }
+     ]
+    },
+    "tr": {
+     "intro": "Uygulamaya iyi geceler demenin tek bir yolu vardı. Artık üç yolu var.",
+     "points": [
+      {
+       "title": "Kırmızı düğme senin sözünü dinliyor.",
+       "text": "Uygulama menü çubuğuna gider, Dock’ta kalır ya da tamamen kapanır. İlk iki durumda uyumuyor, sadece uyuyor numarası yapıyor."
+      },
+      {
+       "title": "Buruşmayan ayarlar.",
+       "text": "Ayarlar penceresi yastık gibi ezilebiliyordu. Artık bütün düğmeler hâlâ sığarken küçülmeyi bırakıyor."
+      },
+      {
+       "title": "Nutuk çekmeyen güncellemeler.",
+       "text": "Eskiden güncelleme penceresi GitHub sayfasını talimatlarıyla birlikte baştan sona okurdu. Artık yalnızca yenilikleri anlatıyor."
+      }
+     ]
+    },
+    "sv": {
+     "intro": "Det fanns bara ett sätt att säga god natt till appen. Nu finns det tre.",
+     "points": [
+      {
+       "title": "Den röda knappen lyder dig.",
+       "text": "Appen går till menyraden, stannar i Dock eller avslutas helt. I de två första fallen sover den inte, den bara låtsas."
+      },
+      {
+       "title": "Inställningar som inte skrynklar sig.",
+       "text": "Deras fönster gick att klämma ihop som en kudde. Nu tar det stopp medan alla knappar fortfarande får plats."
+      },
+      {
+       "title": "Uppdateringar utan föreläsning.",
+       "text": "Förr läste deras fönster upp hela GitHub-sidan, instruktioner och allt. Nu berättar det bara vad som är nytt."
+      }
+     ]
+    },
+    "da": {
+     "intro": "Der var kun én måde at sige godnat til appen på. Nu er der tre.",
+     "points": [
+      {
+       "title": "Den røde knap lytter til dig.",
+       "text": "Appen går op i menulinjen, bliver i Dock eller slutter helt. I de to første tilfælde sover den ikke, den lader bare som om."
+      },
+      {
+       "title": "Indstillinger, der ikke krøller.",
+       "text": "Man kunne mase deres vindue sammen som en pude. Nu stopper det, mens alle knapper stadig kan være der."
+      },
+      {
+       "title": "Opdateringer uden foredrag.",
+       "text": "Før læste deres vindue hele GitHub-siden højt, inklusive vejledningen. Nu fortæller det kun, hvad der er nyt."
+      }
+     ]
+    },
+    "nb": {
+     "intro": "Det fantes bare én måte å si god natt til appen på. Nå er det tre.",
+     "points": [
+      {
+       "title": "Den røde knappen hører på deg.",
+       "text": "Appen går til menylinjen, blir i Dock eller avsluttes helt. I de to første tilfellene sover den ikke, den bare later som."
+      },
+      {
+       "title": "Innstillinger som ikke krøller seg.",
+       "text": "Vinduet deres kunne klemmes sammen som en pute. Nå stopper det mens alle knappene fortsatt får plass."
+      },
+      {
+       "title": "Oppdateringer uten foredrag.",
+       "text": "Før leste vinduet deres opp hele GitHub-siden, bruksanvisningen inkludert. Nå forteller det bare hva som er nytt."
+      }
+     ]
+    },
+    "fi": {
+     "intro": "Apille saattoi toivottaa hyvää yötä vain yhdellä tavalla. Nyt tapoja on kolme.",
+     "points": [
+      {
+       "title": "Punainen painike tottelee sinua.",
+       "text": "Appi siirtyy valikkoriville, jää Dockiin tai lopettaa kokonaan. Kahdessa ensimmäisessä tapauksessa se ei nuku, se vain esittää nukkuvaa."
+      },
+      {
+       "title": "Rypistymättömät asetukset.",
+       "text": "Niiden ikkunan saattoi puristaa kasaan kuin tyynyn. Nyt se pysähtyy, kun kaikki painikkeet vielä mahtuvat."
+      },
+      {
+       "title": "Päivitykset ilman luentoa.",
+       "text": "Ennen niiden ikkuna luki ääneen koko GitHub-sivun ohjeineen. Nyt se kertoo vain, mikä on uutta."
+      }
+     ]
+    },
+    "et": {
+     "intro": "Rakendusele sai head ööd soovida ainult ühel viisil. Nüüd on neid kolm.",
+     "points": [
+      {
+       "title": "Punane nupp kuulab sind.",
+       "text": "Rakendus läheb menüüribale, jääb Docki või sulgub täielikult. Kahel esimesel juhul ta ei maga, vaid ainult teeskleb."
+      },
+      {
+       "title": "Seaded, mis ei kortsu.",
+       "text": "Nende akent sai kokku suruda nagu patja. Nüüd peatub see, enne kui mõni nupp välja jääb."
+      },
+      {
+       "title": "Uuendused ilma loenguta.",
+       "text": "Varem luges nende aken ette kogu GitHubi lehe koos juhendiga. Nüüd räägib ainult sellest, mis on uut."
+      }
+     ]
+    },
+    "lv": {
+     "intro": "Lietotnei varēja novēlēt labu nakti tikai vienā veidā. Tagad ir trīs.",
+     "points": [
+      {
+       "title": "Sarkanā poga klausa tev.",
+       "text": "Lietotne pāriet uz izvēlņu joslu, paliek Dock vai aizveras pavisam. Pirmajos divos gadījumos tā neguļ, tikai izliekas."
+      },
+      {
+       "title": "Iestatījumi, kas neburzās.",
+       "text": "To logu varēja saspiest kā spilvenu. Tagad tas apstājas, kamēr visas pogas vēl ietilpst."
+      },
+      {
+       "title": "Atjauninājumi bez lekcijām.",
+       "text": "Agrāk to logs nolasīja priekšā visu GitHub lapu kopā ar instrukciju. Tagad tas stāsta tikai par jauno."
+      }
+     ]
+    },
+    "lt": {
+     "intro": "Palinkėti programai labos nakties buvo galima tik vienu būdu. Dabar jų trys.",
+     "points": [
+      {
+       "title": "Raudonas mygtukas klauso tavęs.",
+       "text": "Programa pereina į meniu juostą, lieka „Dock“ arba užsidaro visiškai. Pirmais dviem atvejais ji nemiega, tik apsimeta."
+      },
+      {
+       "title": "Nustatymai, kurie nesiglamžo.",
+       "text": "Jų langą buvo galima suspausti kaip pagalvę. Dabar jis sustoja, kol visi mygtukai dar telpa."
+      },
+      {
+       "title": "Naujinimai be paskaitų.",
+       "text": "Anksčiau jų langas perskaitydavo visą „GitHub“ puslapį kartu su instrukcija. Dabar pasakoja tik apie tai, kas nauja."
+      }
+     ]
+    },
+    "ca": {
+     "intro": "Només hi havia una manera de dir bona nit a l’app. Ara n’hi ha tres.",
+     "points": [
+      {
+       "title": "El botó vermell et fa cas.",
+       "text": "L’app va a la barra de menús, es queda al Dock o es tanca del tot. En els dos primers casos no dorm, només ho fa veure."
+      },
+      {
+       "title": "Una configuració que no s’arruga.",
+       "text": "La seva finestra es podia esclafar com un coixí. Ara s’atura abans que algun botó es quedi fora."
+      },
+      {
+       "title": "Actualitzacions sense sermons.",
+       "text": "Abans la seva finestra llegia en veu alta tota la pàgina de GitHub, instruccions incloses. Ara només explica què hi ha de nou."
+      }
+     ]
+    },
+    "ja": {
+     "intro": "アプリに「おやすみ」を言う方法は1つだけでした。今は3つあります。",
+     "points": [
+      {
+       "title": "赤いボタンはきみしだい。",
+       "text": "アプリはメニューバーに移るか、Dockに残るか、完全に終了します。最初の2つでは眠っていません。寝たふりです。"
+      },
+      {
+       "title": "しわにならない設定。",
+       "text": "設定のウインドウは、前は枕みたいに押しつぶせました。今は、すべてのボタンが収まるところで止まります。"
+      },
+      {
+       "title": "お説教なしのアップデート。",
+       "text": "前はGitHubのページを説明書ごと全部読み上げていました。今は新しいことだけを話します。"
+      }
+     ]
+    },
+    "ko": {
+     "intro": "앱에 잘 자라고 인사하는 방법이 하나뿐이었어요. 이제 세 가지예요.",
+     "points": [
+      {
+       "title": "빨간색 버튼은 시키는 대로 해요.",
+       "text": "앱이 메뉴 막대로 이동하거나, Dock에 남거나, 완전히 종료돼요. 처음 두 경우에는 자는 게 아니라 자는 척하는 거예요."
+      },
+      {
+       "title": "구겨지지 않는 설정.",
+       "text": "예전에는 설정 윈도우를 베개처럼 찌그러뜨릴 수 있었어요. 이제는 모든 버튼이 들어가는 크기에서 멈춰요."
+      },
+      {
+       "title": "설교 없는 업데이트.",
+       "text": "예전에는 업데이트 윈도우가 GitHub 페이지를 설명서까지 통째로 읽어 줬어요. 이제는 새로운 것만 이야기해요."
+      }
+     ]
+    },
+    "zh-Hans": {
+     "intro": "以前跟App说晚安只有一种方式。现在有三种。",
+     "points": [
+      {
+       "title": "红色按钮听你的。",
+       "text": "App可以进入菜单栏、留在程序坞，或者彻底退出。前两种情况下它没睡，只是在装睡。"
+      },
+      {
+       "title": "不会起皱的设置。",
+       "text": "设置窗口以前能像枕头一样被压扁。现在缩到刚好放得下所有按钮，它就会停住。"
+      },
+      {
+       "title": "不再说教的更新。",
+       "text": "更新窗口以前会把整个GitHub页面连同说明一起念一遍。现在只说有什么新东西。"
+      }
+     ]
+    },
+    "zh-Hant": {
+     "intro": "以前跟App說晚安只有一種方式。現在有三種。",
+     "points": [
+      {
+       "title": "紅色按鈕聽你的。",
+       "text": "App可以進入選單列、留在Dock，或是徹底結束。前兩種情況下它沒睡，只是在裝睡。"
+      },
+      {
+       "title": "不會起皺的設定。",
+       "text": "設定視窗以前能像枕頭一樣被壓扁。現在縮到剛好放得下所有按鈕，它就會停住。"
+      },
+      {
+       "title": "不再說教的更新。",
+       "text": "更新視窗以前會把整個GitHub頁面連同說明一起唸一遍。現在只說有什麼新東西。"
+      }
+     ]
+    },
+    "vi": {
+     "intro": "Trước đây chỉ có một cách chúc ứng dụng ngủ ngon. Giờ có ba cách.",
+     "points": [
+      {
+       "title": "Nút màu đỏ nghe lời bạn.",
+       "text": "Ứng dụng chuyển lên thanh menu, ở lại trong Dock hoặc thoát hẳn. Trong hai trường hợp đầu, nó không ngủ mà chỉ giả vờ ngủ."
+      },
+      {
+       "title": "Cài đặt không còn bị nhàu.",
+       "text": "Trước đây cửa sổ cài đặt có thể bị bóp bẹp như chiếc gối. Giờ nó dừng lại khi mọi nút vẫn còn đủ chỗ."
+      },
+      {
+       "title": "Cập nhật không kèm bài giảng.",
+       "text": "Trước đây cửa sổ cập nhật đọc to cả trang GitHub, kèm luôn hướng dẫn. Giờ nó chỉ kể những gì mới."
+      }
+     ]
+    },
+    "th": {
+     "intro": "เมื่อก่อนบอกราตรีสวัสดิ์กับแอปได้แค่วิธีเดียว ตอนนี้มีสามวิธี",
+     "points": [
+      {
+       "title": "ปุ่มสีแดงเชื่อฟังคุณ",
+       "text": "แอปจะไปอยู่ในแถบเมนู อยู่ใน Dock ต่อไป หรือออกไปเลย สองแบบแรกมันไม่ได้หลับ แค่แกล้งหลับ"
+      },
+      {
+       "title": "การตั้งค่าที่ไม่ยับ",
+       "text": "เมื่อก่อนหน้าต่างการตั้งค่าบีบได้เหมือนหมอน ตอนนี้มันจะหยุดในจุดที่ปุ่มทั้งหมดยังมีที่พอ"
+      },
+      {
+       "title": "อัปเดตแบบไม่เทศนา",
+       "text": "เมื่อก่อนหน้าต่างอัปเดตอ่านหน้า GitHub ให้ฟังทั้งหน้า รวมถึงวิธีติดตั้ง ตอนนี้บอกแค่ว่ามีอะไรใหม่"
+      }
+     ]
+    },
+    "id": {
+     "intro": "Dulu hanya ada satu cara mengucapkan selamat tidur ke app ini. Sekarang ada tiga.",
+     "points": [
+      {
+       "title": "Tombol merah menurut padamu.",
+       "text": "App pindah ke bar menu, tetap di Dock, atau ditutup sepenuhnya. Pada dua kasus pertama ia tidak tidur, hanya pura-pura."
+      },
+      {
+       "title": "Pengaturan yang tidak kusut.",
+       "text": "Jendelanya dulu bisa diremas seperti bantal. Sekarang ia berhenti mengecil saat semua tombol masih muat."
+      },
+      {
+       "title": "Pembaruan tanpa ceramah.",
+       "text": "Dulu jendelanya membacakan seluruh halaman GitHub, lengkap dengan petunjuknya. Sekarang ia hanya menceritakan yang baru."
+      }
+     ]
+    },
+    "ms": {
+     "intro": "Dahulu hanya ada satu cara untuk mengucapkan selamat malam kepada app ini. Sekarang ada tiga.",
+     "points": [
+      {
+       "title": "Butang merah ikut cakap awak.",
+       "text": "App beralih ke bar menu, kekal dalam Dock atau ditutup sepenuhnya. Dalam dua keadaan pertama ia tidak tidur, cuma berpura-pura."
+      },
+      {
+       "title": "Seting yang tidak renyuk.",
+       "text": "Tetingkapnya dahulu boleh dipicit seperti bantal. Kini ia berhenti mengecil ketika semua butang masih muat."
+      },
+      {
+       "title": "Kemas kini tanpa syarahan.",
+       "text": "Dahulu tetingkapnya membacakan seluruh halaman GitHub, termasuk arahannya. Kini ia hanya memberitahu apa yang baharu."
+      }
+     ]
+    },
+    "hi": {
+     "intro": "ऐप को शुभ रात्रि कहने का एक ही तरीक़ा था। अब तीन हैं।",
+     "points": [
+      {
+       "title": "लाल बटन तुम्हारी सुनता है।",
+       "text": "ऐप मेनू बार में चला जाता है, Dock में रहता है या पूरी तरह बंद हो जाता है। पहले दो मामलों में वह सोता नहीं, बस सोने का नाटक करता है।"
+      },
+      {
+       "title": "सेटिंग जिसमें सिलवटें नहीं पड़तीं।",
+       "text": "उसकी विंडो को तकिए की तरह दबाया जा सकता था। अब वह वहीं रुक जाती है जहाँ तक सारे बटन समा सकें।"
+      },
+      {
+       "title": "बिना भाषण के अपडेट।",
+       "text": "पहले उसकी विंडो GitHub का पूरा पेज निर्देशों समेत पढ़कर सुनाती थी। अब वह सिर्फ़ नई बातें बताती है।"
+      }
+     ]
+    },
+    "ar": {
+     "intro": "كانت هناك طريقة واحدة فقط لتقول للتطبيق: «تصبح على خير». صارت الآن ثلاثًا.",
+     "points": [
+      {
+       "title": "الزر الأحمر يطيعك.",
+       "text": "ينتقل التطبيق إلى شريط القائمة، أو يبقى في Dock، أو يُنهى تمامًا. في الحالتين الأوليين هو لا ينام، بل يتظاهر بالنوم."
+      },
+      {
+       "title": "إعدادات لا تتجعّد.",
+       "text": "كان يمكن عصر نافذتها كالوسادة. أما الآن فتتوقف وهي لا تزال تتسع لكل الأزرار."
+      },
+      {
+       "title": "تحديثات بلا محاضرات.",
+       "text": "كانت نافذتها تقرأ صفحة GitHub كاملة مع التعليمات. أما الآن فلا تخبرك إلا بالجديد."
+      }
+     ]
+    },
+    "he": {
+     "intro": "הייתה רק דרך אחת להגיד ליישום לילה טוב. עכשיו יש שלוש.",
+     "points": [
+      {
+       "title": "הכפתור האדום עושה מה שבא לך.",
+       "text": "היישום עובר לשורת התפריטים, נשאר ב-Dock או נסגר לגמרי. בשני המקרים הראשונים הוא לא ישן, הוא רק מעמיד פנים."
+      },
+      {
+       "title": "הגדרות שלא מתקמטות.",
+       "text": "אפשר היה למעוך את החלון שלהן כמו כרית. עכשיו הוא נעצר כשעוד יש מקום לכל הכפתורים."
+      },
+      {
+       "title": "עדכונים בלי הרצאות.",
+       "text": "פעם החלון שלהם הקריא את כל העמוד מ-GitHub, כולל ההוראות. עכשיו הוא מספר רק מה חדש."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "version": "2.3",
+   "stories": {
+    "en": {
+     "intro": "I tidied up all the settings. It took longer than falling asleep.",
+     "points": [
+      {
+       "title": "Which apps to quit.",
+       "text": "Everybody except the chosen ones, or only the chosen ones. Guests can now be sent home selectively."
+      },
+      {
+       "title": "The menu in the menu bar has grown up.",
+       "text": "New blocks, an icon and a theme of its own, and under every button the time the Mac will be asleep by."
+      },
+      {
+       "title": "The Fairy Tale theme.",
+       "text": "A forest at night, fireflies and a castle. No princess: she has set the timer and is asleep."
+      },
+      {
+       "title": "Buttons in order.",
+       "text": "Minutes on top, hours below. No more maths at bedtime."
+      },
+      {
+       "title": "Opens together with the Mac.",
+       "text": "So that nobody forgets to go to bed. It can be turned off, no hard feelings."
+      }
+     ]
+    },
+    "uk": {
+     "intro": "Я навів лад у всіх параметрах. Пішло більше часу, ніж на те, щоб заснути.",
+     "points": [
+      {
+       "title": "Кого закривати на ніч.",
+       "text": "Усіх, крім обраних, або тільки обраних. Виганяти гостей тепер можна вибірково."
+      },
+      {
+       "title": "Меню в рядку подорослішало.",
+       "text": "Нові блоки, своя іконка і своя тема, а під кожною кнопкою час, коли Mac уже засне."
+      },
+      {
+       "title": "Тема «Казка».",
+       "text": "Нічний ліс, світлячки і замок. Принцеси немає: вона поставила таймер і заснула."
+      },
+      {
+       "title": "Кнопки по порядку.",
+       "text": "Зверху хвилини, знизу години. Ніякої математики перед сном."
+      },
+      {
+       "title": "Відкривається разом із Mac.",
+       "text": "Щоб ніхто не забув лягти спати. Можна вимкнути, я не ображуся."
+      }
+     ]
+    },
+    "ru": {
+     "intro": "Я навёл порядок во всех настройках. Ушло больше времени, чем на то, чтобы уснуть.",
+     "points": [
+      {
+       "title": "Кого закрывать на ночь.",
+       "text": "Всех, кроме избранных, или только избранных. Выгонять гостей теперь можно выборочно."
+      },
+      {
+       "title": "Меню в строке повзрослело.",
+       "text": "Новые блоки, свой значок и своя тема, а под каждой кнопкой время, когда Мак уже уснёт."
+      },
+      {
+       "title": "Тема «Сказка».",
+       "text": "Ночной лес, светлячки и замок. Принцессы нет: она поставила таймер и уснула."
+      },
+      {
+       "title": "Кнопки по порядку.",
+       "text": "Сверху минуты, снизу часы. Никакой математики перед сном."
+      },
+      {
+       "title": "Открывается вместе с Маком.",
+       "text": "Чтобы никто не забыл лечь спать. Можно выключить, я не обижусь."
+      }
+     ]
+    },
+    "de": {
+     "intro": "Ich habe in allen Einstellungen aufgeräumt. Das hat länger gedauert als das Einschlafen.",
+     "points": [
+      {
+       "title": "Welche Apps beendet werden.",
+       "text": "Alle außer den Auserwählten oder nur die Auserwählten. Gäste kannst du jetzt gezielt nach Hause schicken."
+      },
+      {
+       "title": "Das Menü in der Menüleiste ist erwachsen geworden.",
+       "text": "Neue Bausteine, ein eigenes Symbol, ein eigenes Erscheinungsbild und unter jeder Taste die Uhrzeit, zu der der Mac schon schläft."
+      },
+      {
+       "title": "Das Erscheinungsbild „Märchen“.",
+       "text": "Ein Wald bei Nacht, Glühwürmchen und ein Schloss. Keine Prinzessin: Sie hat den Timer gestellt und schläft."
+      },
+      {
+       "title": "Tasten in Reih und Glied.",
+       "text": "Oben Minuten, unten Stunden. Kein Kopfrechnen mehr vor dem Schlafengehen."
+      },
+      {
+       "title": "Öffnet sich zusammen mit dem Mac.",
+       "text": "Damit niemand vergisst, ins Bett zu gehen. Lässt sich abschalten, ich bin nicht beleidigt."
+      }
+     ]
+    },
+    "fr": {
+     "intro": "J’ai rangé tous les réglages. Ça m’a pris plus de temps que de m’endormir.",
+     "points": [
+      {
+       "title": "Les apps à quitter.",
+       "text": "Toutes sauf les élues, ou seulement les élues. On peut enfin choisir quels invités mettre à la porte."
+      },
+      {
+       "title": "Le menu de la barre des menus a grandi.",
+       "text": "De nouveaux blocs, une icône et un thème rien qu’à lui, et sous chaque bouton l’heure à laquelle le Mac dormira déjà."
+      },
+      {
+       "title": "Le thème « Conte de fées ».",
+       "text": "Une forêt la nuit, des lucioles et un château. Pas de princesse : elle a réglé le minuteur et elle dort."
+      },
+      {
+       "title": "Des boutons bien rangés.",
+       "text": "Les minutes en haut, les heures en bas. Fini le calcul mental avant de dormir."
+      },
+      {
+       "title": "S’ouvre en même temps que le Mac.",
+       "text": "Pour que personne n’oublie d’aller se coucher. Tu peux le désactiver, je ne me vexerai pas."
+      }
+     ]
+    },
+    "es": {
+     "intro": "He ordenado todos los ajustes. He tardado más que en dormirme.",
+     "points": [
+      {
+       "title": "Qué apps cerrar.",
+       "text": "Todas menos las elegidas, o solo las elegidas. Ahora puedes decidir a qué invitados mandar a casa."
+      },
+      {
+       "title": "El menú de la barra de menús se ha hecho mayor.",
+       "text": "Bloques nuevos, icono y aspecto propios, y debajo de cada botón la hora a la que el Mac ya estará dormido."
+      },
+      {
+       "title": "El aspecto «Cuento de hadas».",
+       "text": "Un bosque de noche, luciérnagas y un castillo. Princesa no hay: puso el temporizador y se durmió."
+      },
+      {
+       "title": "Botones en orden.",
+       "text": "Arriba los minutos, abajo las horas. Se acabaron las matemáticas antes de dormir."
+      },
+      {
+       "title": "Se abre junto con el Mac.",
+       "text": "Para que nadie se olvide de irse a la cama. Se puede desactivar, no me ofendo."
+      }
+     ]
+    },
+    "es-419": {
+     "intro": "Ordené toda la configuración. Me tomó más tiempo que quedarme dormido.",
+     "points": [
+      {
+       "title": "Qué apps cerrar.",
+       "text": "Todas menos las elegidas, o solo las elegidas. Ahora puedes decidir a qué invitados mandar a su casa."
+      },
+      {
+       "title": "El menú de la barra de menús ya es grande.",
+       "text": "Bloques nuevos, ícono y aspecto propios, y debajo de cada botón la hora a la que la Mac ya va a estar dormida."
+      },
+      {
+       "title": "El aspecto “Cuento de hadas”.",
+       "text": "Un bosque de noche, luciérnagas y un castillo. Princesa no hay: puso el temporizador y se durmió."
+      },
+      {
+       "title": "Botones en orden.",
+       "text": "Arriba los minutos, abajo las horas. Se acabaron las matemáticas antes de dormir."
+      },
+      {
+       "title": "Se abre junto con la Mac.",
+       "text": "Para que nadie se olvide de irse a la cama. Se puede desactivar, no me ofendo."
+      }
+     ]
+    },
+    "it": {
+     "intro": "Ho messo in ordine tutte le impostazioni. Ci ho messo più che ad addormentarmi.",
+     "points": [
+      {
+       "title": "Quali app chiudere.",
+       "text": "Tutte tranne le prescelte, o solo le prescelte. Ora puoi decidere quali ospiti mandare a casa."
+      },
+      {
+       "title": "Il menu nella barra dei menu è cresciuto.",
+       "text": "Nuovi blocchi, un’icona e un tema tutti suoi, e sotto ogni pulsante l’ora in cui il Mac starà già dormendo."
+      },
+      {
+       "title": "Il tema “Fiaba”.",
+       "text": "Un bosco di notte, le lucciole e un castello. La principessa non c’è: ha impostato il timer e dorme."
+      },
+      {
+       "title": "Pulsanti in ordine.",
+       "text": "Sopra i minuti, sotto le ore. Basta matematica prima di dormire."
+      },
+      {
+       "title": "Si apre insieme al Mac.",
+       "text": "Così nessuno si dimentica di andare a letto. Si può disattivare, non mi offendo."
+      }
+     ]
+    },
+    "pt-BR": {
+     "intro": "Arrumei todos os ajustes. Demorou mais do que pegar no sono.",
+     "points": [
+      {
+       "title": "Quais apps encerrar.",
+       "text": "Todos menos os escolhidos, ou só os escolhidos. Agora dá para mandar embora só alguns convidados."
+      },
+      {
+       "title": "O menu da barra de menus cresceu.",
+       "text": "Blocos novos, ícone e aparência próprios, e embaixo de cada botão a hora em que o Mac já vai estar dormindo."
+      },
+      {
+       "title": "A aparência “Conto de fadas”.",
+       "text": "Uma floresta à noite, vaga-lumes e um castelo. Princesa não tem: ela ligou o timer e dormiu."
+      },
+      {
+       "title": "Botões em ordem.",
+       "text": "Minutos em cima, horas embaixo. Chega de matemática antes de dormir."
+      },
+      {
+       "title": "Abre junto com o Mac.",
+       "text": "Para ninguém se esquecer de ir dormir. Dá para desativar, não fico magoado."
+      }
+     ]
+    },
+    "pt-PT": {
+     "intro": "Arrumei todas as definições. Demorei mais do que a adormecer.",
+     "points": [
+      {
+       "title": "De que aplicações sair.",
+       "text": "Todas menos as escolhidas, ou só as escolhidas. Agora podes decidir que convidados mandar para casa."
+      },
+      {
+       "title": "O menu da barra de menus cresceu.",
+       "text": "Blocos novos, ícone e apresentação próprios, e por baixo de cada botão a hora a que o Mac já estará a dormir."
+      },
+      {
+       "title": "A apresentação «Conto de fadas».",
+       "text": "Uma floresta à noite, pirilampos e um castelo. Princesa não há: ligou o temporizador e adormeceu."
+      },
+      {
+       "title": "Botões por ordem.",
+       "text": "Minutos em cima, horas em baixo. Acabou‑se a matemática antes de dormir."
+      },
+      {
+       "title": "Abre com o Mac.",
+       "text": "Para ninguém se esquecer de ir para a cama. Podes desativar, não fico ofendido."
+      }
+     ]
+    },
+    "nl": {
+     "intro": "Ik heb alle instellingen opgeruimd. Dat duurde langer dan in slaap vallen.",
+     "points": [
+      {
+       "title": "Welke apps stoppen.",
+       "text": "Allemaal behalve de uitverkorenen, of alleen de uitverkorenen. Je kunt je gasten nu selectief naar huis sturen."
+      },
+      {
+       "title": "Het menu in de menubalk is volwassen geworden.",
+       "text": "Nieuwe blokken, een eigen symbool en een eigen thema, en onder elke knop het tijdstip waarop de Mac al slaapt."
+      },
+      {
+       "title": "Het thema ‘Sprookje’.",
+       "text": "Een bos bij nacht, vuurvliegjes en een kasteel. Geen prinses: ze heeft de timer gezet en slaapt."
+      },
+      {
+       "title": "Knoppen op volgorde.",
+       "text": "Minuten bovenaan, uren onderaan. Nooit meer hoofdrekenen voor het slapengaan."
+      },
+      {
+       "title": "Gaat samen met de Mac open.",
+       "text": "Zodat niemand vergeet naar bed te gaan. Je kunt het uitzetten, ik ben niet beledigd."
+      }
+     ]
+    },
+    "pl": {
+     "intro": "Posprzątałem we wszystkich ustawieniach. Zajęło to więcej czasu niż zasypianie.",
+     "points": [
+      {
+       "title": "Które aplikacje zakończyć.",
+       "text": "Wszystkie oprócz wybranych albo tylko wybrane. Gości można teraz wypraszać wybiórczo."
+      },
+      {
+       "title": "Menu na pasku menu wydoroślało.",
+       "text": "Nowe bloki, własna ikona i własny motyw, a pod każdym przyciskiem godzina, o której Mac będzie już spał."
+      },
+      {
+       "title": "Motyw „Baśń”.",
+       "text": "Nocny las, świetliki i zamek. Księżniczki brak: nastawiła minutnik i śpi."
+      },
+      {
+       "title": "Przyciski po kolei.",
+       "text": "Na górze minuty, na dole godziny. Koniec z matematyką przed snem."
+      },
+      {
+       "title": "Otwiera się razem z Makiem.",
+       "text": "Żeby nikt nie zapomniał pójść spać. Można to wyłączyć, nie obrażę się."
+      }
+     ]
+    },
+    "cs": {
+     "intro": "Uklidil jsem v celém nastavení. Trvalo to déle než usnout.",
+     "points": [
+      {
+       "title": "Které aplikace ukončit.",
+       "text": "Všechny kromě vyvolených, nebo jen vyvolené. Hosty teď můžeš posílat domů výběrově."
+      },
+      {
+       "title": "Nabídka v řádku nabídek dospěla.",
+       "text": "Nové bloky, vlastní ikona i motiv a pod každým tlačítkem čas, kdy už Mac bude spát."
+      },
+      {
+       "title": "Motiv „Pohádka“.",
+       "text": "Noční les, světlušky a zámek. Princezna chybí: nastavila si časovač a usnula."
+      },
+      {
+       "title": "Tlačítka hezky popořadě.",
+       "text": "Nahoře minuty, dole hodiny. Žádná matematika před spaním."
+      },
+      {
+       "title": "Otevře se spolu s Macem.",
+       "text": "Aby nikdo nezapomněl jít spát. Dá se to vypnout, neurazím se."
+      }
+     ]
+    },
+    "sk": {
+     "intro": "Upratal som vo všetkých nastaveniach. Trvalo to dlhšie než zaspať.",
+     "points": [
+      {
+       "title": "Ktoré apky ukončiť.",
+       "text": "Všetky okrem vyvolených, alebo len vyvolené. Hostí teraz môžeš posielať domov výberovo."
+      },
+      {
+       "title": "Menu v lište dospelo.",
+       "text": "Nové bloky, vlastná ikona aj vzhľad a pod každým tlačidlom čas, keď už Mac bude spať."
+      },
+      {
+       "title": "Vzhľad „Rozprávka“.",
+       "text": "Nočný les, svetlušky a zámok. Princezná chýba: nastavila si časovač a zaspala."
+      },
+      {
+       "title": "Tlačidlá pekne po poriadku.",
+       "text": "Hore minúty, dole hodiny. Žiadna matematika pred spaním."
+      },
+      {
+       "title": "Otvorí sa spolu s Macom.",
+       "text": "Aby nikto nezabudol ísť spať. Dá sa to vypnúť, neurazím sa."
+      }
+     ]
+    },
+    "sl": {
+     "intro": "Pospravil sem vse nastavitve. Trajalo je dlje kot zaspati.",
+     "points": [
+      {
+       "title": "Katere aplikacije zapreti.",
+       "text": "Vse razen izbrancev ali samo izbrance. Goste lahko zdaj pošiljaš domov po izbiri."
+      },
+      {
+       "title": "Meni v menijski vrstici je odrasel.",
+       "text": "Novi bloki, svoja ikona in svoj videz, pod vsakim gumbom pa ura, ko bo Mac že spal."
+      },
+      {
+       "title": "Videz »Pravljica«.",
+       "text": "Nočni gozd, kresničke in grad. Princese ni: nastavila je časovnik in zaspala."
+      },
+      {
+       "title": "Gumbi po vrsti.",
+       "text": "Zgoraj minute, spodaj ure. Nič več matematike pred spanjem."
+      },
+      {
+       "title": "Odpre se skupaj z Macom.",
+       "text": "Da nihče ne pozabi iti spat. Lahko se izklopi, ne bom užaljen."
+      }
+     ]
+    },
+    "hr": {
+     "intro": "Pospremio sam sve postavke. Trajalo je dulje nego zaspati.",
+     "points": [
+      {
+       "title": "Koje aplikacije zatvoriti.",
+       "text": "Sve osim odabranih ili samo odabrane. Goste sada možeš slati kući po izboru."
+      },
+      {
+       "title": "Izbornik na traci je odrastao.",
+       "text": "Novi blokovi, vlastita ikona i vlastiti izgled, a ispod svake tipke vrijeme kada će Mac već spavati."
+      },
+      {
+       "title": "Izgled „Bajka“.",
+       "text": "Noćna šuma, krijesnice i dvorac. Princeze nema: namjestila je tajmer i zaspala."
+      },
+      {
+       "title": "Tipke po redu.",
+       "text": "Gore minute, dolje sati. Nema više matematike prije spavanja."
+      },
+      {
+       "title": "Otvara se zajedno s Macom.",
+       "text": "Da nitko ne zaboravi otići na spavanje. Može se isključiti, neću se uvrijediti."
+      }
+     ]
+    },
+    "hu": {
+     "intro": "Rendet raktam az összes beállításban. Tovább tartott, mint elaludni.",
+     "points": [
+      {
+       "title": "Mely appokból lépjen ki.",
+       "text": "Mindből, kivéve a kiválasztottakat, vagy csak a kiválasztottakból. A vendégeket most már válogatva is haza lehet küldeni."
+      },
+      {
+       "title": "Felnőtt a menüsor menüje.",
+       "text": "Új blokkok, saját ikon és saját téma, minden gomb alatt pedig az időpont, amikorra a Mac már alszik."
+      },
+      {
+       "title": "A „Tündérmese” téma.",
+       "text": "Éjszakai erdő, szentjánosbogarak és egy kastély. Királylány nincs: beállította az időzítőt, és elaludt."
+      },
+      {
+       "title": "Gombok sorrendben.",
+       "text": "Felül a percek, alul az órák. Nincs több matek lefekvés előtt."
+      },
+      {
+       "title": "A Mackel együtt nyílik meg.",
+       "text": "Hogy senki se felejtsen el lefeküdni. Ki lehet kapcsolni, nem sértődöm meg."
+      }
+     ]
+    },
+    "ro": {
+     "intro": "Am făcut ordine în toate configurările. A durat mai mult decât să adorm.",
+     "points": [
+      {
+       "title": "Ce aplicații se închid.",
+       "text": "Toate, fără cele alese, sau doar cele alese. Acum poți trimite acasă numai anumiți musafiri."
+      },
+      {
+       "title": "Meniul din bara de meniu s‑a maturizat.",
+       "text": "Blocuri noi, pictogramă și aspect proprii, iar sub fiecare buton ora la care Mac‑ul va dormi deja."
+      },
+      {
+       "title": "Aspectul „Basm”.",
+       "text": "O pădure noaptea, licurici și un castel. Prințesa lipsește: a pornit temporizatorul și a adormit."
+      },
+      {
+       "title": "Butoane în ordine.",
+       "text": "Minutele sus, orele jos. Gata cu matematica înainte de culcare."
+      },
+      {
+       "title": "Se deschide odată cu Mac‑ul.",
+       "text": "Ca nimeni să nu uite să meargă la culcare. Se poate dezactiva, nu mă supăr."
+      }
+     ]
+    },
+    "bg": {
+     "intro": "Разтребих всички настройки. Отне повече време от заспиването.",
+     "points": [
+      {
+       "title": "Кои приложения да се затварят.",
+       "text": "Всички без избраниците или само избраниците. Вече можеш да изпращаш гостите избирателно."
+      },
+      {
+       "title": "Менюто в лентата порасна.",
+       "text": "Нови блокове, собствена икона и собствена тема, а под всеки бутон часът, в който Mac вече ще спи."
+      },
+      {
+       "title": "Темата „Приказка“.",
+       "text": "Нощна гора, светулки и замък. Принцеса няма: пусна таймера и заспа."
+      },
+      {
+       "title": "Бутоните са подредени.",
+       "text": "Горе минути, долу часове. Никаква математика преди сън."
+      },
+      {
+       "title": "Отваря се заедно с Mac.",
+       "text": "За да не забрави никой да си легне. Може да се изключи, няма да се обидя."
+      }
+     ]
+    },
+    "el": {
+     "intro": "Συμμάζεψα όλες τις ρυθμίσεις. Μου πήρε περισσότερο απ’ όσο μου παίρνει να κοιμηθώ.",
+     "points": [
+      {
+       "title": "Ποιες εφαρμογές να τερματίζονται.",
+       "text": "Όλες εκτός από τις εκλεκτές ή μόνο οι εκλεκτές. Τώρα διαλέγεις ποιους καλεσμένους θα στείλεις σπίτι τους."
+      },
+      {
+       "title": "Το μενού στη γραμμή μενού μεγάλωσε.",
+       "text": "Νέες ενότητες, δικό του εικονίδιο και δική του εμφάνιση, και κάτω από κάθε κουμπί η ώρα που το Mac θα κοιμάται ήδη."
+      },
+      {
+       "title": "Η εμφάνιση «Παραμύθι».",
+       "text": "Ένα δάσος τη νύχτα, πυγολαμπίδες κι ένα κάστρο. Πριγκίπισσα δεν έχει: έβαλε το χρονόμετρο και κοιμήθηκε."
+      },
+      {
+       "title": "Κουμπιά στη σειρά.",
+       "text": "Πάνω τα λεπτά, κάτω οι ώρες. Τέρμα τα μαθηματικά πριν από τον ύπνο."
+      },
+      {
+       "title": "Ανοίγει μαζί με το Mac.",
+       "text": "Για να μην ξεχνά κανείς να πάει για ύπνο. Απενεργοποιείται, δεν παρεξηγούμαι."
+      }
+     ]
+    },
+    "tr": {
+     "intro": "Bütün ayarlara çekidüzen verdim. Uykuya dalmaktan daha uzun sürdü.",
+     "points": [
+      {
+       "title": "Hangi uygulamalardan çıkılsın.",
+       "text": "Seçilmişler hariç hepsinden ya da yalnızca seçilmişlerden. Artık misafirleri seçerek evlerine gönderebilirsin."
+      },
+      {
+       "title": "Menü çubuğundaki menü büyüdü.",
+       "text": "Yeni bloklar, kendi simgesi, kendi teması ve her düğmenin altında Mac’in çoktan uyumuş olacağı saat."
+      },
+      {
+       "title": "“Masal” teması.",
+       "text": "Gece ormanı, ateş böcekleri ve bir şato. Prenses yok: Sayacı kurdu ve uyudu."
+      },
+      {
+       "title": "Düğmeler sırayla.",
+       "text": "Üstte dakikalar, altta saatler. Yatmadan önce matematik yok."
+      },
+      {
+       "title": "Mac ile birlikte açılıyor.",
+       "text": "Kimse yatmayı unutmasın diye. Kapatabilirsin, alınmam."
+      }
+     ]
+    },
+    "sv": {
+     "intro": "Jag har städat bland alla inställningar. Det tog längre tid än att somna.",
+     "points": [
+      {
+       "title": "Vilka appar som ska avslutas.",
+       "text": "Alla utom de utvalda, eller bara de utvalda. Nu kan du välja vilka gäster som får gå hem."
+      },
+      {
+       "title": "Menyn i menyraden har blivit vuxen.",
+       "text": "Nya block, egen symbol och eget tema, och under varje knapp tiden då Mac-datorn redan sover."
+      },
+      {
+       "title": "Temat ”Saga”.",
+       "text": "En skog om natten, eldflugor och ett slott. Ingen prinsessa: hon ställde timern och somnade."
+      },
+      {
+       "title": "Knappar i rätt ordning.",
+       "text": "Minuter överst, timmar underst. Ingen mer matte vid läggdags."
+      },
+      {
+       "title": "Öppnas tillsammans med Mac-datorn.",
+       "text": "Så att ingen glömmer att gå och lägga sig. Det går att stänga av, jag blir inte sur."
+      }
+     ]
+    },
+    "da": {
+     "intro": "Jeg har ryddet op i alle indstillinger. Det tog længere tid end at falde i søvn.",
+     "points": [
+      {
+       "title": "Hvilke apps skal slutte.",
+       "text": "Alle undtagen de udvalgte eller kun de udvalgte. Nu kan du vælge, hvilke gæster der skal sendes hjem."
+      },
+      {
+       "title": "Menuen i menulinjen er blevet voksen.",
+       "text": "Nye blokke, eget symbol og eget tema, og under hver knap det tidspunkt, hvor din Mac allerede sover."
+      },
+      {
+       "title": "Temaet “Eventyr”.",
+       "text": "En skov om natten, ildfluer og et slot. Ingen prinsesse: Hun satte timeren og faldt i søvn."
+      },
+      {
+       "title": "Knapper i rækkefølge.",
+       "text": "Minutter øverst, timer nederst. Ikke mere matematik ved sengetid."
+      },
+      {
+       "title": "Åbner sammen med din Mac.",
+       "text": "Så ingen glemmer at gå i seng. Det kan slås fra, jeg bliver ikke fornærmet."
+      }
+     ]
+    },
+    "nb": {
+     "intro": "Jeg har ryddet i alle innstillingene. Det tok lengre tid enn å sovne.",
+     "points": [
+      {
+       "title": "Hvilke apper som skal avsluttes.",
+       "text": "Alle unntatt de utvalgte, eller bare de utvalgte. Nå kan du velge hvilke gjester som skal sendes hjem."
+      },
+      {
+       "title": "Menyen i menylinjen har blitt voksen.",
+       "text": "Nye blokker, eget symbol og eget tema, og under hver knapp klokkeslettet da Macen allerede sover."
+      },
+      {
+       "title": "Temaet «Eventyr».",
+       "text": "En skog om natten, ildfluer og et slott. Ingen prinsesse: Hun stilte timeren og sovnet."
+      },
+      {
+       "title": "Knapper i rekkefølge.",
+       "text": "Minutter øverst, timer nederst. Ikke mer matte ved leggetid."
+      },
+      {
+       "title": "Åpnes sammen med Macen.",
+       "text": "Så ingen glemmer å legge seg. Det kan slås av, jeg blir ikke sur."
+      }
+     ]
+    },
+    "fi": {
+     "intro": "Siivosin kaikki asetukset. Siihen meni kauemmin kuin nukahtamiseen.",
+     "points": [
+      {
+       "title": "Mitkä apit lopetetaan.",
+       "text": "Kaikki paitsi valitut tai vain valitut. Nyt voit päättää, ketkä vieraista lähetetään kotiin."
+      },
+      {
+       "title": "Valikkorivin valikko on aikuistunut.",
+       "text": "Uusia osioita, oma kuvake ja oma teema, ja joka painikkeen alla kellonaika, jolloin Mac jo nukkuu."
+      },
+      {
+       "title": "Teema ”Satu”.",
+       "text": "Öinen metsä, tulikärpäsiä ja linna. Prinsessaa ei ole: hän asetti ajastimen ja nukahti."
+      },
+      {
+       "title": "Painikkeet järjestyksessä.",
+       "text": "Ylhäällä minuutit, alhaalla tunnit. Ei enää matematiikkaa nukkumaan mennessä."
+      },
+      {
+       "title": "Avautuu yhdessä Macin kanssa.",
+       "text": "Ettei kukaan unohda mennä nukkumaan. Sen voi ottaa pois päältä, en loukkaannu."
+      }
+     ]
+    },
+    "et": {
+     "intro": "Tegin kõigis seadetes korra majja. See võttis kauem aega kui uinumine.",
+     "points": [
+      {
+       "title": "Millised rakendused sulgeda.",
+       "text": "Kõik peale väljavalitute või ainult väljavalitud. Külalisi saad nüüd koju saata valikuliselt."
+      },
+      {
+       "title": "Menüüriba menüü on täiskasvanuks saanud.",
+       "text": "Uued plokid, oma ikoon ja oma teema ning iga nupu all kellaaeg, mil Mac juba magab."
+      },
+      {
+       "title": "Teema „Muinasjutt“.",
+       "text": "Öine mets, jaanimardikad ja loss. Printsessi pole: ta pani taimeri käima ja jäi magama."
+      },
+      {
+       "title": "Nupud järjekorras.",
+       "text": "Üleval minutid, all tunnid. Enne und ei mingit matemaatikat."
+      },
+      {
+       "title": "Avaneb koos Maciga.",
+       "text": "Et keegi ei unustaks magama minna. Selle saab välja lülitada, ma ei solvu."
+      }
+     ]
+    },
+    "lv": {
+     "intro": "Es sakārtoju visus iestatījumus. Tas prasīja vairāk laika nekā aizmigšana.",
+     "points": [
+      {
+       "title": "Kuras lietotnes aizvērt.",
+       "text": "Visas, izņemot izredzētās, vai tikai izredzētās. Tagad vari izvēlēties, kurus viesus sūtīt mājās."
+      },
+      {
+       "title": "Izvēlne izvēlņu joslā ir pieaugusi.",
+       "text": "Jauni bloki, sava ikona un savs motīvs, bet zem katras pogas laiks, kad Mac jau gulēs."
+      },
+      {
+       "title": "Motīvs „Pasaka”.",
+       "text": "Nakts mežs, jāņtārpiņi un pils. Princeses nav: viņa uzlika taimeri un aizmiga."
+      },
+      {
+       "title": "Pogas pēc kārtas.",
+       "text": "Augšā minūtes, apakšā stundas. Nekādas matemātikas pirms miega."
+      },
+      {
+       "title": "Atveras kopā ar Mac.",
+       "text": "Lai neviens neaizmirstu iet gulēt. To var izslēgt, es neapvainošos."
+      }
+     ]
+    },
+    "lt": {
+     "intro": "Sutvarkiau visus nustatymus. Užtruko ilgiau nei užmigti.",
+     "points": [
+      {
+       "title": "Kurias programas uždaryti.",
+       "text": "Visas, išskyrus išrinktąsias, arba tik išrinktąsias. Dabar svečius gali išprašyti pasirinktinai."
+      },
+      {
+       "title": "Meniu juostos meniu subrendo.",
+       "text": "Nauji blokai, sava piktograma ir sava tema, o po kiekvienu mygtuku – laikas, kada „Mac“ jau miegos."
+      },
+      {
+       "title": "Tema „Pasaka“.",
+       "text": "Naktinis miškas, jonvabaliai ir pilis. Princesės nėra: ji nustatė laikmatį ir užmigo."
+      },
+      {
+       "title": "Mygtukai iš eilės.",
+       "text": "Viršuje minutės, apačioje valandos. Jokios matematikos prieš miegą."
+      },
+      {
+       "title": "Atsidaro kartu su „Mac“.",
+       "text": "Kad niekas nepamirštų eiti miegoti. Galima išjungti, neįsižeisiu."
+      }
+     ]
+    },
+    "ca": {
+     "intro": "He endreçat tota la configuració. He trigat més que a adormir-me.",
+     "points": [
+      {
+       "title": "De quines apps sortir.",
+       "text": "Totes menys les triades, o només les triades. Ara pots decidir quins convidats envies a casa."
+      },
+      {
+       "title": "El menú de la barra de menús s’ha fet gran.",
+       "text": "Blocs nous, icona i tema propis, i sota cada botó l’hora en què el Mac ja estarà dormint."
+      },
+      {
+       "title": "El tema «Conte de fades».",
+       "text": "Un bosc de nit, cuques de llum i un castell. De princesa no n’hi ha: va posar el temporitzador i es va adormir."
+      },
+      {
+       "title": "Botons endreçats.",
+       "text": "A dalt els minuts, a baix les hores. S’han acabat les matemàtiques abans de dormir."
+      },
+      {
+       "title": "S’obre juntament amb el Mac.",
+       "text": "Perquè ningú no s’oblidi d’anar a dormir. Es pot desactivar, no m’ofendré."
+      }
+     ]
+    },
+    "ja": {
+     "intro": "設定をすべて片づけました。眠りにつくより時間がかかりました。",
+     "points": [
+      {
+       "title": "終了するアプリ。",
+       "text": "選ばれしもの以外を全部、または選ばれしものだけ。お客さんを選んで帰せるようになりました。"
+      },
+      {
+       "title": "メニューバーのメニューが大人になりました。",
+       "text": "新しいブロック、専用のアイコンとテーマ。そしてどのボタンの下にも、Macが眠りにつく時刻が出ます。"
+      },
+      {
+       "title": "テーマ「おとぎ話」。",
+       "text": "夜の森とホタルとお城。お姫さまはいません。タイマーをかけて眠りました。"
+      },
+      {
+       "title": "ボタンが順番どおりに。",
+       "text": "上が分、下が時間。寝る前の算数はもうありません。"
+      },
+      {
+       "title": "Macと一緒に起動します。",
+       "text": "誰も寝るのを忘れないように。オフにもできます。気を悪くしたりしません。"
+      }
+     ]
+    },
+    "ko": {
+     "intro": "설정을 전부 정리했어요. 잠드는 것보다 오래 걸렸어요.",
+     "points": [
+      {
+       "title": "종료할 앱.",
+       "text": "선택받은 앱만 빼고 전부, 아니면 선택받은 앱만. 이제 손님을 골라서 집에 보낼 수 있어요."
+      },
+      {
+       "title": "메뉴 막대의 메뉴가 어른이 됐어요.",
+       "text": "새로운 블록, 전용 아이콘과 테마, 그리고 버튼마다 그 아래에 Mac이 이미 잠들어 있을 시각이 나와요."
+      },
+      {
+       "title": "‘동화’ 테마.",
+       "text": "밤의 숲과 반딧불이와 성. 공주는 없어요. 타이머를 맞추고 잠들었거든요."
+      },
+      {
+       "title": "순서대로 놓인 버튼.",
+       "text": "위에는 분, 아래에는 시간. 자기 전에 산수는 이제 그만."
+      },
+      {
+       "title": "Mac과 함께 열려요.",
+       "text": "아무도 잠자리에 드는 걸 잊지 않게요. 꺼도 돼요. 삐치지 않을게요."
+      }
+     ]
+    },
+    "zh-Hans": {
+     "intro": "我把所有设置都整理了一遍。花的时间比入睡还长。",
+     "points": [
+      {
+       "title": "要退出哪些App。",
+       "text": "除了天选之子全都退出，或者只退出天选之子。现在可以挑着送客了。"
+      },
+      {
+       "title": "菜单栏里的菜单长大了。",
+       "text": "新的模块，专属的图标和主题，每个按钮下面还写着Mac几点会睡着。"
+      },
+      {
+       "title": "“童话”主题。",
+       "text": "夜晚的森林、萤火虫和一座城堡。没有公主：她设好定时器就睡着了。"
+      },
+      {
+       "title": "按钮排好队。",
+       "text": "上面是分钟，下面是小时。睡前不用再做算术了。"
+      },
+      {
+       "title": "随Mac一起启动。",
+       "text": "免得有人忘了睡觉。可以关掉，我不会生气。"
+      }
+     ]
+    },
+    "zh-Hant": {
+     "intro": "我把所有設定都整理了一遍。花的時間比入睡還長。",
+     "points": [
+      {
+       "title": "要結束哪些App。",
+       "text": "除了天選之人全部結束，或只結束天選之人。現在可以挑著送客了。"
+      },
+      {
+       "title": "選單列裡的選單長大了。",
+       "text": "新的區塊，專屬的圖像和主題，每個按鈕下面還寫著Mac幾點會睡著。"
+      },
+      {
+       "title": "「童話」主題。",
+       "text": "夜晚的森林、螢火蟲和一座城堡。沒有公主：她設好計時器就睡著了。"
+      },
+      {
+       "title": "按鈕排好隊。",
+       "text": "上面是分鐘，下面是小時。睡前不用再做算術了。"
+      },
+      {
+       "title": "隨Mac一起啟動。",
+       "text": "免得有人忘了睡覺。可以關掉，我不會生氣。"
+      }
+     ]
+    },
+    "vi": {
+     "intro": "Mình đã dọn dẹp toàn bộ phần cài đặt. Việc đó còn mất thời gian hơn cả dỗ giấc ngủ.",
+     "points": [
+      {
+       "title": "Thoát những ứng dụng nào.",
+       "text": "Tất cả trừ những ứng dụng được chọn, hoặc chỉ những ứng dụng được chọn. Giờ bạn có thể chọn khách nào phải ra về."
+      },
+      {
+       "title": "Menu trên thanh menu đã trưởng thành.",
+       "text": "Khối mới, biểu tượng và chủ đề riêng, và dưới mỗi nút là giờ máy Mac sẽ ngủ."
+      },
+      {
+       "title": "Chủ đề “Cổ tích”.",
+       "text": "Khu rừng ban đêm, đom đóm và một tòa lâu đài. Không có công chúa: nàng đã hẹn giờ rồi ngủ mất."
+      },
+      {
+       "title": "Các nút theo thứ tự.",
+       "text": "Phút ở trên, giờ ở dưới. Không còn phải làm toán trước khi ngủ."
+      },
+      {
+       "title": "Mở cùng với máy Mac.",
+       "text": "Để không ai quên đi ngủ. Có thể tắt đi, mình không giận đâu."
+      }
+     ]
+    },
+    "th": {
+     "intro": "ผมจัดระเบียบการตั้งค่าทั้งหมดแล้ว ใช้เวลานานกว่าตอนพยายามหลับอีก",
+     "points": [
+      {
+       "title": "ออกจากแอปใดบ้าง",
+       "text": "ทุกแอปยกเว้นผู้ถูกเลือก หรือเฉพาะผู้ถูกเลือก ตอนนี้เลือกได้แล้วว่าจะส่งแขกคนไหนกลับบ้าน"
+      },
+      {
+       "title": "เมนูในแถบเมนูโตเป็นผู้ใหญ่แล้ว",
+       "text": "มีบล็อกใหม่ ไอคอนและชุดรูปแบบของตัวเอง และใต้ทุกปุ่มบอกเวลาที่ Mac จะหลับ"
+      },
+      {
+       "title": "ชุดรูปแบบ “เทพนิยาย”",
+       "text": "ป่ายามค่ำคืน หิ่งห้อย และปราสาท ไม่มีเจ้าหญิง เพราะเธอตั้งเวลาแล้วก็หลับไป"
+      },
+      {
+       "title": "ปุ่มเรียงตามลำดับ",
+       "text": "นาทีอยู่บน ชั่วโมงอยู่ล่าง ไม่ต้องคิดเลขก่อนนอนอีกต่อไป"
+      },
+      {
+       "title": "เปิดพร้อมกับ Mac",
+       "text": "จะได้ไม่มีใครลืมเข้านอน ปิดได้นะ ผมไม่งอนหรอก"
+      }
+     ]
+    },
+    "id": {
+     "intro": "Aku merapikan semua pengaturan. Butuh waktu lebih lama daripada untuk tertidur.",
+     "points": [
+      {
+       "title": "App mana yang ditutup.",
+       "text": "Semua kecuali yang terpilih, atau hanya yang terpilih. Sekarang tamu bisa dipulangkan secara selektif."
+      },
+      {
+       "title": "Menu di bar menu sudah dewasa.",
+       "text": "Blok baru, ikon dan tema sendiri, dan di bawah setiap tombol ada jam saat Mac sudah tertidur."
+      },
+      {
+       "title": "Tema “Dongeng”.",
+       "text": "Hutan di malam hari, kunang-kunang, dan sebuah kastel. Putrinya tidak ada: ia memasang timer lalu tertidur."
+      },
+      {
+       "title": "Tombol berurutan.",
+       "text": "Menit di atas, jam di bawah. Tidak ada lagi matematika sebelum tidur."
+      },
+      {
+       "title": "Terbuka bersama Mac.",
+       "text": "Supaya tidak ada yang lupa tidur. Bisa dimatikan, aku tidak akan tersinggung."
+      }
+     ]
+    },
+    "ms": {
+     "intro": "Saya sudah mengemaskan semua seting. Kerja itu mengambil masa lebih lama daripada melelapkan mata.",
+     "points": [
+      {
+       "title": "App mana untuk keluar.",
+       "text": "Semua kecuali yang terpilih, atau hanya yang terpilih. Kini tetamu boleh dihantar pulang secara memilih."
+      },
+      {
+       "title": "Menu dalam bar menu sudah dewasa.",
+       "text": "Blok baharu, ikon dan tema sendiri, dan di bawah setiap butang ada waktu apabila Mac sudah pun tidur."
+      },
+      {
+       "title": "Tema “Dongeng”.",
+       "text": "Hutan pada waktu malam, kelip-kelip dan sebuah istana. Puterinya tiada: dia sudah memasang pemasa lalu tertidur."
+      },
+      {
+       "title": "Butang mengikut susunan.",
+       "text": "Minit di atas, jam di bawah. Tiada lagi matematik sebelum tidur."
+      },
+      {
+       "title": "Dibuka bersama Mac.",
+       "text": "Supaya tiada sesiapa lupa untuk tidur. Boleh dimatikan, saya tidak akan berkecil hati."
+      }
+     ]
+    },
+    "hi": {
+     "intro": "मैंने सारी सेटिंग सँवार दी। इसमें नींद आने से भी ज़्यादा समय लगा।",
+     "points": [
+      {
+       "title": "कौन-से ऐप्स बंद करने हैं।",
+       "text": "चुनिंदा को छोड़कर सभी, या सिर्फ़ चुनिंदा। अब मेहमानों को चुन-चुनकर घर भेजा जा सकता है।"
+      },
+      {
+       "title": "मेनू बार का मेनू बड़ा हो गया है।",
+       "text": "नए ब्लॉक, अपना आइकॉन और अपनी थीम, और हर बटन के नीचे वह समय जब तक Mac सो चुका होगा।"
+      },
+      {
+       "title": "“परीकथा” थीम।",
+       "text": "रात का जंगल, जुगनू और एक महल। राजकुमारी नहीं है: वह टाइमर लगाकर सो गई।"
+      },
+      {
+       "title": "बटन क्रम से।",
+       "text": "ऊपर मिनट, नीचे घंटे। सोने से पहले अब कोई गणित नहीं।"
+      },
+      {
+       "title": "Mac के साथ ही खुलता है।",
+       "text": "ताकि कोई सोना न भूले। इसे बंद किया जा सकता है, मैं बुरा नहीं मानूँगा।"
+      }
+     ]
+    },
+    "ar": {
+     "intro": "رتّبتُ كل الإعدادات. استغرق ذلك وقتًا أطول من الاستغراق في النوم.",
+     "points": [
+      {
+       "title": "التطبيقات التي سيتم إنهاؤها.",
+       "text": "الكل ما عدا المختارة، أو المختارة فقط. صار بإمكانك أن تنتقي من الضيوف من يعود إلى بيته."
+      },
+      {
+       "title": "كبرت القائمة في شريط القائمة.",
+       "text": "أقسام جديدة، وأيقونة وسمة خاصتان بها، وتحت كل زر الوقت الذي سيكون فيه الـ Mac نائمًا."
+      },
+      {
+       "title": "سمة «حكاية خيالية».",
+       "text": "غابة ليلية ويراعات وقلعة. لا أميرة هنا: ضبطت المؤقت ونامت."
+      },
+      {
+       "title": "أزرار مرتّبة.",
+       "text": "الدقائق في الأعلى والساعات في الأسفل. وداعًا للحساب قبل النوم."
+      },
+      {
+       "title": "يُفتح مع الـ Mac.",
+       "text": "كي لا ينسى أحد موعد نومه. يمكنك إيقاف ذلك، ولن أزعل."
+      }
+     ]
+    },
+    "he": {
+     "intro": "עשיתי סדר בכל ההגדרות. זה לקח יותר זמן מלהירדם.",
+     "points": [
+      {
+       "title": "אילו יישומים לסיים.",
+       "text": "כולם חוץ מהנבחרים, או רק הנבחרים. עכשיו אפשר לשלוח אורחים הביתה באופן סלקטיבי."
+      },
+      {
+       "title": "התפריט בשורת התפריטים התבגר.",
+       "text": "חלקים חדשים, אייקון וערכת נושא משלו, ומתחת לכל כפתור השעה שבה ה-Mac כבר יישן."
+      },
+      {
+       "title": "ערכת הנושא ״אגדה״.",
+       "text": "יער בלילה, גחליליות וטירה. נסיכה אין: היא הפעילה טיימר ונרדמה."
+      },
+      {
+       "title": "כפתורים לפי הסדר.",
+       "text": "דקות למעלה, שעות למטה. די לחשבון לפני השינה."
+      },
+      {
+       "title": "נפתח יחד עם ה-Mac.",
+       "text": "כדי שאף אחד לא ישכח ללכת לישון. אפשר לכבות את זה, לא איעלב."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "version": "2.2",
+   "stories": {
+    "en": {
+     "intro": "I drank so much coffee that I stopped sleeping. It seemed fair to teach the Mac the same trick.",
+     "points": [
+      {
+       "title": "Caffeine.",
+       "text": "Not sleepy? Press it and the Mac stays up: for an hour, or until the coffee runs out."
+      },
+      {
+       "title": "One sleep screen instead of two.",
+       "text": "Two ways to go to bed only kept people from going to bed."
+      },
+      {
+       "title": "A menu in the menu bar.",
+       "text": "Falling asleep now takes one click. I timed it."
+      },
+      {
+       "title": "Build that menu yourself.",
+       "text": "I could not decide what you need most, so I left it to you."
+      },
+      {
+       "title": "The Aurora theme.",
+       "text": "The real northern lights are far from me, so I drew some."
+      },
+      {
+       "title": "Orange instead of yellow.",
+       "text": "The old one looked as if it had not slept either."
+      }
+     ]
+    },
+    "uk": {
+     "intro": "Я пив стільки кави, що перестав спати. Вирішив, що Mac теж має так уміти.",
+     "points": [
+      {
+       "title": "Кофеїн.",
+       "text": "Не хочеш спати? Тисни, і Mac не засне: хоч годину, хоч доки кава не скінчиться."
+      },
+      {
+       "title": "Один екран сну замість двох.",
+       "text": "Два способи лягти спати тільки заважали лягти спати."
+      },
+      {
+       "title": "Меню в рядку.",
+       "text": "Заснути тепер можна одним натисканням. Я засікав."
+      },
+      {
+       "title": "Конструктор цього меню.",
+       "text": "Я не зміг вирішити, що тобі потрібніше. Збери сам."
+      },
+      {
+       "title": "Тема «Сяйво».",
+       "text": "До справжнього північного сяйва мені далеко, довелося намалювати."
+      },
+      {
+       "title": "Помаранчевий замість жовтого.",
+       "text": "Попередній мав такий вигляд, ніби теж не виспався."
+      }
+     ]
+    },
+    "ru": {
+     "intro": "Я пил столько кофе, что перестал спать. Решил, что Мак тоже должен так уметь.",
+     "points": [
+      {
+       "title": "Кофеин.",
+       "text": "Не хочешь спать? Жми, и Мак не уснёт: хоть час, хоть пока кофе не кончится."
+      },
+      {
+       "title": "Один экран сна вместо двух.",
+       "text": "Два способа лечь спать только мешали лечь спать."
+      },
+      {
+       "title": "Меню в строке.",
+       "text": "Уснуть теперь можно в одно нажатие. Я засекал."
+      },
+      {
+       "title": "Конструктор этого меню.",
+       "text": "Я не смог решить, что тебе нужнее. Собери сам."
+      },
+      {
+       "title": "Тема «Сияние».",
+       "text": "До настоящего северного сияния мне далеко, пришлось нарисовать."
+      },
+      {
+       "title": "Оранжевый вместо жёлтого.",
+       "text": "Прежний выглядел так, будто тоже не выспался."
+      }
+     ]
+    },
+    "de": {
+     "intro": "Ich habe so viel Kaffee getrunken, dass ich nicht mehr schlafen konnte. Da fand ich es nur fair, dem Mac dasselbe beizubringen.",
+     "points": [
+      {
+       "title": "Koffein.",
+       "text": "Nicht müde? Drück drauf, und der Mac bleibt wach: eine Stunde lang oder bis der Kaffee alle ist."
+      },
+      {
+       "title": "Ein Schlafbildschirm statt zwei.",
+       "text": "Zwei Wege ins Bett haben nur vom Schlafengehen abgehalten."
+      },
+      {
+       "title": "Ein Menü in der Menüleiste.",
+       "text": "Einschlafen geht jetzt mit einem Klick. Ich habe die Zeit gestoppt."
+      },
+      {
+       "title": "Ein Baukasten für dieses Menü.",
+       "text": "Ich konnte mich nicht entscheiden, was du am dringendsten brauchst. Bau es dir selbst."
+      },
+      {
+       "title": "Das Erscheinungsbild „Polarlicht“.",
+       "text": "Bis zum echten Polarlicht ist es weit, also habe ich eins gemalt."
+      },
+      {
+       "title": "Orange statt Gelb.",
+       "text": "Das alte Gelb sah aus, als hätte es auch nicht geschlafen."
+      }
+     ]
+    },
+    "fr": {
+     "intro": "J’ai bu tellement de café que je ne dormais plus. Il m’a semblé juste d’apprendre ça au Mac aussi.",
+     "points": [
+      {
+       "title": "Caféine.",
+       "text": "Pas sommeil ? Appuie, et le Mac reste debout : une heure, ou jusqu’à ce qu’il n’y ait plus de café."
+      },
+      {
+       "title": "Un seul écran de sommeil au lieu de deux.",
+       "text": "Deux façons d’aller au lit, ça empêchait surtout d’y aller."
+      },
+      {
+       "title": "Un menu dans la barre des menus.",
+       "text": "On s’endort maintenant en un clic. J’ai chronométré."
+      },
+      {
+       "title": "Compose ce menu toi-même.",
+       "text": "Je n’ai pas su décider ce qui te serait le plus utile, alors je te laisse faire."
+      },
+      {
+       "title": "Le thème « Aurore ».",
+       "text": "Les vraies aurores boréales sont loin de chez moi, alors j’en ai dessiné une."
+      },
+      {
+       "title": "De l’orange à la place du jaune.",
+       "text": "L’ancien avait l’air de ne pas avoir dormi non plus."
+      }
+     ]
+    },
+    "es": {
+     "intro": "Bebí tanto café que dejé de dormir. Me pareció justo enseñarle lo mismo al Mac.",
+     "points": [
+      {
+       "title": "Cafeína.",
+       "text": "¿No tienes sueño? Pulsa y el Mac sigue despierto: una hora o hasta que se acabe el café."
+      },
+      {
+       "title": "Una pantalla de reposo en lugar de dos.",
+       "text": "Dos maneras de irse a la cama solo servían para no irse a la cama."
+      },
+      {
+       "title": "Un menú en la barra de menús.",
+       "text": "Ahora te duermes con un clic. Lo he cronometrado."
+      },
+      {
+       "title": "Monta ese menú a tu gusto.",
+       "text": "No supe decidir qué te hace más falta, así que te lo dejo a ti."
+      },
+      {
+       "title": "El aspecto «Aurora».",
+       "text": "La aurora boreal de verdad me queda lejos, así que he dibujado una."
+      },
+      {
+       "title": "Naranja en lugar de amarillo.",
+       "text": "El de antes tenía cara de no haber dormido tampoco."
+      }
+     ]
+    },
+    "es-419": {
+     "intro": "Tomé tanto café que dejé de dormir. Me pareció justo enseñarle lo mismo a la Mac.",
+     "points": [
+      {
+       "title": "Cafeína.",
+       "text": "¿No tienes sueño? Presiona y la Mac se queda despierta: una hora o hasta que se acabe el café."
+      },
+      {
+       "title": "Una pantalla de reposo en lugar de dos.",
+       "text": "Dos maneras de irse a la cama solo servían para no irse a la cama."
+      },
+      {
+       "title": "Un menú en la barra de menús.",
+       "text": "Ahora te duermes con un clic. Lo cronometré."
+      },
+      {
+       "title": "Arma ese menú a tu gusto.",
+       "text": "No supe decidir qué te hace más falta, así que te lo dejo a ti."
+      },
+      {
+       "title": "El aspecto “Aurora”.",
+       "text": "La aurora boreal de verdad me queda lejos, así que dibujé una."
+      },
+      {
+       "title": "Anaranjado en lugar de amarillo.",
+       "text": "El de antes tenía cara de no haber dormido tampoco."
+      }
+     ]
+    },
+    "it": {
+     "intro": "Ho bevuto così tanto caffè che ho smesso di dormire. Mi è sembrato giusto insegnarlo anche al Mac.",
+     "points": [
+      {
+       "title": "Caffeina.",
+       "text": "Non hai sonno? Premi, e il Mac resta sveglio: per un’ora o finché non finisce il caffè."
+      },
+      {
+       "title": "Una schermata per dormire invece di due.",
+       "text": "Due modi di andare a letto servivano solo a non andarci."
+      },
+      {
+       "title": "Un menu nella barra dei menu.",
+       "text": "Ora ti addormenti con un clic. Ho cronometrato."
+      },
+      {
+       "title": "Componi tu quel menu.",
+       "text": "Non sono riuscito a decidere che cosa ti serve di più, quindi lascio fare a te."
+      },
+      {
+       "title": "Il tema “Aurora”.",
+       "text": "L’aurora boreale vera è lontana da me, così ne ho disegnata una."
+      },
+      {
+       "title": "Arancione al posto del giallo.",
+       "text": "Quello di prima aveva l’aria di non aver dormito nemmeno lui."
+      }
+     ]
+    },
+    "pt-BR": {
+     "intro": "Bebi tanto café que parei de dormir. Achei justo ensinar o mesmo ao Mac.",
+     "points": [
+      {
+       "title": "Cafeína.",
+       "text": "Sem sono? Aperte, e o Mac fica acordado: por uma hora ou até o café acabar."
+      },
+      {
+       "title": "Uma tela de repouso em vez de duas.",
+       "text": "Dois jeitos de ir para a cama só atrapalhavam na hora de ir para a cama."
+      },
+      {
+       "title": "Um menu na barra de menus.",
+       "text": "Agora você dorme com um clique. Eu cronometrei."
+      },
+      {
+       "title": "Monte esse menu do seu jeito.",
+       "text": "Não consegui decidir do que você mais precisa, então deixei com você."
+      },
+      {
+       "title": "A aparência “Aurora”.",
+       "text": "A aurora boreal de verdade fica longe de mim, então desenhei uma."
+      },
+      {
+       "title": "Laranja em vez de amarelo.",
+       "text": "O antigo tinha cara de quem também não dormiu."
+      }
+     ]
+    },
+    "pt-PT": {
+     "intro": "Bebi tanto café que deixei de dormir. Achei justo ensinar o mesmo ao Mac.",
+     "points": [
+      {
+       "title": "Cafeína.",
+       "text": "Não tens sono? Carrega, e o Mac fica acordado: durante uma hora ou até acabar o café."
+      },
+      {
+       "title": "Um ecrã para dormir em vez de dois.",
+       "text": "Duas maneiras de ir para a cama só atrapalhavam quem queria ir para a cama."
+      },
+      {
+       "title": "Um menu na barra de menus.",
+       "text": "Agora adormeces com um clique. Eu cronometrei."
+      },
+      {
+       "title": "Monta esse menu à tua maneira.",
+       "text": "Não consegui decidir o que te faz mais falta, por isso deixo contigo."
+      },
+      {
+       "title": "A apresentação «Aurora».",
+       "text": "A aurora boreal verdadeira fica longe de mim, por isso desenhei uma."
+      },
+      {
+       "title": "Laranja em vez de amarelo.",
+       "text": "O antigo tinha ar de quem também não dormiu."
+      }
+     ]
+    },
+    "nl": {
+     "intro": "Ik dronk zoveel koffie dat ik niet meer sliep. Het leek me eerlijk om de Mac hetzelfde te leren.",
+     "points": [
+      {
+       "title": "Cafeïne.",
+       "text": "Geen slaap? Druk erop en de Mac blijft wakker: een uur lang, of tot de koffie op is."
+      },
+      {
+       "title": "Eén slaapscherm in plaats van twee.",
+       "text": "Twee manieren om naar bed te gaan hielden je alleen maar uit bed."
+      },
+      {
+       "title": "Een menu in de menubalk.",
+       "text": "In slaap vallen kan nu met één klik. Ik heb het geklokt."
+      },
+      {
+       "title": "Stel dat menu zelf samen.",
+       "text": "Ik kon niet kiezen wat jij het hardst nodig hebt, dus dat laat ik aan jou over."
+      },
+      {
+       "title": "Het thema ‘Noorderlicht’.",
+       "text": "Het echte noorderlicht is ver weg, dus heb ik er een getekend."
+      },
+      {
+       "title": "Oranje in plaats van geel.",
+       "text": "Het oude geel zag eruit alsof het ook niet geslapen had."
+      }
+     ]
+    },
+    "pl": {
+     "intro": "Piłem tyle kawy, że przestałem spać. Uznałem, że Mac też powinien to umieć.",
+     "points": [
+      {
+       "title": "Kofeina.",
+       "text": "Nie chce ci się spać? Naciśnij, a Mac nie zaśnie: przez godzinę albo dopóki nie skończy się kawa."
+      },
+      {
+       "title": "Jeden ekran snu zamiast dwóch.",
+       "text": "Dwa sposoby pójścia spać tylko przeszkadzały w pójściu spać."
+      },
+      {
+       "title": "Menu na pasku menu.",
+       "text": "Teraz zasypia się jednym kliknięciem. Mierzyłem czas."
+      },
+      {
+       "title": "Złóż to menu po swojemu.",
+       "text": "Nie umiałem zdecydować, czego potrzebujesz najbardziej, więc zostawiam to tobie."
+      },
+      {
+       "title": "Motyw „Zorza”.",
+       "text": "Do prawdziwej zorzy polarnej mam daleko, więc ją narysowałem."
+      },
+      {
+       "title": "Pomarańczowy zamiast żółtego.",
+       "text": "Poprzedni wyglądał, jakby też się nie wyspał."
+      }
+     ]
+    },
+    "cs": {
+     "intro": "Pil jsem tolik kávy, až jsem přestal spát. Řekl jsem si, že by to měl umět i Mac.",
+     "points": [
+      {
+       "title": "Kofein.",
+       "text": "Nechce se ti spát? Stiskni a Mac neusne: třeba hodinu, nebo dokud nedojde káva."
+      },
+      {
+       "title": "Jedna obrazovka spánku místo dvou.",
+       "text": "Dva způsoby, jak jít spát, jen lidem bránily jít spát."
+      },
+      {
+       "title": "Nabídka v řádku nabídek.",
+       "text": "Usnout teď jde jedním kliknutím. Stopoval jsem to."
+      },
+      {
+       "title": "Sestav si tu nabídku podle sebe.",
+       "text": "Neuměl jsem rozhodnout, co potřebuješ nejvíc, tak to nechávám na tobě."
+      },
+      {
+       "title": "Motiv „Polární záře“.",
+       "text": "Ke skutečné polární záři to mám daleko, tak jsem ji nakreslil."
+      },
+      {
+       "title": "Oranžová místo žluté.",
+       "text": "Ta stará vypadala, jako by taky nespala."
+      }
+     ]
+    },
+    "sk": {
+     "intro": "Pil som toľko kávy, až som prestal spať. Povedal som si, že by to mal vedieť aj Mac.",
+     "points": [
+      {
+       "title": "Kofeín.",
+       "text": "Nechce sa ti spať? Stlač a Mac nezaspí: hoci hodinu, alebo kým sa neminie káva."
+      },
+      {
+       "title": "Jedna obrazovka spánku namiesto dvoch.",
+       "text": "Dva spôsoby, ako ísť spať, len ľuďom bránili ísť spať."
+      },
+      {
+       "title": "Menu v lište.",
+       "text": "Zaspať sa teraz dá jedným kliknutím. Stopoval som to."
+      },
+      {
+       "title": "Zostav si to menu podľa seba.",
+       "text": "Nevedel som sa rozhodnúť, čo potrebuješ najviac, tak to nechávam na teba."
+      },
+      {
+       "title": "Vzhľad „Žiara“.",
+       "text": "K skutočnej polárnej žiare to mám ďaleko, tak som ju nakreslil."
+      },
+      {
+       "title": "Oranžová namiesto žltej.",
+       "text": "Tá stará vyzerala, akoby tiež nespala."
+      }
+     ]
+    },
+    "sl": {
+     "intro": "Spil sem toliko kave, da nisem več spal. Zdelo se mi je pošteno tega naučiti tudi Mac.",
+     "points": [
+      {
+       "title": "Kofein.",
+       "text": "Se ti ne spi? Pritisni in Mac ostane buden: eno uro ali dokler ne zmanjka kave."
+      },
+      {
+       "title": "En zaslon za spanje namesto dveh.",
+       "text": "Dva načina, kako iti spat, sta le odvračala od spanja."
+      },
+      {
+       "title": "Meni v menijski vrstici.",
+       "text": "Zaspati je zdaj mogoče z enim klikom. Meril sem čas."
+      },
+      {
+       "title": "Sestavi ta meni po svoje.",
+       "text": "Nisem se mogel odločiti, kaj najbolj potrebuješ, zato to prepuščam tebi."
+      },
+      {
+       "title": "Videz »Polarni sij«.",
+       "text": "Do pravega polarnega sija imam daleč, zato sem ga narisal."
+      },
+      {
+       "title": "Oranžna namesto rumene.",
+       "text": "Stara je bila videti, kot da tudi ona ni spala."
+      }
+     ]
+    },
+    "hr": {
+     "intro": "Pio sam toliko kave da sam prestao spavati. Činilo mi se pošteno da i Mac naučim istom triku.",
+     "points": [
+      {
+       "title": "Kofein.",
+       "text": "Ne spava ti se? Pritisni i Mac ostaje budan: sat vremena ili dok ne nestane kave."
+      },
+      {
+       "title": "Jedan zaslon za spavanje umjesto dva.",
+       "text": "Dva načina za odlazak na spavanje samo su smetala odlasku na spavanje."
+      },
+      {
+       "title": "Izbornik na traci s izbornicima.",
+       "text": "Zaspati se sada može jednim klikom. Mjerio sam."
+      },
+      {
+       "title": "Složi taj izbornik po svome.",
+       "text": "Nisam mogao odlučiti što ti najviše treba, pa to prepuštam tebi."
+      },
+      {
+       "title": "Izgled „Aurora“.",
+       "text": "Prava polarna svjetlost daleko je od mene, pa sam je nacrtao."
+      },
+      {
+       "title": "Narančasta umjesto žute.",
+       "text": "Stara je izgledala kao da ni ona nije spavala."
+      }
+     ]
+    },
+    "hu": {
+     "intro": "Annyi kávét ittam, hogy már nem is aludtam. Úgy gondoltam, ezt a Macnek is tudnia kell.",
+     "points": [
+      {
+       "title": "Koffein.",
+       "text": "Nem vagy álmos? Nyomd meg, és a Mac ébren marad: egy óráig, vagy amíg el nem fogy a kávé."
+      },
+      {
+       "title": "Egy alvásképernyő kettő helyett.",
+       "text": "A lefekvés két módja csak a lefekvést akadályozta."
+      },
+      {
+       "title": "Menü a menüsorban.",
+       "text": "Most már egy kattintással el lehet aludni. Lemértem."
+      },
+      {
+       "title": "Rakd össze magadnak ezt a menüt.",
+       "text": "Nem tudtam eldönteni, mire van a legnagyobb szükséged, ezért rád bízom."
+      },
+      {
+       "title": "A „Sarki fény” téma.",
+       "text": "Az igazi sarki fény messze van tőlem, úgyhogy rajzoltam egyet."
+      },
+      {
+       "title": "Narancs a sárga helyett.",
+       "text": "A régi úgy nézett ki, mintha ő sem aludt volna."
+      }
+     ]
+    },
+    "ro": {
+     "intro": "Am băut atâta cafea, că n‑am mai dormit. Mi s‑a părut corect să‑l învăț și pe Mac același lucru.",
+     "points": [
+      {
+       "title": "Cofeină.",
+       "text": "Nu ți‑e somn? Apasă, și Mac‑ul rămâne treaz: o oră sau până se termină cafeaua."
+      },
+      {
+       "title": "Un singur ecran de somn în loc de două.",
+       "text": "Două moduri de a merge la culcare doar te țineau departe de pat."
+      },
+      {
+       "title": "Un meniu în bara de meniu.",
+       "text": "Acum adormi dintr‑un singur clic. Am cronometrat."
+      },
+      {
+       "title": "Construiește tu meniul acesta.",
+       "text": "N‑am putut hotărî de ce ai cea mai mare nevoie, așa că te las pe tine."
+      },
+      {
+       "title": "Aspectul „Auroră”.",
+       "text": "Aurora boreală adevărată e departe de mine, așa că am desenat una."
+      },
+      {
+       "title": "Portocaliu în loc de galben.",
+       "text": "Cel vechi arăta de parcă nici el n‑ar fi dormit."
+      }
+     ]
+    },
+    "bg": {
+     "intro": "Пих толкова кафе, че спрях да спя. Реших, че и Mac трябва да го може.",
+     "points": [
+      {
+       "title": "Кофеин.",
+       "text": "Не ти се спи? Натисни и Mac няма да заспи: цял час или докато не свърши кафето."
+      },
+      {
+       "title": "Един екран за сън вместо два.",
+       "text": "Двата начина да си легнеш само пречеха да си легнеш."
+      },
+      {
+       "title": "Меню в лентата.",
+       "text": "Вече се заспива с едно щракване. Засякох времето."
+      },
+      {
+       "title": "Сглоби си това меню.",
+       "text": "Не можах да реша какво ти трябва най-много, затова го оставям на теб."
+      },
+      {
+       "title": "Темата „Сияние“.",
+       "text": "До истинското северно сияние ми е далеч, затова си го нарисувах."
+      },
+      {
+       "title": "Оранжево вместо жълто.",
+       "text": "Старото изглеждаше така, сякаш и то не се е наспало."
+      }
+     ]
+    },
+    "el": {
+     "intro": "Ήπια τόσο καφέ που σταμάτησα να κοιμάμαι. Μου φάνηκε δίκαιο να το μάθω και στο Mac.",
+     "points": [
+      {
+       "title": "Καφεΐνη.",
+       "text": "Δεν νυστάζεις; Πάτα, και το Mac μένει ξύπνιο: για μία ώρα ή μέχρι να τελειώσει ο καφές."
+      },
+      {
+       "title": "Μία οθόνη ύπνου αντί για δύο.",
+       "text": "Δύο τρόποι να πας για ύπνο απλώς σε κρατούσαν μακριά από το κρεβάτι."
+      },
+      {
+       "title": "Ένα μενού στη γραμμή μενού.",
+       "text": "Τώρα κοιμάσαι με ένα κλικ. Το χρονομέτρησα."
+      },
+      {
+       "title": "Φτιάξε αυτό το μενού όπως θέλεις.",
+       "text": "Δεν μπόρεσα να αποφασίσω τι χρειάζεσαι περισσότερο, οπότε το αφήνω σε εσένα."
+      },
+      {
+       "title": "Η εμφάνιση «Σέλας».",
+       "text": "Το αληθινό βόρειο σέλας είναι μακριά μου, οπότε ζωγράφισα ένα."
+      },
+      {
+       "title": "Πορτοκαλί αντί για κίτρινο.",
+       "text": "Το παλιό έδειχνε σαν να μην είχε κοιμηθεί ούτε αυτό."
+      }
+     ]
+    },
+    "tr": {
+     "intro": "O kadar çok kahve içtim ki uyumayı bıraktım. Aynısını Mac’e de öğretmek adil geldi.",
+     "points": [
+      {
+       "title": "Kafein.",
+       "text": "Uykun yok mu? Bas, Mac uyanık kalsın: ister bir saat, ister kahve bitene kadar."
+      },
+      {
+       "title": "İki uyku ekranı yerine bir tane.",
+       "text": "Yatmanın iki yolu olması yalnızca yatmayı engelliyordu."
+      },
+      {
+       "title": "Menü çubuğunda bir menü.",
+       "text": "Artık tek tıkla uyunuyor. Süre tuttum."
+      },
+      {
+       "title": "O menüyü kendin kur.",
+       "text": "En çok neye ihtiyacın olduğuna karar veremedim, o yüzden sana bıraktım."
+      },
+      {
+       "title": "“Kutup ışığı” teması.",
+       "text": "Gerçek kutup ışıkları bana uzak, ben de çizdim."
+      },
+      {
+       "title": "Sarı yerine turuncu.",
+       "text": "Eskisi de uyumamış gibi görünüyordu."
+      }
+     ]
+    },
+    "sv": {
+     "intro": "Jag drack så mycket kaffe att jag slutade sova. Det kändes rättvist att lära Mac-datorn samma sak.",
+     "points": [
+      {
+       "title": "Koffein.",
+       "text": "Inte trött? Tryck, så håller sig Mac-datorn vaken: i en timme eller tills kaffet är slut."
+      },
+      {
+       "title": "En sovskärm i stället för två.",
+       "text": "Två sätt att gå och lägga sig hindrade bara folk från att gå och lägga sig."
+      },
+      {
+       "title": "En meny i menyraden.",
+       "text": "Nu somnar man med ett klick. Jag tog tid."
+      },
+      {
+       "title": "Bygg den menyn själv.",
+       "text": "Jag kunde inte bestämma vad du behöver mest, så jag överlät det åt dig."
+      },
+      {
+       "title": "Temat ”Norrsken”.",
+       "text": "Till det riktiga norrskenet har jag långt, så jag ritade ett."
+      },
+      {
+       "title": "Orange i stället för gult.",
+       "text": "Det gamla såg ut som om det inte heller hade sovit."
+      }
+     ]
+    },
+    "da": {
+     "intro": "Jeg drak så meget kaffe, at jeg holdt op med at sove. Det virkede rimeligt at lære din Mac det samme.",
+     "points": [
+      {
+       "title": "Koffein.",
+       "text": "Ikke søvnig? Tryk, så holder din Mac sig vågen: i en time, eller til der ikke er mere kaffe."
+      },
+      {
+       "title": "Én soveskærm i stedet for to.",
+       "text": "To måder at gå i seng på holdt bare folk fra at gå i seng."
+      },
+      {
+       "title": "En menu i menulinjen.",
+       "text": "Nu falder man i søvn med ét klik. Jeg tog tid."
+      },
+      {
+       "title": "Byg selv den menu.",
+       "text": "Jeg kunne ikke beslutte, hvad du har mest brug for, så det overlader jeg til dig."
+      },
+      {
+       "title": "Temaet “Nordlys”.",
+       "text": "Der er langt til det rigtige nordlys, så jeg tegnede et."
+      },
+      {
+       "title": "Orange i stedet for gul.",
+       "text": "Den gamle så ud, som om den heller ikke havde sovet."
+      }
+     ]
+    },
+    "nb": {
+     "intro": "Jeg drakk så mye kaffe at jeg sluttet å sove. Det virket rettferdig å lære Macen det samme.",
+     "points": [
+      {
+       "title": "Koffein.",
+       "text": "Ikke trøtt? Trykk, så holder Macen seg våken: i en time eller til kaffen tar slutt."
+      },
+      {
+       "title": "Én soveskjerm i stedet for to.",
+       "text": "To måter å legge seg på hindret bare folk i å legge seg."
+      },
+      {
+       "title": "En meny i menylinjen.",
+       "text": "Nå sovner man med ett klikk. Jeg tok tiden."
+      },
+      {
+       "title": "Bygg den menyen selv.",
+       "text": "Jeg klarte ikke å bestemme hva du trenger mest, så jeg overlot det til deg."
+      },
+      {
+       "title": "Temaet «Nordlys».",
+       "text": "Det er langt til det ekte nordlyset, så jeg tegnet et selv."
+      },
+      {
+       "title": "Oransje i stedet for gult.",
+       "text": "Den gamle fargen så ut som om den ikke hadde sovet, den heller."
+      }
+     ]
+    },
+    "fi": {
+     "intro": "Join niin paljon kahvia, että lakkasin nukkumasta. Oli mielestäni reilua opettaa sama Macille.",
+     "points": [
+      {
+       "title": "Kofeiini.",
+       "text": "Eikö nukuta? Paina, niin Mac pysyy hereillä: tunnin tai kunnes kahvi loppuu."
+      },
+      {
+       "title": "Yksi uninäkymä kahden sijaan.",
+       "text": "Kaksi tapaa mennä nukkumaan vain esti menemästä nukkumaan."
+      },
+      {
+       "title": "Valikko valikkorivillä.",
+       "text": "Nyt nukahtaminen vaatii yhden klikkauksen. Otin aikaa."
+      },
+      {
+       "title": "Kokoa se valikko itse.",
+       "text": "En osannut päättää, mitä tarvitset eniten, joten jätin sen sinulle."
+      },
+      {
+       "title": "Teema ”Revontulet”.",
+       "text": "Oikeat revontulet ovat minusta kaukana, joten piirsin omat."
+      },
+      {
+       "title": "Oranssi keltaisen sijaan.",
+       "text": "Vanha näytti siltä kuin sekään ei olisi nukkunut."
+      }
+     ]
+    },
+    "et": {
+     "intro": "Jõin nii palju kohvi, et ma enam ei maganud. Tundus õiglane sama ka Macile õpetada.",
+     "points": [
+      {
+       "title": "Kofeiin.",
+       "text": "Und ei ole? Vajuta ja Mac jääb ärkvele: tunniks või kuni kohv otsa saab."
+      },
+      {
+       "title": "Üks unekuva kahe asemel.",
+       "text": "Kaks viisi magama minna ainult segasid magamaminekut."
+      },
+      {
+       "title": "Menüü menüüribal.",
+       "text": "Nüüd saab uinuda ühe klõpsuga. Mõõtsin aega."
+      },
+      {
+       "title": "Pane see menüü ise kokku.",
+       "text": "Ma ei suutnud otsustada, mida sul kõige rohkem vaja on, nii et jätan selle sinu hooleks."
+      },
+      {
+       "title": "Teema „Virmalised“.",
+       "text": "Päris virmalised on minust kaugel, nii et joonistasin need ise."
+      },
+      {
+       "title": "Oranž kollase asemel.",
+       "text": "Vana nägi välja, nagu poleks temagi maganud."
+      }
+     ]
+    },
+    "lv": {
+     "intro": "Es dzēru tik daudz kafijas, ka pārstāju gulēt. Šķita godīgi to iemācīt arī Mac datoram.",
+     "points": [
+      {
+       "title": "Kofeīns.",
+       "text": "Nenāk miegs? Nospied, un Mac paliks nomodā: stundu vai līdz beigsies kafija."
+      },
+      {
+       "title": "Viens miega ekrāns divu vietā.",
+       "text": "Divi veidi, kā iet gulēt, tikai traucēja iet gulēt."
+      },
+      {
+       "title": "Izvēlne izvēlņu joslā.",
+       "text": "Tagad aizmigt var ar vienu klikšķi. Es uzņēmu laiku."
+      },
+      {
+       "title": "Saliec šo izvēlni pēc sava prāta.",
+       "text": "Es nevarēju izlemt, kas tev vajadzīgs visvairāk, tāpēc atstāju to tavā ziņā."
+      },
+      {
+       "title": "Motīvs „Ziemeļblāzma”.",
+       "text": "Līdz īstai ziemeļblāzmai man ir tālu, tāpēc es to uzzīmēju."
+      },
+      {
+       "title": "Oranža dzeltenas vietā.",
+       "text": "Vecā izskatījās tā, it kā arī nebūtu gulējusi."
+      }
+     ]
+    },
+    "lt": {
+     "intro": "Gėriau tiek kavos, kad nustojau miegoti. Pagalvojau, kad ir „Mac“ turėtų taip mokėti.",
+     "points": [
+      {
+       "title": "Kofeinas.",
+       "text": "Nenori miego? Spausk, ir „Mac“ neužmigs: valandą arba kol baigsis kava."
+      },
+      {
+       "title": "Vienas miego ekranas vietoj dviejų.",
+       "text": "Du būdai eiti miegoti tik trukdė eiti miegoti."
+      },
+      {
+       "title": "Meniu meniu juostoje.",
+       "text": "Dabar užmigti galima vienu spustelėjimu. Matavau laiką."
+      },
+      {
+       "title": "Susidėk tą meniu savaip.",
+       "text": "Negalėjau nuspręsti, ko tau labiausiai reikia, todėl spręsti palieku tau."
+      },
+      {
+       "title": "Tema „Pašvaistė“.",
+       "text": "Iki tikros šiaurės pašvaistės man toli, todėl ją nupiešiau."
+      },
+      {
+       "title": "Oranžinė vietoj geltonos.",
+       "text": "Senoji atrodė taip, lyg irgi būtų neišsimiegojusi."
+      }
+     ]
+    },
+    "ca": {
+     "intro": "Vaig beure tant de cafè que vaig deixar de dormir. Em va semblar just ensenyar-ho també al Mac.",
+     "points": [
+      {
+       "title": "Cafeïna.",
+       "text": "No tens son? Prem i el Mac es queda despert: una hora o fins que s’acabi el cafè."
+      },
+      {
+       "title": "Una pantalla de repòs en lloc de dues.",
+       "text": "Dues maneres d’anar a dormir només servien per no anar a dormir."
+      },
+      {
+       "title": "Un menú a la barra de menús.",
+       "text": "Ara t’adorms amb un clic. Ho he cronometrat."
+      },
+      {
+       "title": "Munta aquest menú al teu gust.",
+       "text": "No vaig saber decidir què et cal més, així que t’ho deixo a tu."
+      },
+      {
+       "title": "El tema «Aurora».",
+       "text": "L’aurora boreal de debò em queda lluny, així que n’he dibuixat una."
+      },
+      {
+       "title": "Taronja en lloc de groc.",
+       "text": "El d’abans feia cara de no haver dormit tampoc."
+      }
+     ]
+    },
+    "ja": {
+     "intro": "コーヒーを飲みすぎて眠れなくなりました。Macにも同じことを教えないと不公平だと思いました。",
+     "points": [
+      {
+       "title": "カフェイン。",
+       "text": "まだ寝たくない？押せばMacは起きたままです。1時間でも、コーヒーがなくなるまででも。"
+      },
+      {
+       "title": "スリープの画面は2つから1つに。",
+       "text": "寝る方法が2つあっても、寝るのが遅くなるだけでした。"
+      },
+      {
+       "title": "メニューバーにメニュー。",
+       "text": "ワンクリックで眠れるようになりました。時間も計りました。"
+      },
+      {
+       "title": "そのメニューは自分で組み立てて。",
+       "text": "何がいちばん必要なのか決められなかったので、きみに任せます。"
+      },
+      {
+       "title": "テーマ「オーロラ」。",
+       "text": "本物のオーロラは遠いので、自分で描きました。"
+      },
+      {
+       "title": "黄色の代わりにオレンジ。",
+       "text": "前の色も、寝不足みたいな顔をしていました。"
+      }
+     ]
+    },
+    "ko": {
+     "intro": "커피를 너무 많이 마셔서 잠을 못 자게 됐어요. Mac에게도 이 재주를 가르쳐 줘야 공평할 것 같았어요.",
+     "points": [
+      {
+       "title": "카페인.",
+       "text": "아직 안 졸려요? 누르면 Mac이 계속 깨어 있어요. 한 시간이든, 커피가 떨어질 때까지든."
+      },
+      {
+       "title": "잠자기 화면은 둘 대신 하나.",
+       "text": "잠자리에 드는 방법이 두 가지라서 오히려 잠자리에 들지 못했어요."
+      },
+      {
+       "title": "메뉴 막대 속 메뉴.",
+       "text": "이제 클릭 한 번이면 잠들어요. 시간도 재 봤어요."
+      },
+      {
+       "title": "그 메뉴는 직접 조립해 보세요.",
+       "text": "뭐가 가장 필요할지 제가 정하지 못해서, 선택은 맡길게요."
+      },
+      {
+       "title": "‘오로라’ 테마.",
+       "text": "진짜 오로라는 너무 멀리 있어서 직접 그렸어요."
+      },
+      {
+       "title": "노란색 대신 주황색.",
+       "text": "예전 색도 잠을 못 잔 것처럼 보였어요."
+      }
+     ]
+    },
+    "zh-Hans": {
+     "intro": "我咖啡喝太多，睡不着了。我觉得让Mac也学会这一招才公平。",
+     "points": [
+      {
+       "title": "咖啡因。",
+       "text": "不困？按一下，Mac就不睡：一个小时也行，喝完咖啡为止也行。"
+      },
+      {
+       "title": "睡眠界面从两个变成一个。",
+       "text": "两种睡觉的方法，只会让人睡不成觉。"
+      },
+      {
+       "title": "菜单栏里的菜单。",
+       "text": "现在点一下就能睡。我掐过表。"
+      },
+      {
+       "title": "这个菜单由你来搭。",
+       "text": "我决定不了你最需要什么，就交给你了。"
+      },
+      {
+       "title": "“极光”主题。",
+       "text": "真正的极光离我太远，我只好自己画了一道。"
+      },
+      {
+       "title": "橙色取代黄色。",
+       "text": "原来的黄色看起来也像没睡好。"
+      }
+     ]
+    },
+    "zh-Hant": {
+     "intro": "我咖啡喝太多，睡不著了。我覺得讓Mac也學會這一招才公平。",
+     "points": [
+      {
+       "title": "咖啡因。",
+       "text": "不睏？按一下，Mac就不睡：一個小時也行，喝完咖啡為止也行。"
+      },
+      {
+       "title": "睡眠畫面從兩個變成一個。",
+       "text": "兩種睡覺的方法，只會讓人睡不成覺。"
+      },
+      {
+       "title": "選單列裡的選單。",
+       "text": "現在按一下就能睡。我計時過。"
+      },
+      {
+       "title": "這個選單由你來組。",
+       "text": "我決定不了你最需要什麼，就交給你了。"
+      },
+      {
+       "title": "「極光」主題。",
+       "text": "真正的極光離我太遠，我只好自己畫了一道。"
+      },
+      {
+       "title": "橙色取代黃色。",
+       "text": "原來的黃色看起來也像沒睡好。"
+      }
+     ]
+    },
+    "vi": {
+     "intro": "Mình uống nhiều cà phê đến mức không ngủ được nữa. Dạy cho máy Mac chiêu đó thì mới công bằng.",
+     "points": [
+      {
+       "title": "Caffeine.",
+       "text": "Chưa buồn ngủ? Nhấn một cái là máy Mac thức: một tiếng, hoặc đến khi hết cà phê."
+      },
+      {
+       "title": "Một màn hình ngủ thay vì hai.",
+       "text": "Hai cách đi ngủ chỉ khiến người ta không đi ngủ được."
+      },
+      {
+       "title": "Menu trên thanh menu.",
+       "text": "Giờ chỉ cần một cú nhấp là ngủ. Mình đã bấm giờ rồi."
+      },
+      {
+       "title": "Tự lắp menu đó.",
+       "text": "Mình không quyết được bạn cần gì nhất, nên để bạn tự chọn."
+      },
+      {
+       "title": "Chủ đề “Cực quang”.",
+       "text": "Cực quang thật ở xa mình quá, nên mình đành tự vẽ."
+      },
+      {
+       "title": "Màu cam thay cho màu vàng.",
+       "text": "Màu cũ trông như thể nó cũng mất ngủ."
+      }
+     ]
+    },
+    "th": {
+     "intro": "ผมดื่มกาแฟมากจนนอนไม่หลับ เลยคิดว่าสอนให้ Mac ทำแบบเดียวกันก็ยุติธรรมดี",
+     "points": [
+      {
+       "title": "คาเฟอีน",
+       "text": "ยังไม่ง่วงเหรอ กดเลย แล้ว Mac จะตื่นอยู่ จะหนึ่งชั่วโมงหรือจนกว่ากาแฟจะหมดก็ได้"
+      },
+      {
+       "title": "หน้าจอพักเครื่องหน้าเดียวแทนสองหน้า",
+       "text": "มีวิธีเข้านอนสองแบบ มีแต่จะทำให้ไม่ได้เข้านอน"
+      },
+      {
+       "title": "เมนูในแถบเมนู",
+       "text": "ตอนนี้หลับได้ในคลิกเดียว ผมจับเวลามาแล้ว"
+      },
+      {
+       "title": "เมนูนั้นประกอบเองได้",
+       "text": "ผมตัดสินใจไม่ได้ว่าคุณต้องการอะไรมากที่สุด เลยยกให้คุณจัดการ"
+      },
+      {
+       "title": "ชุดรูปแบบ “แสงเหนือ”",
+       "text": "แสงเหนือของจริงอยู่ไกลจากผมมาก เลยต้องวาดเอง"
+      },
+      {
+       "title": "สีส้มแทนสีเหลือง",
+       "text": "สีเก่าดูเหมือนอดนอนมาเหมือนกัน"
+      }
+     ]
+    },
+    "id": {
+     "intro": "Aku minum kopi begitu banyak sampai tidak tidur lagi. Rasanya adil kalau Mac juga diajari hal yang sama.",
+     "points": [
+      {
+       "title": "Kafein.",
+       "text": "Belum mengantuk? Tekan saja, dan Mac tetap terjaga: satu jam, atau sampai kopinya habis."
+      },
+      {
+       "title": "Satu layar tidur, bukan dua.",
+       "text": "Dua cara untuk tidur justru membuat orang tidak jadi tidur."
+      },
+      {
+       "title": "Menu di bar menu.",
+       "text": "Sekarang tidur cukup dengan satu klik. Sudah kuhitung waktunya."
+      },
+      {
+       "title": "Susun sendiri menu itu.",
+       "text": "Aku tidak bisa memutuskan apa yang paling kamu butuhkan, jadi kuserahkan padamu."
+      },
+      {
+       "title": "Tema “Aurora”.",
+       "text": "Aurora yang asli jauh dariku, jadi kugambar sendiri."
+      },
+      {
+       "title": "Oranye menggantikan kuning.",
+       "text": "Yang lama kelihatan seperti kurang tidur juga."
+      }
+     ]
+    },
+    "ms": {
+     "intro": "Saya minum terlalu banyak kopi sampai tidak tidur lagi. Rasanya adil kalau Mac pun diajar perkara yang sama.",
+     "points": [
+      {
+       "title": "Kafein.",
+       "text": "Belum mengantuk? Tekan sahaja, dan Mac kekal berjaga: selama sejam, atau sampai kopi habis."
+      },
+      {
+       "title": "Satu skrin tidur, bukan dua.",
+       "text": "Dua cara untuk tidur hanya membuatkan orang tidak jadi tidur."
+      },
+      {
+       "title": "Menu dalam bar menu.",
+       "text": "Kini tidur hanya perlu satu klik. Saya sudah ukur masanya."
+      },
+      {
+       "title": "Susun sendiri menu itu.",
+       "text": "Saya tidak dapat memutuskan apa yang paling awak perlukan, jadi saya serahkan kepada awak."
+      },
+      {
+       "title": "Tema “Aurora”.",
+       "text": "Aurora yang sebenar jauh dari saya, jadi saya lukis sendiri."
+      },
+      {
+       "title": "Jingga menggantikan kuning.",
+       "text": "Yang lama nampak macam tidak cukup tidur juga."
+      }
+     ]
+    },
+    "hi": {
+     "intro": "मैंने इतनी कॉफ़ी पी कि सोना ही छोड़ दिया। लगा कि Mac को भी यह हुनर सिखाना चाहिए।",
+     "points": [
+      {
+       "title": "कैफ़ीन।",
+       "text": "नींद नहीं आ रही? दबाओ, और Mac जागता रहेगा: एक घंटे तक, या जब तक कॉफ़ी ख़त्म न हो।"
+      },
+      {
+       "title": "दो की जगह स्लीप की एक स्क्रीन।",
+       "text": "सोने के दो तरीक़े बस सोने में रुकावट डालते थे।"
+      },
+      {
+       "title": "मेनू बार में एक मेनू।",
+       "text": "अब एक क्लिक में सोया जा सकता है। मैंने समय नापा है।"
+      },
+      {
+       "title": "वह मेनू ख़ुद बनाओ।",
+       "text": "मैं तय नहीं कर पाया कि तुम्हें सबसे ज़्यादा क्या चाहिए, इसलिए तुम पर छोड़ दिया।"
+      },
+      {
+       "title": "“ऑरोरा” थीम।",
+       "text": "असली ऑरोरा मुझसे बहुत दूर है, इसलिए मैंने ख़ुद बना लिया।"
+      },
+      {
+       "title": "पीले की जगह नारंगी।",
+       "text": "पुराना रंग ऐसा लगता था जैसे वह भी रात भर सोया न हो।"
+      }
+     ]
+    },
+    "ar": {
+     "intro": "شربتُ من القهوة ما جعلني أتوقف عن النوم. فرأيتُ من العدل أن أعلّم الـ Mac الحيلة نفسها.",
+     "points": [
+      {
+       "title": "الكافيين.",
+       "text": "لا تشعر بالنعاس؟ اضغط، وسيبقى الـ Mac مستيقظًا: ساعة، أو حتى تنفد القهوة."
+      },
+      {
+       "title": "شاشة نوم واحدة بدل اثنتين.",
+       "text": "طريقتان للذهاب إلى النوم لم تفعلا سوى تأخير النوم."
+      },
+      {
+       "title": "قائمة في شريط القائمة.",
+       "text": "صار النوم بنقرة واحدة. لقد حسبتُ الوقت."
+      },
+      {
+       "title": "ركّب تلك القائمة بنفسك.",
+       "text": "لم أستطع أن أقرر ما تحتاج إليه أكثر، فتركتُ الأمر لك."
+      },
+      {
+       "title": "سمة «الشفق القطبي».",
+       "text": "الشفق القطبي الحقيقي بعيد عني، فرسمتُ واحدًا."
+      },
+      {
+       "title": "البرتقالي بدل الأصفر.",
+       "text": "كان اللون القديم يبدو كأنه لم ينم هو الآخر."
+      }
+     ]
+    },
+    "he": {
+     "intro": "שתיתי כל כך הרבה קפה שהפסקתי לישון. היה נראה לי הוגן ללמד גם את ה-Mac.",
+     "points": [
+      {
+       "title": "קפאין.",
+       "text": "לא בא לך לישון? לחיצה אחת, וה-Mac נשאר ער: שעה, או עד שנגמר הקפה."
+      },
+      {
+       "title": "מסך שינה אחד במקום שניים.",
+       "text": "שתי דרכים ללכת לישון רק הפריעו ללכת לישון."
+      },
+      {
+       "title": "תפריט בשורת התפריטים.",
+       "text": "עכשיו נרדמים בלחיצה אחת. מדדתי."
+      },
+      {
+       "title": "את התפריט הזה מרכיבים לבד.",
+       "text": "לא הצלחתי להחליט מה הכי נחוץ לך, אז השארתי את זה לך."
+      },
+      {
+       "title": "ערכת הנושא ״זוהר צפוני״.",
+       "text": "הזוהר הצפוני האמיתי רחוק ממני, אז ציירתי אחד."
+      },
+      {
+       "title": "כתום במקום צהוב.",
+       "text": "הישן נראה כאילו גם הוא לא ישן."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "version": "2.1",
+   "stories": {
+    "en": {
+     "intro": "The window was hiding behind the Dock. I found it and we had a talk.",
+     "points": [
+      {
+       "title": "The window remembers its place.",
+       "text": "It opens where you left it."
+      },
+      {
+       "title": "The app does not leave.",
+       "text": "Close the window and it waits in the menu bar. Loyal."
+      },
+      {
+       "title": "Settings in a window of their own.",
+       "text": "They were cramped. Now they have their own room."
+      },
+      {
+       "title": "Updates inside the app.",
+       "text": "No need to go and get them: they come by themselves."
+      }
+     ]
+    },
+    "uk": {
+     "intro": "Вікно ховалося за Dock. Я його знайшов, ми поговорили.",
+     "points": [
+      {
+       "title": "Вікно пам’ятає своє місце.",
+       "text": "Відкривається там, де ти його залишив."
+      },
+      {
+       "title": "Програма не йде.",
+       "text": "Закрив вікно, а вона чекає в рядку меню. Віддана."
+      },
+      {
+       "title": "Параметри в окремому вікні.",
+       "text": "Їм було тісно, тепер у них своя кімната."
+      },
+      {
+       "title": "Оновлення просто в програмі.",
+       "text": "Ходити по них більше не треба, вони приходять самі."
+      }
+     ]
+    },
+    "ru": {
+     "intro": "Окно пряталось за Dock. Я его нашёл, мы поговорили.",
+     "points": [
+      {
+       "title": "Окно помнит своё место.",
+       "text": "Открывается там, где ты его оставил."
+      },
+      {
+       "title": "Программа не уходит.",
+       "text": "Закрыл окно, а она ждёт в строке меню. Преданная."
+      },
+      {
+       "title": "Настройки в отдельном окне.",
+       "text": "Им было тесно, теперь у них своя комната."
+      },
+      {
+       "title": "Обновления прямо в программе.",
+       "text": "Ходить за ними больше не нужно, они приходят сами."
+      }
+     ]
+    },
+    "de": {
+     "intro": "Das Fenster hatte sich hinter dem Dock versteckt. Ich habe es gefunden, und wir haben geredet.",
+     "points": [
+      {
+       "title": "Das Fenster merkt sich seinen Platz.",
+       "text": "Es öffnet sich dort, wo du es gelassen hast."
+      },
+      {
+       "title": "Die App geht nicht weg.",
+       "text": "Du schließt das Fenster, und sie wartet in der Menüleiste. Treu."
+      },
+      {
+       "title": "Einstellungen im eigenen Fenster.",
+       "text": "Es war ihnen zu eng. Jetzt haben sie ein eigenes Zimmer."
+      },
+      {
+       "title": "Updates direkt in der App.",
+       "text": "Du musst sie nicht mehr holen gehen, sie kommen von selbst."
+      }
+     ]
+    },
+    "fr": {
+     "intro": "La fenêtre se cachait derrière le Dock. Je l’ai retrouvée et on a discuté.",
+     "points": [
+      {
+       "title": "La fenêtre se souvient de sa place.",
+       "text": "Elle s’ouvre là où tu l’as laissée."
+      },
+      {
+       "title": "L’app ne s’en va pas.",
+       "text": "Tu fermes la fenêtre, l’app attend dans la barre des menus. Fidèle."
+      },
+      {
+       "title": "Des réglages dans leur propre fenêtre.",
+       "text": "Ils étaient à l’étroit. Maintenant, ils ont leur chambre."
+      },
+      {
+       "title": "Les mises à jour directement dans l’app.",
+       "text": "Plus besoin d’aller les chercher : elles viennent toutes seules."
+      }
+     ]
+    },
+    "es": {
+     "intro": "La ventana se escondía detrás del Dock. La encontré y tuvimos una charla.",
+     "points": [
+      {
+       "title": "La ventana recuerda su sitio.",
+       "text": "Se abre donde la dejaste."
+      },
+      {
+       "title": "La app no se va.",
+       "text": "Cierras la ventana y la app espera en la barra de menús. Fiel."
+      },
+      {
+       "title": "Los ajustes, en su propia ventana.",
+       "text": "Estaban apretados. Ahora tienen su propia habitación."
+      },
+      {
+       "title": "Actualizaciones dentro de la app.",
+       "text": "Ya no hace falta ir a buscarlas: vienen solas."
+      }
+     ]
+    },
+    "es-419": {
+     "intro": "La ventana se escondía detrás del Dock. La encontré y tuvimos una charla.",
+     "points": [
+      {
+       "title": "La ventana recuerda su lugar.",
+       "text": "Se abre donde la dejaste."
+      },
+      {
+       "title": "La app no se va.",
+       "text": "Cierras la ventana y la app espera en la barra de menús. Fiel."
+      },
+      {
+       "title": "La configuración, en su propia ventana.",
+       "text": "Estaba apretada. Ahora tiene su propio cuarto."
+      },
+      {
+       "title": "Actualizaciones dentro de la app.",
+       "text": "Ya no hace falta ir a buscarlas: vienen solas."
+      }
+     ]
+    },
+    "it": {
+     "intro": "La finestra si nascondeva dietro il Dock. L’ho trovata e abbiamo fatto due chiacchiere.",
+     "points": [
+      {
+       "title": "La finestra ricorda il suo posto.",
+       "text": "Si apre dove l’hai lasciata."
+      },
+      {
+       "title": "L’app non se ne va.",
+       "text": "Chiudi la finestra e l’app aspetta nella barra dei menu. Fedele."
+      },
+      {
+       "title": "Le impostazioni in una finestra tutta loro.",
+       "text": "Stavano strette. Ora hanno una stanza per sé."
+      },
+      {
+       "title": "Aggiornamenti dentro l’app.",
+       "text": "Non serve più andare a prenderli: arrivano da soli."
+      }
+     ]
+    },
+    "pt-BR": {
+     "intro": "A janela estava escondida atrás do Dock. Eu a encontrei e nós conversamos.",
+     "points": [
+      {
+       "title": "A janela lembra o lugar dela.",
+       "text": "Abre onde você a deixou."
+      },
+      {
+       "title": "O app não vai embora.",
+       "text": "Você fecha a janela, e ele espera na barra de menus. Fiel."
+      },
+      {
+       "title": "Ajustes em janela própria.",
+       "text": "Eles estavam apertados. Agora têm um quarto só deles."
+      },
+      {
+       "title": "Atualizações dentro do app.",
+       "text": "Não precisa mais ir buscar: elas vêm sozinhas."
+      }
+     ]
+    },
+    "pt-PT": {
+     "intro": "A janela estava escondida atrás da Dock. Encontrei‑a e tivemos uma conversa.",
+     "points": [
+      {
+       "title": "A janela lembra‑se do seu lugar.",
+       "text": "Abre onde a deixaste."
+      },
+      {
+       "title": "A aplicação não se vai embora.",
+       "text": "Fechas a janela, e a aplicação espera na barra de menus. Fiel."
+      },
+      {
+       "title": "Definições em janela própria.",
+       "text": "Estavam apertadas. Agora têm um quarto só para elas."
+      },
+      {
+       "title": "Atualizações dentro da aplicação.",
+       "text": "Já não é preciso ir buscá‑las: vêm sozinhas."
+      }
+     ]
+    },
+    "nl": {
+     "intro": "Het venster verstopte zich achter het Dock. Ik heb het gevonden en we hebben gepraat.",
+     "points": [
+      {
+       "title": "Het venster onthoudt zijn plek.",
+       "text": "Het gaat open waar je het hebt achtergelaten."
+      },
+      {
+       "title": "De app gaat niet weg.",
+       "text": "Je sluit het venster en hij wacht in de menubalk. Trouw."
+      },
+      {
+       "title": "Instellingen in een eigen venster.",
+       "text": "Ze zaten krap. Nu hebben ze een eigen kamer."
+      },
+      {
+       "title": "Updates in de app zelf.",
+       "text": "Je hoeft ze niet meer te halen: ze komen vanzelf."
+      }
+     ]
+    },
+    "pl": {
+     "intro": "Okno chowało się za Dockiem. Znalazłem je i porozmawialiśmy.",
+     "points": [
+      {
+       "title": "Okno pamięta swoje miejsce.",
+       "text": "Otwiera się tam, gdzie zostało."
+      },
+      {
+       "title": "Aplikacja nie odchodzi.",
+       "text": "Zamykasz okno, a ona czeka na pasku menu. Wierna."
+      },
+      {
+       "title": "Ustawienia we własnym oknie.",
+       "text": "Było im ciasno. Teraz mają swój pokój."
+      },
+      {
+       "title": "Uaktualnienia w samej aplikacji.",
+       "text": "Nie trzeba już po nie chodzić, przychodzą same."
+      }
+     ]
+    },
+    "cs": {
+     "intro": "Okno se schovávalo za Dockem. Našel jsem ho a promluvili jsme si.",
+     "points": [
+      {
+       "title": "Okno si pamatuje své místo.",
+       "text": "Otevře se tam, kde zůstalo."
+      },
+      {
+       "title": "Aplikace neodchází.",
+       "text": "Zavřeš okno a ona čeká v řádku nabídek. Věrná."
+      },
+      {
+       "title": "Nastavení ve vlastním okně.",
+       "text": "Bylo mu těsno. Teď má svůj pokoj."
+      },
+      {
+       "title": "Aktualizace přímo v aplikaci.",
+       "text": "Už pro ně nemusíš chodit, přijdou samy."
+      }
+     ]
+    },
+    "sk": {
+     "intro": "Okno sa skrývalo za Dockom. Našiel som ho a porozprávali sme sa.",
+     "points": [
+      {
+       "title": "Okno si pamätá svoje miesto.",
+       "text": "Otvorí sa tam, kde zostalo."
+      },
+      {
+       "title": "Apka neodchádza.",
+       "text": "Zatvoríš okno a ona čaká v lište. Verná."
+      },
+      {
+       "title": "Nastavenia vo vlastnom okne.",
+       "text": "Bolo im tesno. Teraz majú svoju izbu."
+      },
+      {
+       "title": "Aktualizácie priamo v apke.",
+       "text": "Už po ne nemusíš chodiť, prídu samy."
+      }
+     ]
+    },
+    "sl": {
+     "intro": "Okno se je skrivalo za Dockom. Našel sem ga in sva se pogovorila.",
+     "points": [
+      {
+       "title": "Okno si zapomni svoje mesto.",
+       "text": "Odpre se tam, kjer je ostalo."
+      },
+      {
+       "title": "Aplikacija ne odide.",
+       "text": "Zapreš okno, ona pa čaka v menijski vrstici. Zvesta."
+      },
+      {
+       "title": "Nastavitve v svojem oknu.",
+       "text": "Bilo jim je tesno. Zdaj imajo svojo sobo."
+      },
+      {
+       "title": "Posodobitve kar v aplikaciji.",
+       "text": "Ni ti več treba ponje, pridejo same."
+      }
+     ]
+    },
+    "hr": {
+     "intro": "Prozor se skrivao iza Docka. Našao sam ga i porazgovarali smo.",
+     "points": [
+      {
+       "title": "Prozor pamti svoje mjesto.",
+       "text": "Otvara se tamo gdje je ostao."
+      },
+      {
+       "title": "Aplikacija ne odlazi.",
+       "text": "Zatvoriš prozor, a ona čeka na traci s izbornicima. Vjerna."
+      },
+      {
+       "title": "Postavke u vlastitom prozoru.",
+       "text": "Bilo im je tijesno. Sada imaju svoju sobu."
+      },
+      {
+       "title": "Ažuriranja u samoj aplikaciji.",
+       "text": "Više ne moraš ići po njih, dolaze sama."
+      }
+     ]
+    },
+    "hu": {
+     "intro": "Az ablak a Dock mögött bujkált. Megtaláltam, és elbeszélgettünk.",
+     "points": [
+      {
+       "title": "Az ablak megjegyzi a helyét.",
+       "text": "Ott nyílik meg, ahol hagytad."
+      },
+      {
+       "title": "Az app nem megy el.",
+       "text": "Bezárod az ablakot, ő pedig a menüsorban vár. Hűséges."
+      },
+      {
+       "title": "Beállítások külön ablakban.",
+       "text": "Szűkösen voltak. Most már saját szobájuk van."
+      },
+      {
+       "title": "Frissítések magában az appban.",
+       "text": "Nem kell többé értük menni, jönnek maguktól."
+      }
+     ]
+    },
+    "ro": {
+     "intro": "Fereastra se ascundea după Dock. Am găsit‑o și am stat de vorbă.",
+     "points": [
+      {
+       "title": "Fereastra își ține minte locul.",
+       "text": "Se deschide acolo unde ai lăsat‑o."
+      },
+      {
+       "title": "Aplicația nu pleacă.",
+       "text": "Închizi fereastra, iar aplicația așteaptă în bara de meniu. Fidelă."
+      },
+      {
+       "title": "Configurările au fereastra lor.",
+       "text": "Stăteau înghesuite. Acum au camera lor."
+      },
+      {
+       "title": "Actualizări direct în aplicație.",
+       "text": "Nu mai trebuie să mergi după ele, vin singure."
+      }
+     ]
+    },
+    "bg": {
+     "intro": "Прозорецът се криеше зад Dock. Намерих го и си поговорихме.",
+     "points": [
+      {
+       "title": "Прозорецът помни мястото си.",
+       "text": "Отваря се там, където е останал."
+      },
+      {
+       "title": "Приложението не си тръгва.",
+       "text": "Затваряш прозореца, а то чака в лентата с менюта. Предано."
+      },
+      {
+       "title": "Настройки в отделен прозорец.",
+       "text": "Беше им тясно. Вече си имат собствена стая."
+      },
+      {
+       "title": "Обновления направо в приложението.",
+       "text": "Вече не е нужно да ходиш за тях, идват сами."
+      }
+     ]
+    },
+    "el": {
+     "intro": "Το παράθυρο κρυβόταν πίσω από το Dock. Το βρήκα και τα είπαμε.",
+     "points": [
+      {
+       "title": "Το παράθυρο θυμάται τη θέση του.",
+       "text": "Ανοίγει εκεί που το άφησες."
+      },
+      {
+       "title": "Η εφαρμογή δεν φεύγει.",
+       "text": "Κλείνεις το παράθυρο κι εκείνη περιμένει στη γραμμή μενού. Πιστή."
+      },
+      {
+       "title": "Ρυθμίσεις σε δικό τους παράθυρο.",
+       "text": "Ήταν στριμωγμένες. Τώρα έχουν το δικό τους δωμάτιο."
+      },
+      {
+       "title": "Ενημερώσεις μέσα στην εφαρμογή.",
+       "text": "Δεν χρειάζεται πια να πηγαίνεις να τις φέρνεις: έρχονται μόνες τους."
+      }
+     ]
+    },
+    "tr": {
+     "intro": "Pencere Dock’un arkasına saklanıyordu. Buldum ve konuştuk.",
+     "points": [
+      {
+       "title": "Pencere yerini hatırlıyor.",
+       "text": "Nerede bıraktıysan orada açılıyor."
+      },
+      {
+       "title": "Uygulama gitmiyor.",
+       "text": "Pencereyi kapatıyorsun, o menü çubuğunda bekliyor. Sadık."
+      },
+      {
+       "title": "Ayarlar kendi penceresinde.",
+       "text": "Sıkışıp kalmışlardı. Artık kendi odaları var."
+      },
+      {
+       "title": "Güncellemeler uygulamanın içinde.",
+       "text": "Artık peşlerinden gitmene gerek yok, kendileri geliyor."
+      }
+     ]
+    },
+    "sv": {
+     "intro": "Fönstret gömde sig bakom Dock. Jag hittade det och vi tog ett snack.",
+     "points": [
+      {
+       "title": "Fönstret minns sin plats.",
+       "text": "Det öppnas där du lämnade det."
+      },
+      {
+       "title": "Appen går inte sin väg.",
+       "text": "Du stänger fönstret och den väntar i menyraden. Trogen."
+      },
+      {
+       "title": "Inställningar i ett eget fönster.",
+       "text": "De hade det trångt. Nu har de ett eget rum."
+      },
+      {
+       "title": "Uppdateringar direkt i appen.",
+       "text": "Du behöver inte hämta dem längre, de kommer av sig själva."
+      }
+     ]
+    },
+    "da": {
+     "intro": "Vinduet gemte sig bag Dock. Jeg fandt det, og vi fik en snak.",
+     "points": [
+      {
+       "title": "Vinduet husker sin plads.",
+       "text": "Det åbner der, hvor du efterlod det."
+      },
+      {
+       "title": "Appen går ikke sin vej.",
+       "text": "Du lukker vinduet, og den venter i menulinjen. Trofast."
+      },
+      {
+       "title": "Indstillinger i deres eget vindue.",
+       "text": "De boede trangt. Nu har de deres eget værelse."
+      },
+      {
+       "title": "Opdateringer direkte i appen.",
+       "text": "Du behøver ikke hente dem mere, de kommer af sig selv."
+      }
+     ]
+    },
+    "nb": {
+     "intro": "Vinduet gjemte seg bak Dock. Jeg fant det, og vi tok en prat.",
+     "points": [
+      {
+       "title": "Vinduet husker plassen sin.",
+       "text": "Det åpnes der du forlot det."
+      },
+      {
+       "title": "Appen går ikke sin vei.",
+       "text": "Du lukker vinduet, og den venter i menylinjen. Trofast."
+      },
+      {
+       "title": "Innstillinger i sitt eget vindu.",
+       "text": "De hadde det trangt. Nå har de sitt eget rom."
+      },
+      {
+       "title": "Oppdateringer rett i appen.",
+       "text": "Du trenger ikke å hente dem lenger, de kommer av seg selv."
+      }
+     ]
+    },
+    "fi": {
+     "intro": "Ikkuna piileskeli Dockin takana. Löysin sen, ja juttelimme.",
+     "points": [
+      {
+       "title": "Ikkuna muistaa paikkansa.",
+       "text": "Se avautuu siihen, mihin sen jätit."
+      },
+      {
+       "title": "Appi ei lähde pois.",
+       "text": "Suljet ikkunan, ja appi odottaa valikkorivillä. Uskollinen."
+      },
+      {
+       "title": "Asetukset omassa ikkunassaan.",
+       "text": "Niillä oli ahdasta. Nyt niillä on oma huone."
+      },
+      {
+       "title": "Päivitykset suoraan apissa.",
+       "text": "Niitä ei tarvitse enää hakea, ne tulevat itse."
+      }
+     ]
+    },
+    "et": {
+     "intro": "Aken peitis end Docki taga. Leidsin ta üles ja me rääkisime asjad selgeks.",
+     "points": [
+      {
+       "title": "Aken mäletab oma kohta.",
+       "text": "See avaneb seal, kuhu sa selle jätsid."
+      },
+      {
+       "title": "Rakendus ei lähe ära.",
+       "text": "Paned akna kinni, tema aga ootab menüüribal. Truu."
+      },
+      {
+       "title": "Seaded omaette aknas.",
+       "text": "Neil oli kitsas. Nüüd on neil oma tuba."
+      },
+      {
+       "title": "Uuendused otse rakenduses.",
+       "text": "Neile ei pea enam järele minema, nad tulevad ise."
+      }
+     ]
+    },
+    "lv": {
+     "intro": "Logs slēpās aiz Dock. Es to atradu, un mēs aprunājāmies.",
+     "points": [
+      {
+       "title": "Logs atceras savu vietu.",
+       "text": "Tas atveras tur, kur tu to atstāji."
+      },
+      {
+       "title": "Lietotne neaiziet.",
+       "text": "Tu aizver logu, bet tā gaida izvēlņu joslā. Uzticīga."
+      },
+      {
+       "title": "Iestatījumi savā logā.",
+       "text": "Tiem bija šauri. Tagad tiem ir sava istaba."
+      },
+      {
+       "title": "Atjauninājumi tieši lietotnē.",
+       "text": "Pēc tiem vairs nav jāiet, tie atnāk paši."
+      }
+     ]
+    },
+    "lt": {
+     "intro": "Langas slėpėsi už „Dock“. Radau jį ir pasikalbėjome.",
+     "points": [
+      {
+       "title": "Langas prisimena savo vietą.",
+       "text": "Atsidaro ten, kur jį palikai."
+      },
+      {
+       "title": "Programa neišeina.",
+       "text": "Uždarai langą, o ji laukia meniu juostoje. Ištikima."
+      },
+      {
+       "title": "Nustatymai atskirame lange.",
+       "text": "Jiems buvo ankšta. Dabar jie turi savo kambarį."
+      },
+      {
+       "title": "Naujinimai pačioje programoje.",
+       "text": "Nebereikia jų eiti parsinešti, jie ateina patys."
+      }
+     ]
+    },
+    "ca": {
+     "intro": "La finestra s’amagava darrere el Dock. La vaig trobar i vam parlar-ne.",
+     "points": [
+      {
+       "title": "La finestra recorda el seu lloc.",
+       "text": "S’obre allà on la vas deixar."
+      },
+      {
+       "title": "L’app no se’n va.",
+       "text": "Tanques la finestra i l’app s’espera a la barra de menús. Fidel."
+      },
+      {
+       "title": "La configuració, en una finestra pròpia.",
+       "text": "Hi estava estreta. Ara té la seva habitació."
+      },
+      {
+       "title": "Actualitzacions dins de l’app.",
+       "text": "Ja no cal anar-les a buscar: venen soles."
+      }
+     ]
+    },
+    "ja": {
+     "intro": "ウインドウがDockの後ろに隠れていました。見つけて、話し合いました。",
+     "points": [
+      {
+       "title": "ウインドウは自分の場所を覚えています。",
+       "text": "前に置いた場所で開きます。"
+      },
+      {
+       "title": "アプリはいなくなりません。",
+       "text": "ウインドウを閉じても、メニューバーで待っています。忠実です。"
+      },
+      {
+       "title": "設定に専用のウインドウ。",
+       "text": "窮屈そうだったので、個室をあげました。"
+      },
+      {
+       "title": "アップデートはアプリの中で。",
+       "text": "もう取りに行かなくても、向こうから来てくれます。"
+      }
+     ]
+    },
+    "ko": {
+     "intro": "윈도우가 Dock 뒤에 숨어 있었어요. 찾아서 대화를 나눴어요.",
+     "points": [
+      {
+       "title": "윈도우가 자기 자리를 기억해요.",
+       "text": "놓아둔 그 자리에서 열려요."
+      },
+      {
+       "title": "앱은 떠나지 않아요.",
+       "text": "윈도우를 닫아도 메뉴 막대에서 기다려요. 충성스럽죠."
+      },
+      {
+       "title": "전용 윈도우가 생긴 설정.",
+       "text": "좁아서 답답해했거든요. 이제 자기 방이 있어요."
+      },
+      {
+       "title": "앱 안에서 바로 업데이트.",
+       "text": "이제 가지러 갈 필요 없어요. 알아서 찾아와요."
+      }
+     ]
+    },
+    "zh-Hans": {
+     "intro": "窗口躲在程序坞后面。我找到了它，我们谈了谈。",
+     "points": [
+      {
+       "title": "窗口记得自己的位置。",
+       "text": "你把它放在哪儿，它就在哪儿打开。"
+      },
+      {
+       "title": "App不会走开。",
+       "text": "你关掉窗口，它就在菜单栏里等着。很忠诚。"
+      },
+      {
+       "title": "设置有了自己的窗口。",
+       "text": "以前太挤了，现在它们有自己的房间。"
+      },
+      {
+       "title": "更新就在App里。",
+       "text": "不用再去找它们，它们会自己来。"
+      }
+     ]
+    },
+    "zh-Hant": {
+     "intro": "視窗躲在Dock後面。我找到了它，我們談了談。",
+     "points": [
+      {
+       "title": "視窗記得自己的位置。",
+       "text": "你把它放在哪裡，它就在哪裡打開。"
+      },
+      {
+       "title": "App不會走開。",
+       "text": "你關掉視窗，它就在選單列裡等著。很忠誠。"
+      },
+      {
+       "title": "設定有了自己的視窗。",
+       "text": "以前太擠了，現在它們有自己的房間。"
+      },
+      {
+       "title": "更新就在App裡。",
+       "text": "不用再去找它們，它們會自己來。"
+      }
+     ]
+    },
+    "vi": {
+     "intro": "Cửa sổ trốn sau Dock. Mình đã tìm thấy nó, rồi hai đứa nói chuyện với nhau.",
+     "points": [
+      {
+       "title": "Cửa sổ nhớ chỗ của nó.",
+       "text": "Nó mở ra đúng nơi bạn đã để."
+      },
+      {
+       "title": "Ứng dụng không bỏ đi.",
+       "text": "Bạn đóng cửa sổ, còn nó đợi trên thanh menu. Trung thành."
+      },
+      {
+       "title": "Cài đặt có cửa sổ riêng.",
+       "text": "Trước đây chật chội quá. Giờ chúng có phòng riêng."
+      },
+      {
+       "title": "Cập nhật ngay trong ứng dụng.",
+       "text": "Không cần phải đi lấy nữa, chúng tự đến."
+      }
+     ]
+    },
+    "th": {
+     "intro": "หน้าต่างแอบอยู่หลัง Dock ผมหามันเจอ แล้วเราก็คุยกัน",
+     "points": [
+      {
+       "title": "หน้าต่างจำที่ของตัวเองได้",
+       "text": "เปิดขึ้นมาตรงที่คุณวางไว้"
+      },
+      {
+       "title": "แอปไม่หนีไปไหน",
+       "text": "ปิดหน้าต่างแล้ว แอปก็ยังรออยู่ในแถบเมนู ซื่อสัตย์มาก"
+      },
+      {
+       "title": "การตั้งค่ามีหน้าต่างของตัวเอง",
+       "text": "เมื่อก่อนอยู่กันอย่างเบียดเสียด ตอนนี้มีห้องส่วนตัวแล้ว"
+      },
+      {
+       "title": "อัปเดตในแอปได้เลย",
+       "text": "ไม่ต้องออกไปตามหาอีกแล้ว มันมาเอง"
+      }
+     ]
+    },
+    "id": {
+     "intro": "Jendelanya bersembunyi di balik Dock. Aku menemukannya, lalu kami bicara.",
+     "points": [
+      {
+       "title": "Jendela ingat tempatnya.",
+       "text": "Ia terbuka di tempat terakhir kamu meninggalkannya."
+      },
+      {
+       "title": "App tidak pergi.",
+       "text": "Kamu menutup jendelanya, dan ia menunggu di bar menu. Setia."
+      },
+      {
+       "title": "Pengaturan di jendela sendiri.",
+       "text": "Dulu berdesakan. Sekarang punya kamar sendiri."
+      },
+      {
+       "title": "Pembaruan langsung di dalam app.",
+       "text": "Tidak perlu dijemput lagi, datang sendiri."
+      }
+     ]
+    },
+    "ms": {
+     "intro": "Tetingkap itu bersembunyi di belakang Dock. Saya menemuinya dan kami berbincang.",
+     "points": [
+      {
+       "title": "Tetingkap ingat tempatnya.",
+       "text": "Ia dibuka di tempat awak meninggalkannya."
+      },
+      {
+       "title": "App tidak pergi.",
+       "text": "Awak tutup tetingkap, dan ia menunggu dalam bar menu. Setia."
+      },
+      {
+       "title": "Seting dalam tetingkap sendiri.",
+       "text": "Dahulu sempit. Kini ada bilik sendiri."
+      },
+      {
+       "title": "Kemas kini terus dalam app.",
+       "text": "Tidak perlu pergi mengambilnya lagi, ia datang sendiri."
+      }
+     ]
+    },
+    "hi": {
+     "intro": "विंडो Dock के पीछे छिपी थी। मैंने उसे ढूँढ लिया और हमने बात की।",
+     "points": [
+      {
+       "title": "विंडो को अपनी जगह याद रहती है।",
+       "text": "वह वहीं खुलती है जहाँ तुमने उसे छोड़ा था।"
+      },
+      {
+       "title": "ऐप कहीं नहीं जाता।",
+       "text": "तुम विंडो बंद करते हो, और वह मेनू बार में इंतज़ार करता है। वफ़ादार।"
+      },
+      {
+       "title": "सेटिंग अपनी अलग विंडो में।",
+       "text": "पहले उसके लिए जगह कम थी। अब उसका अपना कमरा है।"
+      },
+      {
+       "title": "अपडेट सीधे ऐप में।",
+       "text": "अब उन्हें लेने नहीं जाना पड़ता, वे ख़ुद आ जाते हैं।"
+      }
+     ]
+    },
+    "ar": {
+     "intro": "كانت النافذة تختبئ خلف Dock. وجدتُها وتحدثنا.",
+     "points": [
+      {
+       "title": "النافذة تتذكر مكانها.",
+       "text": "تُفتح حيث تركتَها."
+      },
+      {
+       "title": "التطبيق لا يغادر.",
+       "text": "تغلق النافذة، فينتظرك في شريط القائمة. وفيّ."
+      },
+      {
+       "title": "الإعدادات في نافذة خاصة بها.",
+       "text": "كان المكان ضيقًا عليها. أما الآن فلها غرفتها."
+      },
+      {
+       "title": "التحديثات داخل التطبيق.",
+       "text": "لم تعد بحاجة إلى الذهاب لإحضارها، فهي تأتي وحدها."
+      }
+     ]
+    },
+    "he": {
+     "intro": "החלון התחבא מאחורי ה-Dock. מצאתי אותו ודיברנו.",
+     "points": [
+      {
+       "title": "החלון זוכר את המקום שלו.",
+       "text": "הוא נפתח איפה שהשארת אותו."
+      },
+      {
+       "title": "היישום לא הולך לשום מקום.",
+       "text": "סוגרים את החלון, והוא מחכה בשורת התפריטים. נאמן."
+      },
+      {
+       "title": "הגדרות בחלון משלהן.",
+       "text": "היה להן צפוף. עכשיו יש להן חדר משלהן."
+      },
+      {
+       "title": "עדכונים בתוך היישום.",
+       "text": "כבר לא צריך ללכת להביא אותם, הם באים לבד."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "version": "2.0",
+   "stories": {
+    "en": {
+     "intro": "Just putting the Mac to sleep was not enough. Now it gets ready for bed better than I do.",
+     "points": [
+      {
+       "title": "Seven things before bed.",
+       "text": "Pause, sound, apps, Wi-Fi, Bluetooth, screen lock and sleep itself. Brushing your teeth is still up to you."
+      },
+      {
+       "title": "Everything is back in the morning.",
+       "text": "Wi-Fi, Bluetooth and sound return as if nothing had happened."
+      },
+      {
+       "title": "Sleep on a low battery.",
+       "text": "The Mac dozes off by itself instead of falling face down on the keyboard."
+      },
+      {
+       "title": "40 languages.",
+       "text": "I do not speak all of them. The app does."
+      }
+     ]
+    },
+    "uk": {
+     "intro": "Просто приспати Mac виявилося мало. Тепер він готується до сну краще, ніж я.",
+     "points": [
+      {
+       "title": "Сім справ перед сном.",
+       "text": "Пауза, звук, програми, Wi-Fi, Bluetooth, блокування і сам сон. Зуби поки чистиш сам."
+      },
+      {
+       "title": "Вранці все повертається.",
+       "text": "Wi-Fi, Bluetooth і звук вмикаються знову, ніби нічого й не було."
+      },
+      {
+       "title": "Сон за низького заряду.",
+       "text": "Mac засинає сам, а не падає обличчям у клавіатуру."
+      },
+      {
+       "title": "40 мов.",
+       "text": "Я розмовляю не всіма, зате програма розмовляє."
+      }
+     ]
+    },
+    "ru": {
+     "intro": "Просто усыпить Мак оказалось мало. Теперь он готовится ко сну лучше, чем я.",
+     "points": [
+      {
+       "title": "Семь дел перед сном.",
+       "text": "Пауза, звук, программы, Wi-Fi, Bluetooth, блокировка и сам сон. Зубы пока чистишь сам."
+      },
+      {
+       "title": "Утром всё возвращается.",
+       "text": "Wi-Fi, Bluetooth и звук включаются обратно, как будто ничего не было."
+      },
+      {
+       "title": "Сон при низком заряде.",
+       "text": "Мак засыпает сам, а не падает лицом в клавиатуру."
+      },
+      {
+       "title": "40 языков.",
+       "text": "Я говорю не на всех, зато программа говорит."
+      }
+     ]
+    },
+    "de": {
+     "intro": "Den Mac nur schlafen zu legen war zu wenig. Jetzt macht er sich besser bettfertig als ich.",
+     "points": [
+      {
+       "title": "Sieben Dinge vor dem Schlafengehen.",
+       "text": "Pause, Ton, Apps, WLAN, Bluetooth, Bildschirmsperre und der Schlaf selbst. Zähne putzen musst du noch selbst."
+      },
+      {
+       "title": "Am Morgen ist alles wieder da.",
+       "text": "WLAN, Bluetooth und Ton gehen wieder an, als wäre nichts gewesen."
+      },
+      {
+       "title": "Schlaf bei schwacher Batterie.",
+       "text": "Der Mac schläft von selbst ein, statt mit dem Gesicht auf die Tastatur zu fallen."
+      },
+      {
+       "title": "40 Sprachen.",
+       "text": "Ich spreche nicht alle. Die App schon."
+      }
+     ]
+    },
+    "fr": {
+     "intro": "Endormir le Mac, c’était trop peu. Maintenant, il se prépare mieux que moi pour la nuit.",
+     "points": [
+      {
+       "title": "Sept choses à faire avant de dormir.",
+       "text": "Pause, son, apps, Wi-Fi, Bluetooth, verrouillage et la veille elle-même. Pour les dents, c’est encore à toi de jouer."
+      },
+      {
+       "title": "Le matin, tout revient.",
+       "text": "Le Wi-Fi, le Bluetooth et le son se rallument comme si de rien n’était."
+      },
+      {
+       "title": "Au lit quand la batterie faiblit.",
+       "text": "Le Mac s’endort tout seul au lieu de tomber le nez sur le clavier."
+      },
+      {
+       "title": "40 langues.",
+       "text": "Je ne les parle pas toutes. L’app, si."
+      }
+     ]
+    },
+    "es": {
+     "intro": "Dormir al Mac se quedaba corto. Ahora se prepara para la cama mejor que yo.",
+     "points": [
+      {
+       "title": "Siete cosas antes de dormir.",
+       "text": "Pausa, sonido, apps, Wi-Fi, Bluetooth, bloqueo y el propio reposo. Lavarte los dientes todavía te toca a ti."
+      },
+      {
+       "title": "Por la mañana todo vuelve.",
+       "text": "El Wi-Fi, el Bluetooth y el sonido se encienden de nuevo como si nada."
+      },
+      {
+       "title": "A dormir con la batería baja.",
+       "text": "El Mac se duerme solo en vez de caer de bruces sobre el teclado."
+      },
+      {
+       "title": "40 idiomas.",
+       "text": "Yo no los hablo todos. La app sí."
+      }
+     ]
+    },
+    "es-419": {
+     "intro": "Dormir a la Mac se quedaba corto. Ahora se prepara para la cama mejor que yo.",
+     "points": [
+      {
+       "title": "Siete cosas antes de dormir.",
+       "text": "Pausa, sonido, apps, Wi-Fi, Bluetooth, bloqueo y el propio reposo. Lavarte los dientes todavía te toca a ti."
+      },
+      {
+       "title": "En la mañana todo vuelve.",
+       "text": "El Wi-Fi, el Bluetooth y el sonido se encienden de nuevo como si nada."
+      },
+      {
+       "title": "A dormir con la batería baja.",
+       "text": "La Mac se duerme sola en vez de caer de cara sobre el teclado."
+      },
+      {
+       "title": "40 idiomas.",
+       "text": "Yo no los hablo todos. La app sí."
+      }
+     ]
+    },
+    "it": {
+     "intro": "Far addormentare il Mac non bastava. Ora si prepara per la notte meglio di me.",
+     "points": [
+      {
+       "title": "Sette cose prima di dormire.",
+       "text": "Pausa, audio, app, Wi-Fi, Bluetooth, blocco dello schermo e lo standby stesso. I denti, per ora, te li lavi tu."
+      },
+      {
+       "title": "Al mattino torna tutto.",
+       "text": "Wi-Fi, Bluetooth e audio si riaccendono come se niente fosse."
+      },
+      {
+       "title": "A nanna con la batteria scarica.",
+       "text": "Il Mac si addormenta da solo invece di crollare con la faccia sulla tastiera."
+      },
+      {
+       "title": "40 lingue.",
+       "text": "Io non le parlo tutte. L’app sì."
+      }
+     ]
+    },
+    "pt-BR": {
+     "intro": "Só pôr o Mac para dormir era pouco. Agora ele se prepara para a cama melhor do que eu.",
+     "points": [
+      {
+       "title": "Sete coisas antes de dormir.",
+       "text": "Pausa, som, apps, Wi-Fi, Bluetooth, bloqueio e o próprio repouso. Escovar os dentes ainda é com você."
+      },
+      {
+       "title": "De manhã tudo volta.",
+       "text": "O Wi-Fi, o Bluetooth e o som voltam como se nada tivesse acontecido."
+      },
+      {
+       "title": "Sono com bateria fraca.",
+       "text": "O Mac adormece sozinho em vez de cair de cara no teclado."
+      },
+      {
+       "title": "40 idiomas.",
+       "text": "Eu não falo todos. O app fala."
+      }
+     ]
+    },
+    "pt-PT": {
+     "intro": "Pôr o Mac a dormir era pouco. Agora ele prepara‑se para a cama melhor do que eu.",
+     "points": [
+      {
+       "title": "Sete coisas antes de dormir.",
+       "text": "Multimédia, som, aplicações, Wi-Fi, Bluetooth, bloqueio e a própria pausa. Lavar os dentes ainda é contigo."
+      },
+      {
+       "title": "De manhã volta tudo.",
+       "text": "O Wi-Fi, o Bluetooth e o som voltam a ligar‑se como se nada fosse."
+      },
+      {
+       "title": "Dormir com a bateria fraca.",
+       "text": "O Mac adormece sozinho em vez de cair de cara no teclado."
+      },
+      {
+       "title": "40 línguas.",
+       "text": "Eu não as falo todas. A aplicação fala."
+      }
+     ]
+    },
+    "nl": {
+     "intro": "De Mac gewoon in slaap brengen was niet genoeg. Nu maakt hij zich beter klaar voor de nacht dan ik.",
+     "points": [
+      {
+       "title": "Zeven dingen voor het slapengaan.",
+       "text": "Pauze, geluid, apps, wifi, Bluetooth, schermvergrendeling en de sluimer zelf. Tandenpoetsen moet je nog zelf doen."
+      },
+      {
+       "title": "’s Ochtends is alles terug.",
+       "text": "Wifi, Bluetooth en geluid gaan weer aan alsof er niets is gebeurd."
+      },
+      {
+       "title": "Slapen bij een bijna lege batterij.",
+       "text": "De Mac dommelt vanzelf in, in plaats van met zijn gezicht op het toetsenbord te vallen."
+      },
+      {
+       "title": "40 talen.",
+       "text": "Ik spreek ze niet allemaal. De app wel."
+      }
+     ]
+    },
+    "pl": {
+     "intro": "Samo uśpienie Maca to było za mało. Teraz szykuje się do snu lepiej niż ja.",
+     "points": [
+      {
+       "title": "Siedem rzeczy przed snem.",
+       "text": "Pauza, dźwięk, aplikacje, Wi-Fi, Bluetooth, blokada i sam sen. Zęby na razie myjesz samodzielnie."
+      },
+      {
+       "title": "Rano wszystko wraca.",
+       "text": "Wi-Fi, Bluetooth i dźwięk włączają się z powrotem, jakby nic się nie stało."
+      },
+      {
+       "title": "Sen przy niskim poziomie baterii.",
+       "text": "Mac sam zasypia, zamiast padać twarzą na klawiaturę."
+      },
+      {
+       "title": "40 języków.",
+       "text": "Nie mówię wszystkimi, za to aplikacja mówi."
+      }
+     ]
+    },
+    "cs": {
+     "intro": "Jen uspat Mac bylo málo. Teď se na noc chystá líp než já.",
+     "points": [
+      {
+       "title": "Sedm věcí před spaním.",
+       "text": "Pauza, zvuk, aplikace, Wi-Fi, Bluetooth, zamknutí a samotný spánek. Zuby si zatím čistíš ty."
+      },
+      {
+       "title": "Ráno je všechno zpátky.",
+       "text": "Wi-Fi, Bluetooth i zvuk se zase zapnou, jako by se nic nestalo."
+      },
+      {
+       "title": "Spánek při slabé baterii.",
+       "text": "Mac usne sám, místo aby spadl obličejem na klávesnici."
+      },
+      {
+       "title": "40 jazyků.",
+       "text": "Já všemi nemluvím, zato aplikace ano."
+      }
+     ]
+    },
+    "sk": {
+     "intro": "Len uspať Mac bolo málo. Teraz sa na noc chystá lepšie než ja.",
+     "points": [
+      {
+       "title": "Sedem vecí pred spaním.",
+       "text": "Pauza, zvuk, apky, Wi-Fi, Bluetooth, zamknutie a samotný spánok. Zuby si zatiaľ čistíš ty."
+      },
+      {
+       "title": "Ráno je všetko späť.",
+       "text": "Wi-Fi, Bluetooth aj zvuk sa znova zapnú, akoby sa nič nestalo."
+      },
+      {
+       "title": "Spánok pri slabej batérii.",
+       "text": "Mac zaspí sám, namiesto toho, aby spadol tvárou na klávesnicu."
+      },
+      {
+       "title": "40 jazykov.",
+       "text": "Ja všetkými nehovorím, zato apka áno."
+      }
+     ]
+    },
+    "sl": {
+     "intro": "Samo uspavati Mac je bilo premalo. Zdaj se na noč pripravi bolje kot jaz.",
+     "points": [
+      {
+       "title": "Sedem opravil pred spanjem.",
+       "text": "Premor, zvok, aplikacije, Wi-Fi, Bluetooth, zaklepanje in samo spanje. Zobe si za zdaj še vedno umivaš ti."
+      },
+      {
+       "title": "Zjutraj se vse vrne.",
+       "text": "Wi-Fi, Bluetooth in zvok se spet vklopijo, kot da se ni nič zgodilo."
+      },
+      {
+       "title": "Spanje ob skoraj prazni bateriji.",
+       "text": "Mac zaspi sam, namesto da bi z obrazom padel na tipkovnico."
+      },
+      {
+       "title": "40 jezikov.",
+       "text": "Jaz ne govorim vseh, aplikacija pa jih."
+      }
+     ]
+    },
+    "hr": {
+     "intro": "Samo uspavati Mac bilo je premalo. Sada se za noć sprema bolje od mene.",
+     "points": [
+      {
+       "title": "Sedam stvari prije spavanja.",
+       "text": "Pauza, zvuk, aplikacije, Wi-Fi, Bluetooth, zaključavanje i samo spavanje. Zube zasad pereš ti."
+      },
+      {
+       "title": "Ujutro se sve vraća.",
+       "text": "Wi-Fi, Bluetooth i zvuk ponovno se uključuju kao da ništa nije bilo."
+      },
+      {
+       "title": "Spavanje uz slabu bateriju.",
+       "text": "Mac sam zaspi umjesto da padne licem na tipkovnicu."
+      },
+      {
+       "title": "40 jezika.",
+       "text": "Ja ih ne govorim sve, ali aplikacija govori."
+      }
+     ]
+    },
+    "hu": {
+     "intro": "Elaltatni a Macet kevésnek bizonyult. Most már jobban készül a lefekvésre, mint én.",
+     "points": [
+      {
+       "title": "Hét teendő alvás előtt.",
+       "text": "Szünet, hang, appok, Wi-Fi, Bluetooth, zárolás és maga az alvás. Fogat mosni egyelőre neked kell."
+      },
+      {
+       "title": "Reggel minden visszatér.",
+       "text": "A Wi-Fi, a Bluetooth és a hang visszakapcsol, mintha mi sem történt volna."
+      },
+      {
+       "title": "Alvás alacsony töltöttségnél.",
+       "text": "A Mac magától elalszik, ahelyett hogy arccal a billentyűzetre esne."
+      },
+      {
+       "title": "40 nyelv.",
+       "text": "Én nem beszélem mindet. Az app igen."
+      }
+     ]
+    },
+    "ro": {
+     "intro": "Să adorm Mac‑ul nu era de ajuns. Acum se pregătește de culcare mai bine decât mine.",
+     "points": [
+      {
+       "title": "Șapte lucruri înainte de culcare.",
+       "text": "Pauză, sunet, aplicații, Wi-Fi, Bluetooth, blocare și somnul în sine. Pe dinți te speli tot tu."
+      },
+      {
+       "title": "Dimineața totul revine.",
+       "text": "Wi-Fi, Bluetooth și sunetul pornesc la loc, ca și cum nimic nu s‑ar fi întâmplat."
+      },
+      {
+       "title": "Somn la baterie slabă.",
+       "text": "Mac‑ul adoarme singur, în loc să cadă cu fața în tastatură."
+      },
+      {
+       "title": "40 de limbi.",
+       "text": "Eu nu le vorbesc pe toate. Aplicația, da."
+      }
+     ]
+    },
+    "bg": {
+     "intro": "Само да приспя Mac се оказа недостатъчно. Вече се приготвя за сън по-добре от мен.",
+     "points": [
+      {
+       "title": "Седем неща преди сън.",
+       "text": "Пауза, звук, приложения, Wi-Fi, Bluetooth, заключване и самият сън. Зъбите засега си ги миеш ти."
+      },
+      {
+       "title": "Сутринта всичко се връща.",
+       "text": "Wi-Fi, Bluetooth и звукът се включват отново, сякаш нищо не е било."
+      },
+      {
+       "title": "Сън при изтощена батерия.",
+       "text": "Mac заспива сам, вместо да падне по лице върху клавиатурата."
+      },
+      {
+       "title": "40 езика.",
+       "text": "Аз не ги говоря всичките, но приложението ги говори."
+      }
+     ]
+    },
+    "el": {
+     "intro": "Το να κοιμίζω απλώς το Mac δεν έφτανε. Τώρα ετοιμάζεται για ύπνο καλύτερα από μένα.",
+     "points": [
+      {
+       "title": "Επτά δουλειές πριν από τον ύπνο.",
+       "text": "Παύση, ήχος, εφαρμογές, Wi-Fi, Bluetooth, κλείδωμα και ο ίδιος ο ύπνος. Τα δόντια σου ακόμη τα βουρτσίζεις μόνος σου."
+      },
+      {
+       "title": "Το πρωί όλα επιστρέφουν.",
+       "text": "Το Wi-Fi, το Bluetooth και ο ήχος ανοίγουν ξανά σαν να μη συνέβη τίποτα."
+      },
+      {
+       "title": "Ύπνος με χαμηλή μπαταρία.",
+       "text": "Το Mac κοιμάται μόνο του αντί να πέσει με τα μούτρα στο πληκτρολόγιο."
+      },
+      {
+       "title": "40 γλώσσες.",
+       "text": "Εγώ δεν τις μιλάω όλες. Η εφαρμογή τις μιλάει."
+      }
+     ]
+    },
+    "tr": {
+     "intro": "Mac’i uyutmak tek başına yetmedi. Artık yatmaya benden daha iyi hazırlanıyor.",
+     "points": [
+      {
+       "title": "Yatmadan önce yedi iş.",
+       "text": "Duraklatma, ses, uygulamalar, Wi-Fi, Bluetooth, ekran kilidi ve uykunun kendisi. Dişlerini fırçalamak hâlâ sana kalıyor."
+      },
+      {
+       "title": "Sabah her şey geri geliyor.",
+       "text": "Wi-Fi, Bluetooth ve ses hiçbir şey olmamış gibi yeniden açılıyor."
+      },
+      {
+       "title": "Pil azaldığında uyku.",
+       "text": "Mac yüzüstü klavyeye düşmek yerine kendi kendine uyuyor."
+      },
+      {
+       "title": "40 dil.",
+       "text": "Ben hepsini konuşmuyorum ama uygulama konuşuyor."
+      }
+     ]
+    },
+    "sv": {
+     "intro": "Att bara söva Mac-datorn räckte inte. Nu gör den sig redo för natten bättre än jag.",
+     "points": [
+      {
+       "title": "Sju saker före läggdags.",
+       "text": "Paus, ljud, appar, Wi-Fi, Bluetooth, skärmlås och själva vilan. Tänderna får du fortfarande borsta själv."
+      },
+      {
+       "title": "På morgonen är allt tillbaka.",
+       "text": "Wi-Fi, Bluetooth och ljudet slås på igen som om inget hade hänt."
+      },
+      {
+       "title": "Sömn vid låg batterinivå.",
+       "text": "Mac-datorn somnar av sig själv i stället för att falla med ansiktet i tangentbordet."
+      },
+      {
+       "title": "40 språk.",
+       "text": "Jag talar inte alla. Det gör appen."
+      }
+     ]
+    },
+    "da": {
+     "intro": "Det var ikke nok bare at få din Mac til at sove. Nu gør den sig bedre klar til natten end jeg.",
+     "points": [
+      {
+       "title": "Syv ting før sengetid.",
+       "text": "Pause, lyd, apps, Wi-Fi, Bluetooth, skærmlås og selve vågeblusset. Tænderne må du stadig selv børste."
+      },
+      {
+       "title": "Om morgenen er alt tilbage.",
+       "text": "Wi-Fi, Bluetooth og lyden tændes igen, som om intet var hændt."
+      },
+      {
+       "title": "Søvn ved lavt batteri.",
+       "text": "Din Mac falder i søvn af sig selv i stedet for at lande med ansigtet i tastaturet."
+      },
+      {
+       "title": "40 sprog.",
+       "text": "Jeg taler dem ikke alle sammen. Det gør appen."
+      }
+     ]
+    },
+    "nb": {
+     "intro": "Det var ikke nok bare å få Macen til å sove. Nå gjør den seg klar for natten bedre enn meg.",
+     "points": [
+      {
+       "title": "Sju ting før leggetid.",
+       "text": "Pause, lyd, apper, Wi-Fi, Bluetooth, skjermlås og selve dvalen. Tennene må du fortsatt pusse selv."
+      },
+      {
+       "title": "Om morgenen er alt tilbake.",
+       "text": "Wi-Fi, Bluetooth og lyden slås på igjen som om ingenting hadde skjedd."
+      },
+      {
+       "title": "Søvn ved lavt batterinivå.",
+       "text": "Macen sovner av seg selv i stedet for å falle med ansiktet i tastaturet."
+      },
+      {
+       "title": "40 språk.",
+       "text": "Jeg snakker ikke alle. Det gjør appen."
+      }
+     ]
+    },
+    "fi": {
+     "intro": "Macin nukuttaminen ei yksin riittänyt. Nyt se valmistautuu yöhön paremmin kuin minä.",
+     "points": [
+      {
+       "title": "Seitsemän asiaa ennen nukkumaanmenoa.",
+       "text": "Tauko, ääni, apit, Wi-Fi, Bluetooth, näytön lukitus ja itse uni. Hampaat peset vielä itse."
+      },
+      {
+       "title": "Aamulla kaikki on ennallaan.",
+       "text": "Wi-Fi, Bluetooth ja ääni menevät takaisin päälle kuin mitään ei olisi tapahtunut."
+      },
+      {
+       "title": "Uni, kun virta on vähissä.",
+       "text": "Mac nukahtaa itse eikä kaadu naamalleen näppäimistölle."
+      },
+      {
+       "title": "40 kieltä.",
+       "text": "Minä en puhu niitä kaikkia. Appi puhuu."
+      }
+     ]
+    },
+    "et": {
+     "intro": "Ainult Maci uinutamisest jäi väheks. Nüüd valmistub ta ööks paremini kui mina.",
+     "points": [
+      {
+       "title": "Seitse asja enne und.",
+       "text": "Paus, heli, rakendused, Wi-Fi, Bluetooth, lukustus ja uni ise. Hambaid pesed esialgu veel ise."
+      },
+      {
+       "title": "Hommikul on kõik tagasi.",
+       "text": "Wi-Fi, Bluetooth ja heli lülituvad jälle sisse, nagu poleks midagi olnud."
+      },
+      {
+       "title": "Uni madala akutaseme korral.",
+       "text": "Mac uinub ise, selle asemel et näoli klaviatuurile kukkuda."
+      },
+      {
+       "title": "40 keelt.",
+       "text": "Mina kõiki ei räägi, aga rakendus räägib."
+      }
+     ]
+    },
+    "lv": {
+     "intro": "Ar Mac iemidzināšanu vien nepietika. Tagad tas gatavojas miegam labāk nekā es.",
+     "points": [
+      {
+       "title": "Septiņi darbi pirms miega.",
+       "text": "Pauze, skaņa, lietotnes, Wi-Fi, Bluetooth, bloķēšana un pats miegs. Zobus pagaidām tīri tu."
+      },
+      {
+       "title": "No rīta viss atgriežas.",
+       "text": "Wi-Fi, Bluetooth un skaņa atkal ieslēdzas, it kā nekas nebūtu bijis."
+      },
+      {
+       "title": "Miegs, kad uzlādes līmenis ir zems.",
+       "text": "Mac aizmieg pats, nevis nokrīt ar seju uz tastatūras."
+      },
+      {
+       "title": "40 valodas.",
+       "text": "Es nerunāju visās, toties lietotne runā."
+      }
+     ]
+    },
+    "lt": {
+     "intro": "Vien užmigdyti „Mac“ neužteko. Dabar jis miegui ruošiasi geriau už mane.",
+     "points": [
+      {
+       "title": "Septyni darbai prieš miegą.",
+       "text": "Pauzė, garsas, programos, „Wi-Fi“, „Bluetooth“, užrakinimas ir pats miegas. Dantis valytis kol kas teks tau."
+      },
+      {
+       "title": "Ryte viskas grįžta.",
+       "text": "„Wi-Fi“, „Bluetooth“ ir garsas vėl įsijungia, lyg nieko nebūtų buvę."
+      },
+      {
+       "title": "Miegas esant žemam įkrovos lygiui.",
+       "text": "„Mac“ užmiega pats, užuot kritęs veidu į klaviatūrą."
+      },
+      {
+       "title": "40 kalbų.",
+       "text": "Aš visomis nekalbu, užtat programa kalba."
+      }
+     ]
+    },
+    "ca": {
+     "intro": "Amb adormir el Mac no n’hi havia prou. Ara es prepara millor que jo per anar a dormir.",
+     "points": [
+      {
+       "title": "Set coses abans de dormir.",
+       "text": "Pausa, so, apps, Wi-Fi, Bluetooth, bloqueig i el repòs mateix. Les dents, de moment, te les raspalles tu."
+      },
+      {
+       "title": "Al matí torna tot.",
+       "text": "La Wi-Fi, el Bluetooth i el so es tornen a activar com si res."
+      },
+      {
+       "title": "A dormir amb la bateria baixa.",
+       "text": "El Mac s’adorm sol en lloc de caure de cara sobre el teclat."
+      },
+      {
+       "title": "40 idiomes.",
+       "text": "Jo no els parlo tots. L’app sí."
+      }
+     ]
+    },
+    "ja": {
+     "intro": "Macを眠らせるだけでは足りませんでした。今では、寝る支度は僕よりMacのほうが上手です。",
+     "points": [
+      {
+       "title": "寝る前の7つのこと。",
+       "text": "一時停止、サウンド、アプリ、Wi-Fi、Bluetooth、画面のロック、そしてスリープ。歯みがきはまだ自分でお願いします。"
+      },
+      {
+       "title": "朝にはすべて元どおり。",
+       "text": "Wi-FiもBluetoothもサウンドも、何もなかったかのように戻ります。"
+      },
+      {
+       "title": "バッテリー残量が少ないときのスリープ。",
+       "text": "Macはキーボードに顔から倒れる前に、自分で眠りにつきます。"
+      },
+      {
+       "title": "40言語。",
+       "text": "僕は全部は話せません。アプリは話せます。"
+      }
+     ]
+    },
+    "ko": {
+     "intro": "Mac을 재우기만 하는 걸로는 부족했어요. 이제 Mac이 잠잘 준비를 저보다 더 잘해요.",
+     "points": [
+      {
+       "title": "자기 전에 할 일 일곱 가지.",
+       "text": "일시 정지, 소리, 앱, Wi-Fi, Bluetooth, 화면 잠금, 그리고 잠자기. 양치질은 아직 직접 해야 해요."
+      },
+      {
+       "title": "아침이면 모두 돌아와요.",
+       "text": "Wi-Fi와 Bluetooth와 소리가 아무 일 없었다는 듯 다시 켜져요."
+      },
+      {
+       "title": "배터리가 부족할 때 잠자기.",
+       "text": "Mac이 키보드에 얼굴을 박는 대신 알아서 잠들어요."
+      },
+      {
+       "title": "40개 언어.",
+       "text": "저는 다는 못 해요. 앱은 다 해요."
+      }
+     ]
+    },
+    "zh-Hans": {
+     "intro": "光让Mac睡觉还不够。现在它的睡前准备做得比我还好。",
+     "points": [
+      {
+       "title": "睡前七件事。",
+       "text": "暂停、声音、App、Wi-Fi、蓝牙、锁定屏幕，还有睡眠本身。刷牙暂时还得你自己来。"
+      },
+      {
+       "title": "早上一切恢复原样。",
+       "text": "Wi-Fi、蓝牙和声音重新打开，就像什么都没发生过。"
+      },
+      {
+       "title": "电量不足时睡眠。",
+       "text": "Mac会自己睡着，而不是一头栽在键盘上。"
+      },
+      {
+       "title": "40种语言。",
+       "text": "我不是每种都会说。App会。"
+      }
+     ]
+    },
+    "zh-Hant": {
+     "intro": "光讓Mac睡覺還不夠。現在它的睡前準備做得比我還好。",
+     "points": [
+      {
+       "title": "睡前七件事。",
+       "text": "暫停、聲音、App、Wi-Fi、藍牙、鎖定螢幕，還有睡眠本身。刷牙暫時還得你自己來。"
+      },
+      {
+       "title": "早上一切恢復原狀。",
+       "text": "Wi-Fi、藍牙和聲音重新打開，就像什麼都沒發生過。"
+      },
+      {
+       "title": "電量不足時睡眠。",
+       "text": "Mac會自己睡著，而不是一頭栽在鍵盤上。"
+      },
+      {
+       "title": "40種語言。",
+       "text": "我不是每種都會說。App會。"
+      }
+     ]
+    },
+    "vi": {
+     "intro": "Chỉ cho máy Mac ngủ thôi thì chưa đủ. Giờ nó chuẩn bị đi ngủ còn giỏi hơn mình.",
+     "points": [
+      {
+       "title": "Bảy việc trước khi ngủ.",
+       "text": "Tạm dừng, âm thanh, ứng dụng, Wi-Fi, Bluetooth, khóa màn hình và cuối cùng là ngủ. Đánh răng thì bạn vẫn phải tự làm."
+      },
+      {
+       "title": "Buổi sáng mọi thứ trở lại như cũ.",
+       "text": "Wi-Fi, Bluetooth và âm thanh bật lại như chưa hề có chuyện gì."
+      },
+      {
+       "title": "Ngủ khi pin yếu.",
+       "text": "Máy Mac tự ngủ thay vì gục mặt xuống bàn phím."
+      },
+      {
+       "title": "40 ngôn ngữ.",
+       "text": "Mình không nói được hết. Ứng dụng thì được."
+      }
+     ]
+    },
+    "th": {
+     "intro": "แค่ทำให้ Mac หลับยังไม่พอ ตอนนี้มันเตรียมตัวเข้านอนเก่งกว่าผมอีก",
+     "points": [
+      {
+       "title": "เจ็ดอย่างก่อนนอน",
+       "text": "หยุดชั่วคราว เสียง แอป Wi-Fi บลูทูธ ล็อคหน้าจอ และการพักเครื่อง ส่วนแปรงฟันยังต้องทำเอง"
+      },
+      {
+       "title": "ตอนเช้าทุกอย่างกลับมา",
+       "text": "Wi-Fi บลูทูธ และเสียงกลับมาเปิดเหมือนไม่มีอะไรเกิดขึ้น"
+      },
+      {
+       "title": "พักเครื่องเมื่อแบตเตอรี่ต่ำ",
+       "text": "Mac จะหลับไปเอง แทนที่จะหน้าทิ่มลงบนแป้นพิมพ์"
+      },
+      {
+       "title": "40 ภาษา",
+       "text": "ผมพูดได้ไม่ครบทุกภาษา แต่แอปพูดได้ครบ"
+      }
+     ]
+    },
+    "id": {
+     "intro": "Sekadar menidurkan Mac ternyata belum cukup. Sekarang ia bersiap tidur lebih baik daripada aku.",
+     "points": [
+      {
+       "title": "Tujuh hal sebelum tidur.",
+       "text": "Jeda, suara, app, Wi-Fi, Bluetooth, kunci layar, dan tidur itu sendiri. Menggosok gigi masih urusanmu."
+      },
+      {
+       "title": "Pagi harinya semua kembali.",
+       "text": "Wi-Fi, Bluetooth, dan suara menyala lagi seolah tidak terjadi apa-apa."
+      },
+      {
+       "title": "Tidur saat baterai lemah.",
+       "text": "Mac tertidur sendiri, bukan jatuh menimpa papan ketik dengan muka duluan."
+      },
+      {
+       "title": "40 bahasa.",
+       "text": "Aku tidak bisa semuanya. App ini bisa."
+      }
+     ]
+    },
+    "ms": {
+     "intro": "Sekadar menidurkan Mac tidak mencukupi. Kini ia bersiap untuk tidur lebih baik daripada saya.",
+     "points": [
+      {
+       "title": "Tujuh perkara sebelum tidur.",
+       "text": "Jeda, bunyi, app, Wi-Fi, Bluetooth, kunci skrin dan tidur itu sendiri. Memberus gigi masih tugas awak."
+      },
+      {
+       "title": "Pada waktu pagi semuanya kembali.",
+       "text": "Wi-Fi, Bluetooth dan bunyi dihidupkan semula seolah-olah tiada apa yang berlaku."
+      },
+      {
+       "title": "Tidur ketika bateri lemah.",
+       "text": "Mac tertidur sendiri, bukannya jatuh tersembam ke atas papan kekunci."
+      },
+      {
+       "title": "40 bahasa.",
+       "text": "Saya tidak tahu semuanya. App ini tahu."
+      }
+     ]
+    },
+    "hi": {
+     "intro": "Mac को बस सुला देना काफ़ी नहीं था। अब वह सोने की तैयारी मुझसे बेहतर करता है।",
+     "points": [
+      {
+       "title": "सोने से पहले सात काम।",
+       "text": "पॉज़, ध्वनि, ऐप्स, वाई-फ़ाई, Bluetooth, स्क्रीन लॉक और आख़िर में स्लीप। दाँत अब भी तुम्हें ख़ुद साफ़ करने होंगे।"
+      },
+      {
+       "title": "सुबह सब कुछ लौट आता है।",
+       "text": "वाई-फ़ाई, Bluetooth और ध्वनि ऐसे वापस चालू होते हैं जैसे कुछ हुआ ही न हो।"
+      },
+      {
+       "title": "कम बैटरी पर नींद।",
+       "text": "Mac कीबोर्ड पर मुँह के बल गिरने के बजाय ख़ुद ही सो जाता है।"
+      },
+      {
+       "title": "40 भाषाएँ।",
+       "text": "मैं सभी नहीं बोलता। ऐप बोलता है।"
+      }
+     ]
+    },
+    "ar": {
+     "intro": "لم يكن تنويم الـ Mac وحده كافيًا. صار يستعد للنوم أفضل مني.",
+     "points": [
+      {
+       "title": "سبعة أشياء قبل النوم.",
+       "text": "الإيقاف المؤقت والصوت والتطبيقات وWi-Fi وBluetooth وقفل الشاشة والإسبات نفسه. أما تنظيف الأسنان فما زال عليك."
+      },
+      {
+       "title": "في الصباح يعود كل شيء.",
+       "text": "يعود Wi-Fi وBluetooth والصوت كأن شيئًا لم يكن."
+      },
+      {
+       "title": "النوم عند انخفاض شحن البطارية.",
+       "text": "يغفو الـ Mac وحده بدل أن يسقط على وجهه فوق لوحة المفاتيح."
+      },
+      {
+       "title": "40 لغة.",
+       "text": "أنا لا أتحدثها كلها. التطبيق يتحدثها."
+      }
+     ]
+    },
+    "he": {
+     "intro": "רק להרדים את ה-Mac לא הספיק. עכשיו הוא מתכונן לשינה טוב ממני.",
+     "points": [
+      {
+       "title": "שבעה דברים לפני השינה.",
+       "text": "השהיה, צליל, יישומים, רשת אלחוטית, Bluetooth, נעילת המסך והשינה עצמה. לצחצח שיניים עדיין צריך לבד."
+      },
+      {
+       "title": "בבוקר הכול חוזר.",
+       "text": "הרשת האלחוטית, ה-Bluetooth והצליל נדלקים שוב כאילו לא קרה כלום."
+      },
+      {
+       "title": "שינה כשהסוללה חלשה.",
+       "text": "ה-Mac נרדם לבד במקום ליפול עם הפנים על המקלדת."
+      },
+      {
+       "title": "40 שפות.",
+       "text": "אני לא מדבר את כולן. היישום כן."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "version": "1.0",
+   "stories": {
+    "en": {
+     "intro": "I fell asleep to a film, and the Mac finished it without me. And the next one too.",
+     "points": [
+      {
+       "title": "Sleep timer.",
+       "text": "Pauses the film, locks the screen and puts the Mac to sleep. No more spoilers."
+      }
+     ]
+    },
+    "uk": {
+     "intro": "Я заснув під фільм, а Mac додивився його без мене. І наступний теж.",
+     "points": [
+      {
+       "title": "Таймер сну.",
+       "text": "Ставить фільм на паузу, блокує екран і присипляє Mac. Більше ніяких спойлерів."
+      }
+     ]
+    },
+    "ru": {
+     "intro": "Я уснул под фильм, а Мак досмотрел его без меня. И следующий тоже.",
+     "points": [
+      {
+       "title": "Таймер сна.",
+       "text": "Ставит фильм на паузу, блокирует экран и усыпляет Мак. Больше никаких спойлеров."
+      }
+     ]
+    },
+    "de": {
+     "intro": "Ich bin bei einem Film eingeschlafen, und der Mac hat ihn ohne mich zu Ende geschaut. Und den nächsten auch.",
+     "points": [
+      {
+       "title": "Schlaf-Timer.",
+       "text": "Hält den Film an, sperrt den Bildschirm und versetzt den Mac in den Ruhezustand. Nie wieder Spoiler."
+      }
+     ]
+    },
+    "fr": {
+     "intro": "Je me suis endormi devant un film, et le Mac l’a fini sans moi. Et le suivant aussi.",
+     "points": [
+      {
+       "title": "Minuteur de sommeil.",
+       "text": "Met le film en pause, verrouille l’écran et met le Mac en veille. Fini les spoilers."
+      }
+     ]
+    },
+    "es": {
+     "intro": "Me quedé dormido viendo una película y el Mac la terminó sin mí. Y la siguiente también.",
+     "points": [
+      {
+       "title": "Temporizador de sueño.",
+       "text": "Pone la película en pausa, bloquea la pantalla y pone el Mac en reposo. Se acabaron los spoilers."
+      }
+     ]
+    },
+    "es-419": {
+     "intro": "Me quedé dormido viendo una película y la Mac la terminó sin mí. Y la siguiente también.",
+     "points": [
+      {
+       "title": "Temporizador de sueño.",
+       "text": "Pone la película en pausa, bloquea la pantalla y pone la Mac en reposo. Se acabaron los spoilers."
+      }
+     ]
+    },
+    "it": {
+     "intro": "Mi sono addormentato davanti a un film, e il Mac l’ha finito senza di me. E anche quello dopo.",
+     "points": [
+      {
+       "title": "Timer per dormire.",
+       "text": "Mette in pausa il film, blocca lo schermo e mette il Mac in standby. Basta spoiler."
+      }
+     ]
+    },
+    "pt-BR": {
+     "intro": "Dormi no meio de um filme, e o Mac terminou de ver sem mim. E o seguinte também.",
+     "points": [
+      {
+       "title": "Timer de sono.",
+       "text": "Pausa o filme, bloqueia a tela e coloca o Mac em repouso. Chega de spoilers."
+      }
+     ]
+    },
+    "pt-PT": {
+     "intro": "Adormeci a ver um filme, e o Mac acabou de o ver sem mim. E o seguinte também.",
+     "points": [
+      {
+       "title": "Temporizador de sono.",
+       "text": "Põe o filme em pausa, bloqueia o ecrã e põe o Mac a dormir. Acabaram‑se os spoilers."
+      }
+     ]
+    },
+    "nl": {
+     "intro": "Ik viel in slaap bij een film en de Mac keek hem zonder mij af. En de volgende ook.",
+     "points": [
+      {
+       "title": "Slaaptimer.",
+       "text": "Pauzeert de film, vergrendelt het scherm en zet de Mac in sluimerstand. Nooit meer spoilers."
+      }
+     ]
+    },
+    "pl": {
+     "intro": "Zasnąłem na filmie, a Mac obejrzał go do końca beze mnie. I następny też.",
+     "points": [
+      {
+       "title": "Minutnik snu.",
+       "text": "Wstrzymuje film, blokuje ekran i usypia Maca. Koniec ze spojlerami."
+      }
+     ]
+    },
+    "cs": {
+     "intro": "Usnul jsem u filmu a Mac ho dokoukal beze mě. A další taky.",
+     "points": [
+      {
+       "title": "Časovač spánku.",
+       "text": "Pozastaví film, zamkne obrazovku a uspí Mac. Už žádné spoilery."
+      }
+     ]
+    },
+    "sk": {
+     "intro": "Zaspal som pri filme a Mac ho dopozeral bezo mňa. A ďalší tiež.",
+     "points": [
+      {
+       "title": "Časovač spánku.",
+       "text": "Pozastaví film, zamkne obrazovku a uspí Mac. Už žiadne spoilery."
+      }
+     ]
+    },
+    "sl": {
+     "intro": "Zaspal sem ob filmu, Mac pa ga je do konca pogledal brez mene. In naslednjega tudi.",
+     "points": [
+      {
+       "title": "Časovnik spanja.",
+       "text": "Začasno ustavi film, zaklene zaslon in uspava Mac. Nič več kvarnikov."
+      }
+     ]
+    },
+    "hr": {
+     "intro": "Zaspao sam uz film, a Mac ga je odgledao do kraja bez mene. I sljedeći također.",
+     "points": [
+      {
+       "title": "Tajmer za spavanje.",
+       "text": "Pauzira film, zaključa zaslon i uspava Mac. Nema više spojlera."
+      }
+     ]
+    },
+    "hu": {
+     "intro": "Elaludtam egy filmen, a Mac pedig nélkülem nézte végig. Meg a következőt is.",
+     "points": [
+      {
+       "title": "Alvásidőzítő.",
+       "text": "Szünetelteti a filmet, zárolja a képernyőt, és elaltatja a Macet. Nincs több spoiler."
+      }
+     ]
+    },
+    "ro": {
+     "intro": "Am adormit la un film, iar Mac‑ul l‑a văzut până la capăt fără mine. Și pe următorul la fel.",
+     "points": [
+      {
+       "title": "Temporizator de somn.",
+       "text": "Pune filmul pe pauză, blochează ecranul și adoarme Mac‑ul. Gata cu spoilerele."
+      }
+     ]
+    },
+    "bg": {
+     "intro": "Заспах на филм, а Mac го догледа без мен. И следващия също.",
+     "points": [
+      {
+       "title": "Таймер за сън.",
+       "text": "Поставя филма на пауза, заключва екрана и приспива Mac. Никакви спойлери повече."
+      }
+     ]
+    },
+    "el": {
+     "intro": "Με πήρε ο ύπνος σε μια ταινία και το Mac την τελείωσε χωρίς εμένα. Και την επόμενη επίσης.",
+     "points": [
+      {
+       "title": "Χρονόμετρο ύπνου.",
+       "text": "Βάζει την ταινία σε παύση, κλειδώνει την οθόνη και κοιμίζει το Mac. Τέρμα τα σπόιλερ."
+      }
+     ]
+    },
+    "tr": {
+     "intro": "Film izlerken uyuyakaldım, Mac de filmi bensiz bitirdi. Sonrakini de.",
+     "points": [
+      {
+       "title": "Uyku sayacı.",
+       "text": "Filmi duraklatır, ekranı kilitler ve Mac’i uyutur. Artık spoiler yok."
+      }
+     ]
+    },
+    "sv": {
+     "intro": "Jag somnade till en film, och Mac-datorn såg klart den utan mig. Och nästa också.",
+     "points": [
+      {
+       "title": "Sovtimer.",
+       "text": "Pausar filmen, låser skärmen och försätter Mac-datorn i vila. Inga fler spoilers."
+      }
+     ]
+    },
+    "da": {
+     "intro": "Jeg faldt i søvn til en film, og min Mac så den færdig uden mig. Og den næste med.",
+     "points": [
+      {
+       "title": "Nedtælling til søvn.",
+       "text": "Sætter filmen på pause, låser skærmen og sætter din Mac på vågeblus. Ikke flere spoilere."
+      }
+     ]
+    },
+    "nb": {
+     "intro": "Jeg sovnet til en film, og Macen så den ferdig uten meg. Og den neste også.",
+     "points": [
+      {
+       "title": "Nedtelling til søvn.",
+       "text": "Setter filmen på pause, låser skjermen og setter Macen i dvale. Slutt på spoilere."
+      }
+     ]
+    },
+    "fi": {
+     "intro": "Nukahdin kesken elokuvan, ja Mac katsoi sen loppuun ilman minua. Ja seuraavankin.",
+     "points": [
+      {
+       "title": "Uniajastin.",
+       "text": "Keskeyttää elokuvan, lukitsee näytön ja laittaa Macin nukkumaan. Ei enää juonipaljastuksia."
+      }
+     ]
+    },
+    "et": {
+     "intro": "Jäin filmi ajal magama ja Mac vaatas selle ilma minuta lõpuni. Ja järgmise ka.",
+     "points": [
+      {
+       "title": "Unetaimer.",
+       "text": "Paneb filmi pausile, lukustab ekraani ja paneb Maci magama. Ei mingeid spoilereid enam."
+      }
+     ]
+    },
+    "lv": {
+     "intro": "Es aizmigu pie filmas, un Mac to noskatījās līdz galam bez manis. Un nākamo arī.",
+     "points": [
+      {
+       "title": "Miega taimeris.",
+       "text": "Aptur filmu, bloķē ekrānu un iemidzina Mac. Vairs nekādu maitekļu."
+      }
+     ]
+    },
+    "lt": {
+     "intro": "Užmigau per filmą, o „Mac“ pažiūrėjo jį iki galo be manęs. Ir kitą taip pat.",
+     "points": [
+      {
+       "title": "Miego laikmatis.",
+       "text": "Pristabdo filmą, užrakina ekraną ir užmigdo „Mac“. Daugiau jokių spoilerių."
+      }
+     ]
+    },
+    "ca": {
+     "intro": "Em vaig adormir amb una pel·lícula i el Mac la va acabar de veure sense mi. I la següent també.",
+     "points": [
+      {
+       "title": "Temporitzador de son.",
+       "text": "Posa la pel·lícula en pausa, bloqueja la pantalla i posa el Mac en repòs. S’han acabat els espòilers."
+      }
+     ]
+    },
+    "ja": {
+     "intro": "映画の途中で寝てしまったら、Macが僕抜きで最後まで見ていました。次の映画も。",
+     "points": [
+      {
+       "title": "スリープタイマー。",
+       "text": "映画を一時停止して、画面をロックして、Macをスリープさせます。もうネタバレはありません。"
+      }
+     ]
+    },
+    "ko": {
+     "intro": "영화를 보다 잠들었는데 Mac이 저 없이 끝까지 봤어요. 다음 영화까지요.",
+     "points": [
+      {
+       "title": "잠자기 타이머.",
+       "text": "영화를 일시 정지하고, 화면을 잠그고, Mac을 재워요. 스포일러는 이제 끝."
+      }
+     ]
+    },
+    "zh-Hans": {
+     "intro": "我看着电影睡着了，Mac没等我就把它看完了。下一部也是。",
+     "points": [
+      {
+       "title": "睡眠定时器。",
+       "text": "暂停电影，锁定屏幕，让Mac进入睡眠。再也没有剧透。"
+      }
+     ]
+    },
+    "zh-Hant": {
+     "intro": "我看電影看到睡著了，Mac沒等我就把它看完了。下一部也是。",
+     "points": [
+      {
+       "title": "睡眠計時器。",
+       "text": "暫停電影，鎖定螢幕，讓Mac進入睡眠。再也不會被爆雷。"
+      }
+     ]
+    },
+    "vi": {
+     "intro": "Mình ngủ quên khi xem phim, còn máy Mac xem hết phim mà không có mình. Cả phim tiếp theo nữa.",
+     "points": [
+      {
+       "title": "Hẹn giờ ngủ.",
+       "text": "Tạm dừng phim, khóa màn hình và cho máy Mac ngủ. Không còn bị lộ nội dung phim nữa."
+      }
+     ]
+    },
+    "th": {
+     "intro": "ผมหลับไปตอนดูหนัง แล้ว Mac ก็ดูต่อจนจบโดยไม่รอผม เรื่องถัดไปก็ด้วย",
+     "points": [
+      {
+       "title": "ตัวตั้งเวลานอน",
+       "text": "หยุดหนังชั่วคราว ล็อคหน้าจอ และพักเครื่อง Mac จะได้ไม่โดนสปอยล์อีก"
+      }
+     ]
+    },
+    "id": {
+     "intro": "Aku tertidur saat menonton film, dan Mac menyelesaikannya tanpa aku. Film berikutnya juga.",
+     "points": [
+      {
+       "title": "Timer tidur.",
+       "text": "Menjeda film, mengunci layar, dan menidurkan Mac. Tidak ada lagi bocoran cerita."
+      }
+     ]
+    },
+    "ms": {
+     "intro": "Saya tertidur semasa menonton filem, dan Mac menghabiskannya tanpa saya. Filem seterusnya pun sama.",
+     "points": [
+      {
+       "title": "Pemasa tidur.",
+       "text": "Menjeda filem, mengunci skrin dan menidurkan Mac. Tiada lagi bocoran cerita."
+      }
+     ]
+    },
+    "hi": {
+     "intro": "मैं फ़िल्म देखते-देखते सो गया, और Mac ने उसे मेरे बिना पूरा देख लिया। अगली वाली भी।",
+     "points": [
+      {
+       "title": "स्लीप टाइमर।",
+       "text": "फ़िल्म पॉज़ करता है, स्क्रीन लॉक करता है और Mac को सुला देता है। अब कोई स्पॉइलर नहीं।"
+      }
+     ]
+    },
+    "ar": {
+     "intro": "غفوتُ أثناء فيلم، فأكمله الـ Mac من دوني. والفيلم التالي أيضًا.",
+     "points": [
+      {
+       "title": "مؤقت النوم.",
+       "text": "يوقف الفيلم مؤقتًا ويقفل الشاشة ويُدخل الـ Mac في نمط الإسبات. لا حرق للأحداث بعد اليوم."
+      }
+     ]
+    },
+    "he": {
+     "intro": "נרדמתי מול סרט, וה-Mac סיים אותו בלעדיי. וגם את הבא.",
+     "points": [
+      {
+       "title": "טיימר שינה.",
+       "text": "משהה את הסרט, נועל את המסך ומעביר את ה-Mac למצב שינה. נגמרו הספוילרים."
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

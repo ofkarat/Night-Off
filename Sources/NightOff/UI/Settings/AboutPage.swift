@@ -108,6 +108,7 @@ struct AboutPage: View {
 /// The versions from the newest to the first.
 struct WhatsNewView: View {
     let close: () -> Void
+    @UIState private var versions: [VersionNews] = []
     @Environment(\.palette) private var palette
 
     var body: some View {
@@ -115,16 +116,17 @@ struct WhatsNewView: View {
             Text(verbatim: L("What's New")).font(.system(size: 17, weight: .bold)).accessibilityAddTraits(.isHeader)
             ScrollView(.vertical) {
                 VStack(alignment: .leading, spacing: 22) {
-                    ForEach(VersionNews.all) { news in
+                    ForEach(versions) { news in
                         VStack(alignment: .leading, spacing: 7) {
                             Text(verbatim: L("Version %@", news.version)).font(.system(size: 15, weight: .semibold)).foregroundStyle(palette.accent.color).accessibilityAddTraits(.isHeader)
-                            Group {
-                                Text(verbatim: news.story.intro).font(.system(size: 13)).fixedSize(horizontal: false, vertical: true)
-                                ForEach(news.story.points, id: \.title) { Point(title: $0.title, $0.text) }
+                            if let story = news.story {
+                                Group {
+                                    Text(verbatim: story.intro).font(.system(size: 13)).fixedSize(horizontal: false, vertical: true)
+                                    ForEach(story.points, id: \.title) { Point(title: $0.title, $0.text) }
+                                }
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                                .direction(of: story.intro)
                             }
-                            // English under an interface written from right to left is still English.
-                            .environment(\.layoutDirection, .leftToRight)
-                            .frame(maxWidth: .infinity, alignment: .leading)
                         }
                     }
                 }
@@ -133,6 +135,7 @@ struct WhatsNewView: View {
             }
             .frame(height: 340)
             .padding(.top, 16)
+            .onAppear { versions = VersionNews.load() }
             HStack {
                 Spacer()
                 Button(action: close) { Text(verbatim: L("Done")) }

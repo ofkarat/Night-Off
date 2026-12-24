@@ -1,6 +1,6 @@
 #!/bin/bash
 # Night Off. © 2026 Karat. All rights reserved. See LICENSE.md.
-# Puts everything the app needs besides its code into <Contents>: Info.plist, icons, signs, texts and the license.
+# Puts everything the app needs besides its code into <Contents>: Info.plist, icons, signs, texts, news and the license.
 # Used by build.sh and test.sh.
 #
 #   resources.sh <Contents folder>
@@ -17,7 +17,7 @@ mkdir -p "$RESOURCES/Icons" "$RESOURCES/ThirdParty"
 sed -e "s/__VERSION__/$VERSION/" -e "s/__BUILD__/$BUILD_NUMBER/" "$ROOT/Resources/Info.plist" > "$CONTENTS/Info.plist"
 plutil -lint "$CONTENTS/Info.plist" >/dev/null
 printf 'APPL????' > "$CONTENTS/PkgInfo"
-cp "$ROOT/Resources/AppIcon.icns" "$ROOT/LICENSE.md" "$RESOURCES/"
+cp "$ROOT/Resources/AppIcon.icns" "$ROOT/Resources/News.json" "$ROOT/LICENSE.md" "$RESOURCES/"
 cp "$ROOT"/Resources/Icons/*.png "$RESOURCES/Icons/"
 cp "$ROOT"/Resources/ThirdParty/*.svg "$RESOURCES/ThirdParty/"
 for table in Localizable Journal InfoPlist; do

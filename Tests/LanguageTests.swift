@@ -43,18 +43,31 @@ import Foundation
             }
         }
     }
-    await test("what's new: three languages with the same points, CHANGELOG.md says the same in English") {
+    await test("what's new: every version in all 40 languages, CHANGELOG.md says the same in English") {
         defer { Loc.apply(.system) }
+        let all = VersionNews.load(), english = all.compactMap { $0.stories["en"] }
         let changes = try String(contentsOf: repository.appendingPathComponent("CHANGELOG.md"), encoding: .utf8)
         let lines = changes.components(separatedBy: .newlines).filter { !$0.isEmpty && !$0.hasPrefix("# ") }
-        equal(lines, VersionNews.all.flatMap { ["## " + $0.version, $0.en.intro] + $0.en.points.map { "- **\($0.title)** \($0.text)" } })
-        equal(VersionNews.all.map(\.version), ["2.4", "2.3", "2.2", "2.1", "2.0", "1.0"])
-        equal(VersionNews.all.first?.version, try String(contentsOf: repository.appendingPathComponent("VERSION"), encoding: .utf8).trimmingCharacters(in: .whitespacesAndNewlines))
-        for news in VersionNews.all {
-            for story in [news.ru, news.uk] { equal(story.points.count, news.en.points.count) }
-            for (language, expected) in [(AppLanguage.ru, news.ru), (.uk, news.uk), (.en, news.en), (.de, news.en), (.ar, news.en)] {
+        equal(lines, zip(all, english).flatMap { ["## " + $0.version, $1.intro] + $1.points.map { "- **\($0.title)** \($0.text)" } })
+        equal(all.map(\.version), ["2.5", "2.4", "2.3", "2.2", "2.1", "2.0", "1.0"])
+        equal(all.first?.version, try String(contentsOf: repository.appendingPathComponent("VERSION"), encoding: .utf8).trimmingCharacters(in: .whitespacesAndNewlines))
+        func texts(_ story: VersionNews.Story) -> [String] { [story.intro] + story.points.flatMap { [$0.title, $0.text] } }
+        for (news, original) in zip(all, english) {
+            equal(Set(news.stories.keys), Set(Loc.supported), news.version)
+            for (language, story) in news.stories {
+                let place = "\(news.version), \(language)"
+                equal(story.points.count, original.points.count, place)
+                for (text, source) in zip(texts(story), texts(original)) {
+                    expect(!text.isEmpty && text == text.trimmingCharacters(in: .whitespacesAndNewlines), place)
+                    // Caffeine is the same word in Vietnamese.
+                    if language != "en", source != "Caffeine." { expect(text != source, "\(place), not translated: \(source)") }
+                    // The first letter gives a line its direction.
+                    if ["ar", "he"].contains(language) { expect(text.first(where: \.isLetter).map { Loc.isRightToLeft(String($0)) } == true, "\(place): \(text)") }
+                }
+            }
+            for language in AppLanguage.all {
                 Loc.apply(language)
-                equal(news.story.intro, expected.intro, language.rawValue)
+                equal(news.story?.intro, news.stories[language.rawValue]?.intro, language.rawValue)
             }
         }
     }

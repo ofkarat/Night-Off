@@ -50,6 +50,8 @@ enum Loc {
     static var bundle: Bundle { current.bundle }
     static var journalBundle: Bundle { current.journalBundle }
     static var isRightToLeft: Bool { ["ar", "he"].contains(code) }
+    /// The same for a text that may be in another language than the interface: it has Hebrew or Arabic letters.
+    static func isRightToLeft(_ text: String) -> Bool { text.unicodeScalars.contains { (0x590...0x8FF).contains($0.value) } }
 
     // MARK: Choosing the language
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.5
+
+Now I brag about every update in 40 languages. The word “modesty” got lost in translation.
+
+- **News in your language.** The update window and the What's New page now speak the same language as the rest of the app. If a joke falls flat, blame the interpreter.
+
 ## 2.4
 
 There was only one way to say good night to the app. Now there are three.

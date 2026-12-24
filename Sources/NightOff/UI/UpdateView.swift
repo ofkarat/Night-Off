@@ -44,13 +44,14 @@ struct UpdateView: View {
     }
 
     private func description(_ notes: [String]) -> some View {
-        // The text comes from the release and is as long as it is.
+        // The text comes from the release and is as long as it is: only a very long one has to be scrolled.
         ViewThatFits(in: .vertical) {
             lines(notes)
             ScrollView(.vertical) { lines(notes) }
         }
-        .frame(maxHeight: 190)
+        .frame(maxHeight: 330)
         .fixedSize(horizontal: false, vertical: true)
+        .direction(of: notes.joined())
         .background(palette.button.color, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
     }
 

@@ -292,6 +292,11 @@ struct Point: View {
     }
 }
 
+extension View {
+    /// The news may be in English while the interface goes from right to left: the text itself decides.
+    func direction(of text: String) -> some View { environment(\.layoutDirection, Loc.isRightToLeft(text) ? .rightToLeft : .leftToRight) }
+}
+
 /// What all sheets have in common: the color, the margins and the width.
 struct SheetFace<Content: View>: View {
     var width: CGFloat = 400

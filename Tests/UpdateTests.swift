@@ -186,6 +186,22 @@ private func answer(_ tag: String, file: URL? = nil, data: Data = Data(), digest
         equal(news("## Что нового\nОдин", "de"), ["Что нового", "Один"], "neither German nor English: everything")
         equal(news("What's new\nOne\n## What's newest\nTwo", "en"), ["What's new", "One", "What's newest", "Two"], "no such heading: everything")
         equal(news("", "en"), [])
+        let folded = "\(text)\n<details><summary>More</summary>\n\n### Deutsch (de)\n\nDrei Wege.\n\n- **Eins.** Zwei\n\n### Español (Latinoamérica) (es-419)\n\nTres.\n\n</details>\nThe end."
+        equal(news(folded, "de"), ["Drei Wege.", "• Eins. Zwei"], "by the code in the heading"); equal(news(folded, "es-419"), ["Tres."], "up to the end of the block")
+        equal(news(folded, "es"), ["Three ways.", "• One. Two"], "another Spanish: English"); equal(news(folded, "ru"), ["Три способа."])
+    }
+    await test("the description from Scripts/release_notes.py: the news in each of the 40 languages") {
+        let script = CommandLineTool.run("/usr/bin/python3", [repository.appendingPathComponent("Scripts/release_notes.py").path])
+        equal(script.status, 0)
+        let release = Release(answer: answer("2.5", notes: script.output)), stories = VersionNews.load().first?.stories ?? [:]
+        equal(stories.count, 40)
+        for (language, story) in stories {
+            equal(release?.news(in: language), [story.intro] + story.points.map { "• \($0.title) \($0.text)" }, language)
+        }
+        for language in AppLanguage.all { expect(["en", "ru", "uk"].contains(language.rawValue) || script.output.contains("\n### \(language.ownName) (\(language.rawValue))\n"), language.rawValue) }
+        // 2.4 reads no more than this.
+        let beginning = Release(answer: answer("2.5", notes: String(script.output.prefix(4000))))
+        for language in ["en", "ru", "uk"] { equal(beginning?.news(in: language), release?.news(in: language), language) }
     }
     await test("the one address the app asks, and only files from GitHub") {
         let source = UpdateSource()
