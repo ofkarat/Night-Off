@@ -5,7 +5,9 @@
 <p align="center">
   <b>English</b> · <a href="#night-off-по-русски">Русский</a> · <a href="#night-off-українською">Українська</a><br><br>
   <a href="../../releases/latest"><b>Download for Mac</b></a> ·
-  <a href="CHANGELOG.md">What's new</a>
+  <a href="CHANGELOG.md">What's new</a> ·
+  <a href="https://t.me/ofkarat">Telegram</a> ·
+  <a href="https://www.instagram.com/ofkarat/">Instagram</a>
 </p>
 
 # Night Off: sleep timer and keep-awake app for Mac
@@ -65,7 +67,7 @@ Night Off, Light, Dark, Aurora and Fairy Tale, with a forest at night and firefl
 - Your own quick buttons and your own set of actions.
 - You decide what the red button does: the app stays in the Dock, goes up into the menu bar and leaves the Dock, or quits.
 - Can open together with the Mac, so that the timer is always at hand. It does so only when you turn it on.
-- One red button brings all settings back to how they were on the first day. A press by mistake can be undone.
+- One red button brings all settings back to how they were on the first day. It asks first, and it only works when something has been changed.
 - 40 languages. The app speaks the language of your Mac, or any other you choose.
 - Built with Swift for macOS. No subscriptions, ads, accounts or tracking.
 
@@ -118,7 +120,7 @@ Night Off is free, and I want to keep it that way. If it helps you sleep, or not
 
 Please check the network before sending: a transfer over another network cannot be returned. A star on GitHub costs nothing and makes me happy too.
 
-Found a bug or have an idea? Open an [issue](../../issues), in any language.
+Found a bug or have an idea? Open an [issue](../../issues) or write to me on [Telegram](https://t.me/ofkarat).
 
 ---
 
@@ -165,7 +167,7 @@ Night Off, Светлая, Тёмная, Сияние и Сказка: ночн�
 - Свои быстрые кнопки и свой набор действий.
 - Ты решаешь, что делает красная кнопка: программа остаётся в Dock, уходит в строку меню и не занимает место в Dock или закрывается совсем.
 - Программа может открываться вместе с Маком, чтобы таймер был под рукой. Но только если ты сам это включишь.
-- Одна красная кнопка возвращает все настройки к первому дню. Нажал случайно, отмени.
+- Одна красная кнопка возвращает все настройки к первому дню. Сначала переспросит, а работает, только если что-то менялось.
 - 40 языков. Программа говорит на языке твоего Мака или на любом другом, который ты выберешь.
 - Без подписок, рекламы, аккаунтов и слежки.
 
@@ -199,7 +201,7 @@ Night Off, Светлая, Тёмная, Сияние и Сказка: ночн�
 **Программа следит за мной?**
 Нет. Раз в сутки она спрашивает у GitHub, нет ли новой версии, и это можно выключить. Аккаунтов, рекламы и слежки нет.
 
-**Поддержать меня** можно по адресам из [таблицы выше](#support-the-project). Одна чашка кофе равна примерно трём исправленным ошибкам и одной новой. Нашёл ошибку или есть идея, напиши в [Issues](../../issues), можно по-русски.
+**Поддержать меня** можно по адресам из [таблицы выше](#support-the-project). Одна чашка кофе равна примерно трём исправленным ошибкам и одной новой. Нашёл ошибку или есть идея, пиши в [Telegram](https://t.me/ofkarat).
 
 ---
 
@@ -246,7 +248,7 @@ Night Off, Світла, Темна, Сяйво і Казка: нічний лі
 - Свої швидкі кнопки і свій набір дій.
 - Ти вирішуєш, що робить червона кнопка: програма залишається в Dock, іде в рядок меню й не займає місця в Dock або закривається зовсім.
 - Програма може відкриватися разом із Маком, щоб таймер був під рукою. Але тільки якщо ти сам це ввімкнеш.
-- Одна червона кнопка повертає всі параметри до першого дня. Натиснув випадково, скасуй.
+- Одна червона кнопка повертає всі параметри до першого дня. Спершу перепитає, а працює, тільки якщо щось змінювалося.
 - 40 мов. Програма говорить мовою твого Мака або будь-якою іншою, яку ти обереш.
 - Без підписок, реклами, акаунтів і стеження.
 
@@ -280,7 +282,7 @@ Night Off, Світла, Темна, Сяйво і Казка: нічний лі
 **Програма стежить за мною?**
 Ні. Раз на добу вона питає в GitHub, чи немає нової версії, і це можна вимкнути. Акаунтів, реклами та стеження немає.
 
-**Підтримати мене** можна за адресами з [таблиці вище](#support-the-project). Одна чашка кави дорівнює приблизно трьом виправленим помилкам і одній новій. Знайшов помилку або маєш ідею, напиши в [Issues](../../issues), можна українською.
+**Підтримати мене** можна за адресами з [таблиці вище](#support-the-project). Одна чашка кави дорівнює приблизно трьом виправленим помилкам і одній новій. Знайшов помилку або маєш ідею, пиши в [Telegram](https://t.me/ofkarat).
 
 ---
 

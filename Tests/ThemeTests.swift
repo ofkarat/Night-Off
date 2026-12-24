@@ -109,7 +109,7 @@ import AppKit
     }
     await test("the five icons and the signs are in the app") {
         for icon in AppIcon.allCases { expect(AppImages.icon(icon).size.width > 0, icon.rawValue) }
-        expect(AppImages.sign("bluetooth-off").size.width > 0)
+        for sign in ["bluetooth-off", "telegram", "instagram"] { expect(AppImages.sign(sign).size.width > 0, sign) }
         let symbols = try quoted(after: "systemName: |\\bsymbol\\(|\\bturn\\(").union(SettingsTab.allCases.compactMap(\.symbol)).union(MenuBarSign.allCases.compactMap(\.symbol))
             .union(["checkmark", "doc.on.doc", "checkmark.circle", "exclamationmark.triangle"])
         expect(symbols.count > 25, "\(symbols.count) symbols")

@@ -14946,6 +14946,251 @@
         }
       }
     },
+    "Everything will be as on the first day, the theme and the icon too. There is no way back.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything will be as on the first day, the theme and the icon too. There is no way back."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Усе стане як у перший день, тема та іконка теж. Повернути назад не вийде."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Всё станет как в первый день, тема и значок тоже. Вернуть назад не получится."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alles wird wie am ersten Tag, auch Erscheinungsbild und Symbol. Es gibt kein Zurück."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout redeviendra comme au premier jour, y compris le thème et l’icône. Aucun retour possible."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo quedará como el primer día, también el aspecto y el icono. No hay vuelta atrás."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo quedará como el primer día, también el aspecto y el ícono. No hay vuelta atrás."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutto sarà come il primo giorno, anche il tema e l’icona. Non si torna indietro."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tudo ficará como no primeiro dia, inclusive a aparência e o ícone. Não tem volta."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tudo ficará como no primeiro dia, incluindo a apresentação e o ícone. Não há volta atrás."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alles wordt zoals op de eerste dag, ook het thema en het symbool. Er is geen weg terug."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wszystko będzie jak pierwszego dnia, także motyw i ikona. Nie da się tego cofnąć."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Všechno bude jako první den, i motiv a ikona. Cesta zpátky nevede."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Všetko bude ako v prvý deň, aj vzhľad a ikona. Cesta späť nevedie."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vse bo kot prvi dan, tudi videz in ikona. Poti nazaj ni."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sve će biti kao prvog dana, i izgled i ikona. Povratka nema."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minden olyan lesz, mint az első napon, a téma és az ikon is. Nincs visszaút."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totul va fi ca în prima zi, inclusiv aspectul și pictograma. Nu există cale de întoarcere."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Всичко ще бъде като в първия ден, темата и иконата също. Връщане няма."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Όλα θα γίνουν όπως την πρώτη μέρα, και η εμφάνιση και το εικονίδιο. Δεν υπάρχει επιστροφή."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Her şey ilk günkü gibi olacak, tema ve simge de. Geri dönüşü yok."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allt blir som första dagen, även temat och symbolen. Det finns ingen väg tillbaka."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alt bliver som den første dag, også temaet og symbolet. Der er ingen vej tilbage."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alt blir som den første dagen, også temaet og symbolet. Det finnes ingen vei tilbake."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaikki on taas kuin ensimmäisenä päivänä, myös teema ja kuvake. Paluuta ei ole."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kõik saab olema nagu esimesel päeval, ka teema ja ikoon. Tagasiteed ei ole."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viss būs kā pirmajā dienā, arī motīvs un ikona. Atpakaļceļa nav."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viskas bus kaip pirmą dieną, tema ir piktograma taip pat. Kelio atgal nėra."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tot quedarà com el primer dia, també el tema i la icona. No hi ha marxa enrere."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テーマとアイコンも含めて、すべてが最初の日と同じになります。元には戻せません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "테마와 아이콘까지 모든 것이 첫날처럼 됩니다. 되돌릴 수 없습니다."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一切都会回到第一天的样子，包括主题和图标。无法撤销。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一切都會回到第一天的樣子，包括主題和圖像。無法還原。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mọi thứ sẽ như ngày đầu tiên, kể cả chủ đề và biểu tượng. Không thể quay lại."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ทุกอย่างจะเหมือนวันแรก รวมถึงชุดรูปแบบและไอคอน และย้อนกลับไม่ได้"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semuanya akan seperti hari pertama, termasuk tema dan ikon. Tidak ada jalan kembali."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semuanya akan menjadi seperti hari pertama, termasuk tema dan ikon. Tiada jalan kembali."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "थीम और आइकॉन समेत सब कुछ पहले दिन जैसा हो जाएगा। इसे वापस नहीं लाया जा सकता।"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيعود كل شيء كما في اليوم الأول، بما في ذلك السمة والأيقونة. ولا يمكن التراجع عن ذلك."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הכול יהיה כמו ביום הראשון, גם ערכת הנושא והאייקון. אין דרך חזרה."
+          }
+        }
+      }
+    },
     "Fairy Tale": {
       "extractionState": "manual",
       "localizations": {
@@ -38217,6 +38462,251 @@
           "stringUnit": {
             "state": "translated",
             "value": "איפוס הכול להגדרות היצרן"
+          }
+        }
+      }
+    },
+    "Reset everything to factory settings?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset everything to factory settings?"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скинути все до заводських налаштувань?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сбросить всё к заводским настройкам?"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alles auf Werkseinstellungen zurücksetzen?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout rétablir aux réglages d’usine ?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Restablecer todo a los ajustes de fábrica?"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Restablecer todo a la configuración de fábrica?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vuoi riportare tutto alle impostazioni di fabbrica?"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar tudo para os ajustes de fábrica?"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repor tudo para as definições de fábrica?"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alles terugzetten naar de fabrieksinstellingen?"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przywrócić wszystko do ustawień fabrycznych?"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vrátit vše do továrního nastavení?"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vrátiť všetko na výrobné nastavenia?"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ponastaviti vse na tovarniške nastavitve?"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vratiti sve na tvorničke postavke?"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visszaállít mindent a gyári beállításokra?"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doriți să readuceți totul la configurările din fabrică?"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Да се върне ли всичко към фабричните настройки?"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επαναφορά όλων στις εργοστασιακές ρυθμίσεις;"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Her şey fabrika ayarlarına sıfırlansın mı?"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vill du återställa allt till fabriksinställningar?"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vil du nulstille alt til fabriksindstillingerne?"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vil du tilbakestille alt til fabrikkinnstillingene?"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palautetaanko kaikki tehdasasetuksiin?"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kas lähtestada kõik tehaseseadetele?"
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vai atiestatīt visu uz rūpnīcas iestatījumiem?"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atstatyti viską į gamyklinius nustatymus?"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vols restablir-ho tot als valors de fàbrica?"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべてを工場出荷時の設定に戻しますか？"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모두 공장 초기 설정으로 재설정하겠습니까?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要将一切还原为出厂设置吗？"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要將一切重置為原廠設定嗎？"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại mọi thứ về cài đặt gốc?"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "รีเซ็ตทุกอย่างเป็นการตั้งค่าจากโรงงานหรือไม่"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kembalikan semuanya ke pengaturan pabrik?"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set semula semuanya kepada seting kilang?"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सब कुछ फ़ैक्टरी सेटिंग पर रीसेट करें?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هل تريد إعادة كل شيء إلى إعدادات المصنع؟"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לאפס הכול להגדרות היצרן?"
           }
         }
       }

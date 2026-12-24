@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.6.1
+
+A small update. I pressed Reset myself and only thought about it afterwards.
+
+- **Reset thinks twice.** The red button now asks before it acts, and it wakes up only when there is something to reset. After that there is no way back, as with an eaten cake.
+- **I can be found again.** Telegram and Instagram are back in About. Write to me about bugs, ideas and insomnia: I am awake anyway.
+
 ## 2.6
 
 I asked myself what people need on the first day. It turned out: less of me.

@@ -97,7 +97,7 @@ struct SettingsView: View {
         case .actions: ActionsPage(settings: settings, limits: limits, apps: apps, device: device)
         case .menuBar: EmptyView()
         case .support: SupportPage(settings: settings)
-        case .about: AboutPage(settings: settings, updates: updates)
+        case .about: AboutPage(settings: settings, updates: updates, device: device)
         }
     }
 }
@@ -232,7 +232,7 @@ struct RowButton: View {
 
     static var width: CGFloat {
         let font = NSFont.systemFont(ofSize: 13, weight: .medium)
-        let titles = [L("Check"), L("Show"), L("Open"), L("Update"), L("Put back"), L("Remove"), L("Reset"), L("Undo")]
+        let titles = [L("Check"), L("Show"), L("Open"), L("Update"), L("Put back"), L("Remove"), L("Reset")]
         return max(104, (titles.map { ($0 as NSString).size(withAttributes: [.font: font]).width }.max() ?? 0).rounded(.up) + 2 * margin + 2)
     }
 }

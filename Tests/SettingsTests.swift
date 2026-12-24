@@ -58,7 +58,7 @@ import Foundation
         s.showsInMenuBar = false; s.menuBarSign = .bed; s.menuBarTime = .digits; s.showsCaffeineTime = false; s.panel.choose(.quick); s.ownTime = 600; s.ownClock = 5; s.closing = .quit
         s.hasSaidWhereItIs = true
     }
-    await test("reset: every choice is as on the first day, one press more takes it back") {
+    await test("reset: every choice is as on the first day") {
         defer { defaults.removePersistentDomain(forName: name) }
         let fresh = Settings(defaults: defaults), usual = choices(fresh)
         // The look of macOS is no choice; everything else is in the list.
@@ -71,19 +71,44 @@ import Foundation
         let changed = choices(s)
         for (one, other) in zip(changed, usual) { expect(one != other, "not changed by the test: \(one)") }
 
-        let reset = FactoryReset(s, updates, defaults: defaults)
+        FactoryReset.run(s, updates, defaults: defaults)
         equal(choices(s), usual); expect(updates.isAutomatic && !s.hasSaidWhereItIs)
         equal(Loc.code, Loc.resolve(.system), "the language too")
         for key in Settings.keys + ["mainWindow", "settingsWindow"] { expect(defaults.object(forKey: key) == nil, "\(key) is still saved") }
         equal(choices(Settings(defaults: defaults)), usual, "after the next launch as well")
         expect(!s.isWindowOpen && s.lowBatteryHasWorked, "what has happened is not a choice")
-
-        reset.undo()
-        // The time in the main window is not saved, so it does not come back.
-        for (index, (now, before)) in zip(choices(s), changed).enumerated() where index != 13 { equal(now, before, "\(index)") }
-        expect(!updates.isAutomatic && s.hasSaidWhereItIs); equal(defaults.string(forKey: "mainWindow"), "{{1, 2}, {3, 4}}")
-        for (index, (saved, before)) in zip(choices(Settings(defaults: defaults)), changed).enumerated() where index != 13 { equal(saved, before, "\(index) after the next launch") }
-        s.language = .system
+    }
+    await test("reset: there is something to do only after a change, a theme or an icon is none") {
+        defer { defaults.removePersistentDomain(forName: name) }
+        let updates = UpdateController(defaults: defaults, source: UpdateSource(), installer: nil)
+        @MainActor func isNeeded(_ s: Settings) -> Bool { FactoryReset.isNeeded(s, updates, opensAtLogin: false) }
+        let taste: [@MainActor (Settings) -> Void] = [
+            { $0.icon = .tale }, { $0.theme = .tale }, { $0.followsSystem = true }, { $0.dayTheme = .aurora }, { $0.nightTheme = .tale }, { $0.menuBarSign = .bed },
+            { $0.panel.theme = "tale" }, { $0.clock.add(900, now: Date(), calendar: .current) }, { $0.choose([.mute]) }, { $0.caffeineTime = 7200 }, { $0.ownTime = 600 }, { $0.ownClock = 5 }]
+        let changes: [@MainActor (Settings) -> Void] = [
+            { $0.language = .de }, { $0.warning = 300 }, { $0.setDefault(.lock, false) }, { $0.quitRule.mode = .only }, { $0.restoresAfterWake = false },
+            { $0.sleepsOnLowBattery = true }, { $0.lowBatteryLevel = 45 }, { $0.setButtons([60]) }, { $0.setCaffeineButtons([600]) }, { $0.keepsDisplayOn = false },
+            { $0.staysAwakeShut = true }, { $0.showsInMenuBar = false }, { $0.menuBarTime = .digits }, { $0.showsCaffeineTime = false }, { $0.panel.choose(.quick) }, { $0.closing = .quit }]
+        let s = Settings(defaults: defaults), usual = choices(s)
+        // The theme of the menu belongs to its layout: one line in the list, a change and not a change here.
+        equal(taste.count + changes.count, usual.count + 1)
+        expect(!isNeeded(s), "on the first day")
+        for (index, change) in taste.enumerated() {
+            change(s)
+            expect(choices(s) != usual && !isNeeded(s), "taste \(index)")
+            s.reset()
+        }
+        for (index, change) in changes.enumerated() {
+            change(s)
+            expect(isNeeded(s) && isNeeded(Settings(defaults: defaults)), "change \(index)")
+            FactoryReset.run(s, updates, defaults: defaults)
+            expect(choices(s) == usual && !isNeeded(s), "after the reset of change \(index)")
+        }
+        expect(FactoryReset.isNeeded(s, updates, opensAtLogin: true))
+        updates.isAutomatic = false
+        expect(isNeeded(s), "the daily check")
+        FactoryReset.run(s, updates, defaults: defaults)
+        expect(!isNeeded(s))
     }
     await test("every key of the settings is known to the reset") {
         let code = try String(contentsOf: repository.appendingPathComponent("Sources/NightOff/Model/Settings.swift"), encoding: .utf8)

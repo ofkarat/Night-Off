@@ -2,39 +2,19 @@
 
 import Foundation
 
-/// "Reset everything": one press, and all that can be chosen is as on the first day. A running timer goes on.
-/// A press by mistake can be taken back.
+/// "Reset everything": all that can be chosen is as on the first day again. A running timer goes on.
 @MainActor
-struct FactoryReset {
-    private static let keys = Settings.keys + WindowPlaces.Kind.allCases.map(\.rawValue)
-
-    private let settings: Settings
-    private let updates: UpdateController
-    private let defaults: UserDefaults
-    private let saved: [String: Any]
-    private let checkedForUpdates: Bool
-    private let openedAtLogin: Bool
-
-    init(_ settings: Settings, _ updates: UpdateController, defaults: UserDefaults = AppPaths.defaults) {
-        self.settings = settings
-        self.updates = updates
-        self.defaults = defaults
-        saved = Dictionary(uniqueKeysWithValues: Self.keys.compactMap { key in defaults.object(forKey: key).map { (key, $0) } })
-        checkedForUpdates = updates.isAutomatic
-        openedAtLogin = !DryRun.isOn && LoginItem.isOn
-
-        settings.reset()
-        Self.keys.forEach(defaults.removeObject)
-        updates.isAutomatic = true
-        if openedAtLogin { LoginItem.set(false) }
-        journal(J("All settings are as on the first day"))
+enum FactoryReset {
+    /// Without a change there is nothing to reset.
+    static func isNeeded(_ settings: Settings, _ updates: UpdateController, opensAtLogin: Bool) -> Bool {
+        settings.isChanged || !updates.isAutomatic || opensAtLogin
     }
 
-    func undo() {
-        saved.forEach { defaults.set($1, forKey: $0) }
-        settings.reload()
-        updates.isAutomatic = checkedForUpdates
-        if openedAtLogin { LoginItem.set(true) }
-        journal(J("The settings from before the reset are back"))
+    static func run(_ settings: Settings, _ updates: UpdateController, defaults: UserDefaults = AppPaths.defaults) {
+        settings.reset()
+        WindowPlaces.Kind.allCases.forEach { defaults.removeObject(forKey: $0.rawValue) }
+        updates.isAutomatic = true
+        if LoginItem.isOn { LoginItem.set(false) }
+        journal(J("All settings are as on the first day"))
     }
 }

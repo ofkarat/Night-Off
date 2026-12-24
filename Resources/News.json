@@ -43,6 +43,531 @@
  },
  "versions": [
   {
+   "version": "2.6.1",
+   "stories": {
+    "en": {
+     "intro": "A small update. I pressed Reset myself and only thought about it afterwards.",
+     "points": [
+      {
+       "title": "Reset thinks twice.",
+       "text": "The red button now asks before it acts, and it wakes up only when there is something to reset. After that there is no way back, as with an eaten cake."
+      },
+      {
+       "title": "I can be found again.",
+       "text": "Telegram and Instagram are back in About. Write to me about bugs, ideas and insomnia: I am awake anyway."
+      }
+     ]
+    },
+    "uk": {
+     "intro": "Маленьке оновлення. Я сам натиснув «Скинути» і тільки потім подумав.",
+     "points": [
+      {
+       "title": "Скидання думає двічі.",
+       "text": "Червона кнопка тепер спершу перепитує, а прокидається, тільки коли є що скидати. Назад дороги немає, як зі з’їденим тортом."
+      },
+      {
+       "title": "Мене знову можна знайти.",
+       "text": "У розділ «Про програму» повернулися Telegram та Instagram. Пиши про помилки, ідеї та безсоння: я все одно не сплю."
+      }
+     ]
+    },
+    "ru": {
+     "intro": "Маленькое обновление. Я сам нажал «Сбросить» и только потом подумал.",
+     "points": [
+      {
+       "title": "Сброс думает дважды.",
+       "text": "Красная кнопка теперь сначала переспрашивает, а просыпается, только когда есть что сбрасывать. Назад дороги нет, как со съеденным тортом."
+      },
+      {
+       "title": "Меня снова можно найти.",
+       "text": "В раздел «О программе» вернулись Telegram и Instagram. Пиши про ошибки, идеи и бессонницу: я всё равно не сплю."
+      }
+     ]
+    },
+    "de": {
+     "intro": "Ein kleines Update. Ich habe selbst auf „Zurücksetzen“ gedrückt und erst danach nachgedacht.",
+     "points": [
+      {
+       "title": "Zurücksetzen denkt zweimal nach.",
+       "text": "Die rote Taste fragt jetzt erst nach und wacht nur auf, wenn es etwas zurückzusetzen gibt. Danach gibt es kein Zurück, wie bei einem aufgegessenen Kuchen."
+      },
+      {
+       "title": "Man findet mich wieder.",
+       "text": "Telegram und Instagram sind zurück unter „Info“. Schreib mir über Fehler, Ideen und Schlaflosigkeit: Ich bin sowieso wach."
+      }
+     ]
+    },
+    "fr": {
+     "intro": "Une petite mise à jour. J’ai moi-même cliqué sur « Réinitialiser » et je n’ai réfléchi qu’après.",
+     "points": [
+      {
+       "title": "La réinitialisation réfléchit à deux fois.",
+       "text": "Le bouton rouge demande maintenant confirmation et ne se réveille que s’il y a quelque chose à réinitialiser. Ensuite, pas de retour en arrière, comme avec un gâteau déjà mangé."
+      },
+      {
+       "title": "On peut de nouveau me trouver.",
+       "text": "Telegram et Instagram sont de retour dans « À propos ». Écris-moi pour les bugs, les idées et les insomnies : de toute façon, je ne dors pas."
+      }
+     ]
+    },
+    "es": {
+     "intro": "Una pequeña actualización. Yo mismo pulsé «Restablecer» y lo pensé después.",
+     "points": [
+      {
+       "title": "El restablecimiento se lo piensa dos veces.",
+       "text": "El botón rojo ahora pregunta antes de actuar y solo se despierta cuando hay algo que restablecer. Después no hay vuelta atrás, como con una tarta ya comida."
+      },
+      {
+       "title": "Se me puede encontrar de nuevo.",
+       "text": "Telegram e Instagram han vuelto a «Información». Escríbeme sobre errores, ideas e insomnio: total, estoy despierto."
+      }
+     ]
+    },
+    "es-419": {
+     "intro": "Una pequeña actualización. Yo mismo presioné “Restablecer” y lo pensé después.",
+     "points": [
+      {
+       "title": "El restablecimiento lo piensa dos veces.",
+       "text": "El botón rojo ahora pregunta antes de actuar y solo se despierta cuando hay algo que restablecer. Después no hay vuelta atrás, como con un pastel ya comido."
+      },
+      {
+       "title": "Me pueden encontrar de nuevo.",
+       "text": "Telegram e Instagram volvieron a “Información”. Escríbeme sobre errores, ideas e insomnio: igual estoy despierto."
+      }
+     ]
+    },
+    "it": {
+     "intro": "Un piccolo aggiornamento. Ho premuto io stesso “Ripristina” e ci ho pensato solo dopo.",
+     "points": [
+      {
+       "title": "Il ripristino ci pensa due volte.",
+       "text": "Il pulsante rosso ora chiede conferma e si sveglia solo quando c’è qualcosa da ripristinare. Dopo non si torna indietro, come con una torta già mangiata."
+      },
+      {
+       "title": "Mi si può trovare di nuovo.",
+       "text": "Telegram e Instagram sono tornati in “Informazioni”. Scrivimi di errori, idee e insonnia: tanto sono sveglio."
+      }
+     ]
+    },
+    "pt-BR": {
+     "intro": "Uma pequena atualização. Eu mesmo cliquei em “Redefinir” e só pensei depois.",
+     "points": [
+      {
+       "title": "O “Redefinir” pensa duas vezes.",
+       "text": "O botão vermelho agora pergunta antes de agir e só acorda quando há algo para redefinir. Depois não tem volta, como um bolo que já foi comido."
+      },
+      {
+       "title": "Dá para me encontrar de novo.",
+       "text": "O Telegram e o Instagram voltaram para “Sobre”. Escreva sobre erros, ideias e insônia: estou acordado mesmo."
+      }
+     ]
+    },
+    "pt-PT": {
+     "intro": "Uma pequena atualização. Eu próprio cliquei em “Repor” e só pensei depois.",
+     "points": [
+      {
+       "title": "O “Repor” pensa duas vezes.",
+       "text": "O botão vermelho agora pergunta antes de agir e só acorda quando há algo para repor. Depois não há volta atrás, como com um bolo já comido."
+      },
+      {
+       "title": "Já me podem encontrar outra vez.",
+       "text": "O Telegram e o Instagram voltaram a “Informações”. Escreve-me sobre erros, ideias e insónias: estou acordado de qualquer forma."
+      }
+     ]
+    },
+    "nl": {
+     "intro": "Een kleine update. Ik heb zelf op ‘Stel opnieuw in’ gedrukt en pas daarna nagedacht.",
+     "points": [
+      {
+       "title": "Opnieuw instellen denkt twee keer na.",
+       "text": "De rode knop vraagt nu eerst om bevestiging en wordt alleen wakker als er iets terug te zetten is. Daarna is er geen weg terug, net als bij een opgegeten taart."
+      },
+      {
+       "title": "Ik ben weer te vinden.",
+       "text": "Telegram en Instagram staan weer in ‘Info’. Schrijf me over fouten, ideeën en slapeloosheid: ik ben toch wakker."
+      }
+     ]
+    },
+    "pl": {
+     "intro": "Małe uaktualnienie. Sam nacisnąłem „Wyzeruj” i dopiero potem pomyślałem.",
+     "points": [
+      {
+       "title": "Zerowanie myśli dwa razy.",
+       "text": "Czerwony przycisk teraz najpierw pyta, a budzi się tylko wtedy, gdy jest co zerować. Potem nie ma odwrotu, jak ze zjedzonym tortem."
+      },
+      {
+       "title": "Znowu można mnie znaleźć.",
+       "text": "Telegram i Instagram wróciły do „O programie”. Pisz o błędach, pomysłach i bezsenności: i tak nie śpię."
+      }
+     ]
+    },
+    "cs": {
+     "intro": "Malá aktualizace. Sám jsem stiskl „Obnovit“ a přemýšlel až potom.",
+     "points": [
+      {
+       "title": "Obnovení myslí dvakrát.",
+       "text": "Červené tlačítko se teď nejdřív zeptá a probudí se, jen když je co obnovovat. Pak už cesta zpátky nevede, jako u snědeného dortu."
+      },
+      {
+       "title": "Zase se dám najít.",
+       "text": "Telegram a Instagram jsou zpátky v části „O aplikaci“. Piš o chybách, nápadech a nespavosti: stejně nespím."
+      }
+     ]
+    },
+    "sk": {
+     "intro": "Malá aktualizácia. Sám som stlačil „Obnoviť“ a rozmýšľal až potom.",
+     "points": [
+      {
+       "title": "Obnovenie myslí dvakrát.",
+       "text": "Červené tlačidlo sa teraz najprv spýta a zobudí sa, len keď je čo obnovovať. Potom už cesta späť nevedie, ako pri zjedenej torte."
+      },
+      {
+       "title": "Zase sa dám nájsť.",
+       "text": "Telegram a Instagram sú späť v časti „O apke“. Píš o chybách, nápadoch a nespavosti: aj tak nespím."
+      }
+     ]
+    },
+    "sl": {
+     "intro": "Majhna posodobitev. Sam sem pritisnil »Ponastavi« in šele potem pomislil.",
+     "points": [
+      {
+       "title": "Ponastavitev premisli dvakrat.",
+       "text": "Rdeči gumb zdaj najprej vpraša, zbudi pa se samo, ko je kaj ponastaviti. Potem poti nazaj ni, kot pri pojedeni torti."
+      },
+      {
+       "title": "Spet me je mogoče najti.",
+       "text": "Telegram in Instagram sta spet v razdelku »O aplikaciji«. Piši mi o napakah, zamislih in nespečnosti: tako ali tako ne spim."
+      }
+     ]
+    },
+    "hr": {
+     "intro": "Malo ažuriranje. Sam sam pritisnuo „Resetiraj” i tek onda razmislio.",
+     "points": [
+      {
+       "title": "Resetiranje razmišlja dvaput.",
+       "text": "Crvena tipka sada prvo pita, a budi se samo kad se ima što resetirati. Poslije toga povratka nema, kao s pojedenom tortom."
+      },
+      {
+       "title": "Opet me se može naći.",
+       "text": "Telegram i Instagram vratili su se u „O aplikaciji”. Piši o greškama, idejama i nesanici: ionako ne spavam."
+      }
+     ]
+    },
+    "hu": {
+     "intro": "Egy kis frissítés. Magam nyomtam meg a „Visszaállítás” gombot, és csak utána gondolkodtam.",
+     "points": [
+      {
+       "title": "A visszaállítás kétszer is meggondolja.",
+       "text": "A piros gomb mostantól előbb kérdez, és csak akkor ébred fel, ha van mit visszaállítani. Utána nincs visszaút, mint a megevett tortánál."
+      },
+      {
+       "title": "Megint meg lehet találni.",
+       "text": "A Telegram és az Instagram visszatért a „Névjegy” alá. Írj hibákról, ötletekről és álmatlanságról: úgyis ébren vagyok."
+      }
+     ]
+    },
+    "ro": {
+     "intro": "O mică actualizare. Am apăsat chiar eu pe „Resetare” și m-am gândit abia după aceea.",
+     "points": [
+      {
+       "title": "Resetarea se gândește de două ori.",
+       "text": "Butonul roșu întreabă acum înainte să acționeze și se trezește doar când e ceva de resetat. După aceea nu există cale de întoarcere, ca la un tort mâncat."
+      },
+      {
+       "title": "Pot fi găsit din nou.",
+       "text": "Telegram și Instagram au revenit în „Despre”. Scrie-mi despre erori, idei și insomnie: oricum sunt treaz."
+      }
+     ]
+    },
+    "bg": {
+     "intro": "Малка актуализация. Сам натиснах „Нулиране“ и чак после помислих.",
+     "points": [
+      {
+       "title": "Нулирането мисли два пъти.",
+       "text": "Червеният бутон вече първо пита и се събужда само когато има какво да се нулира. След това връщане няма, като с изядена торта."
+      },
+      {
+       "title": "Отново мога да бъда намерен.",
+       "text": "Telegram и Instagram се върнаха в „Относно“. Пиши ми за грешки, идеи и безсъние: и без това не спя."
+      }
+     ]
+    },
+    "el": {
+     "intro": "Μια μικρή ενημέρωση. Πάτησα ο ίδιος «Επαναφορά» και το σκέφτηκα μόνο μετά.",
+     "points": [
+      {
+       "title": "Η επαναφορά το σκέφτεται δύο φορές.",
+       "text": "Το κόκκινο κουμπί ρωτάει πια πριν ενεργήσει και ξυπνάει μόνο όταν υπάρχει κάτι για επαναφορά. Μετά δεν υπάρχει επιστροφή, όπως με μια φαγωμένη τούρτα."
+      },
+      {
+       "title": "Μπορείς πάλι να με βρεις.",
+       "text": "Το Telegram και το Instagram επέστρεψαν στις «Πληροφορίες». Γράψε μου για σφάλματα, ιδέες και αϋπνίες: έτσι κι αλλιώς δεν κοιμάμαι."
+      }
+     ]
+    },
+    "tr": {
+     "intro": "Küçük bir güncelleme. “Sıfırla” düğmesine kendim bastım ve ancak sonra düşündüm.",
+     "points": [
+      {
+       "title": "Sıfırlama iki kez düşünüyor.",
+       "text": "Kırmızı düğme artık önce soruyor ve yalnızca sıfırlanacak bir şey olduğunda uyanıyor. Sonrasında geri dönüş yok, yenmiş bir pasta gibi."
+      },
+      {
+       "title": "Beni yine bulabilirsin.",
+       "text": "Telegram ve Instagram “Hakkında” bölümüne döndü. Hataları, fikirleri ve uykusuzluğu yaz: zaten uyanığım."
+      }
+     ]
+    },
+    "sv": {
+     "intro": "En liten uppdatering. Jag tryckte själv på ”Återställ” och tänkte efter först sedan.",
+     "points": [
+      {
+       "title": "Återställningen tänker två gånger.",
+       "text": "Den röda knappen frågar nu först och vaknar bara när det finns något att återställa. Sedan finns det ingen väg tillbaka, som med en uppäten tårta."
+      },
+      {
+       "title": "Jag går att hitta igen.",
+       "text": "Telegram och Instagram är tillbaka under ”Om”. Skriv om fel, idéer och sömnlöshet: jag är ändå vaken."
+      }
+     ]
+    },
+    "da": {
+     "intro": "En lille opdatering. Jeg trykkede selv på “Nulstil” og tænkte mig først om bagefter.",
+     "points": [
+      {
+       "title": "Nulstillingen tænker sig om to gange.",
+       "text": "Den røde knap spørger nu først og vågner kun, når der er noget at nulstille. Bagefter er der ingen vej tilbage, som med en spist kage."
+      },
+      {
+       "title": "Jeg er til at finde igen.",
+       "text": "Telegram og Instagram er tilbage under “Om”. Skriv til mig om fejl, idéer og søvnløshed: Jeg er alligevel vågen."
+      }
+     ]
+    },
+    "nb": {
+     "intro": "En liten oppdatering. Jeg trykket selv på «Nullstill» og tenkte meg om først etterpå.",
+     "points": [
+      {
+       "title": "Nullstillingen tenker seg om to ganger.",
+       "text": "Den røde knappen spør nå først og våkner bare når det er noe å nullstille. Etterpå finnes det ingen vei tilbake, som med en spist kake."
+      },
+      {
+       "title": "Jeg er til å finne igjen.",
+       "text": "Telegram og Instagram er tilbake under «Om». Skriv til meg om feil, ideer og søvnløshet: Jeg er våken uansett."
+      }
+     ]
+    },
+    "fi": {
+     "intro": "Pieni päivitys. Painoin itse Nollaa-painiketta ja ajattelin vasta sen jälkeen.",
+     "points": [
+      {
+       "title": "Nollaus miettii kahdesti.",
+       "text": "Punainen painike kysyy nyt ensin ja herää vain, kun on jotain nollattavaa. Sen jälkeen paluuta ei ole, kuten syödyn kakun kanssa."
+      },
+      {
+       "title": "Minut löytää taas.",
+       "text": "Telegram ja Instagram ovat palanneet Tietoja-kohtaan. Kirjoita virheistä, ideoista ja unettomuudesta: olen hereillä kuitenkin."
+      }
+     ]
+    },
+    "et": {
+     "intro": "Väike uuendus. Vajutasin ise nuppu „Lähtesta“ ja mõtlesin alles pärast.",
+     "points": [
+      {
+       "title": "Lähtestamine mõtleb kaks korda.",
+       "text": "Punane nupp küsib nüüd enne ja ärkab ainult siis, kui on, mida lähtestada. Pärast seda tagasiteed ei ole, nagu ärasöödud tordiga."
+      },
+      {
+       "title": "Mind saab jälle leida.",
+       "text": "Telegram ja Instagram on tagasi jaotises „Teave“. Kirjuta vigadest, ideedest ja unetusest: ma olen niikuinii ärkvel."
+      }
+     ]
+    },
+    "lv": {
+     "intro": "Mazs atjauninājums. Es pats nospiedu “Atiestatīt” un padomāju tikai pēc tam.",
+     "points": [
+      {
+       "title": "Atiestatīšana padomā divreiz.",
+       "text": "Sarkanā poga tagad vispirms pajautā un pamostas tikai tad, kad ir ko atiestatīt. Pēc tam atpakaļceļa nav, kā ar apēstu torti."
+      },
+      {
+       "title": "Mani atkal var atrast.",
+       "text": "Telegram un Instagram ir atgriezušies sadaļā “Par lietotni”. Raksti par kļūdām, idejām un bezmiegu: es tāpat neguļu."
+      }
+     ]
+    },
+    "lt": {
+     "intro": "Mažas naujinys. Pats paspaudžiau „Atstatyti“ ir tik paskui pagalvojau.",
+     "points": [
+      {
+       "title": "Atstatymas pagalvoja dukart.",
+       "text": "Raudonas mygtukas dabar pirmiausia paklausia ir pabunda tik tada, kai yra ką atstatyti. Paskui kelio atgal nėra, kaip su suvalgytu tortu."
+      },
+      {
+       "title": "Mane vėl galima rasti.",
+       "text": "„Telegram“ ir „Instagram“ grįžo į skiltį „Apie“. Rašyk apie klaidas, idėjas ir nemigą: vis tiek nemiegu."
+      }
+     ]
+    },
+    "ca": {
+     "intro": "Una petita actualització. Jo mateix vaig prémer «Restablir» i m’ho vaig pensar després.",
+     "points": [
+      {
+       "title": "El restabliment s’ho pensa dues vegades.",
+       "text": "El botó vermell ara pregunta abans d’actuar i només es desperta quan hi ha res per restablir. Després no hi ha marxa enrere, com amb un pastís ja menjat."
+      },
+      {
+       "title": "Se’m pot tornar a trobar.",
+       "text": "Telegram i Instagram han tornat a «Informació». Escriu-me sobre errors, idees i insomni: total, estic despert."
+      }
+     ]
+    },
+    "ja": {
+     "intro": "小さなアップデートです。自分で「リセット」を押して、考えたのはその後でした。",
+     "points": [
+      {
+       "title": "リセットは二度考えます。",
+       "text": "赤いボタンは、動く前に確認するようになりました。目を覚ますのは、リセットするものがあるときだけです。そのあとは戻れません。食べてしまったケーキと同じです。"
+      },
+      {
+       "title": "また連絡がつきます。",
+       "text": "「情報」にTelegramとInstagramが戻ってきました。不具合、アイデア、眠れない夜のこと、何でも書いてください。どうせ起きています。"
+      }
+     ]
+    },
+    "ko": {
+     "intro": "작은 업데이트예요. 제가 직접 ‘재설정’을 누르고, 생각은 그다음에 했어요.",
+     "points": [
+      {
+       "title": "재설정은 두 번 생각해요.",
+       "text": "빨간색 버튼은 이제 먼저 물어보고, 재설정할 것이 있을 때만 깨어나요. 그다음엔 되돌릴 수 없어요. 이미 먹어 버린 케이크처럼요."
+      },
+      {
+       "title": "다시 저를 찾을 수 있어요.",
+       "text": "‘정보’에 Telegram과 Instagram이 돌아왔어요. 오류, 아이디어, 불면증 이야기를 보내 주세요. 어차피 깨어 있거든요."
+      }
+     ]
+    },
+    "zh-Hans": {
+     "intro": "一次小更新。我自己点了“还原”，然后才开始思考。",
+     "points": [
+      {
+       "title": "还原会三思而行。",
+       "text": "红色按钮现在会先问一声，而且只有在有东西可还原时才会醒来。之后就没有回头路了，就像已经吃掉的蛋糕。"
+      },
+      {
+       "title": "又能找到我了。",
+       "text": "Telegram和Instagram回到了“关于”里。欢迎来信聊聊错误、点子和失眠：反正我也醒着。"
+      }
+     ]
+    },
+    "zh-Hant": {
+     "intro": "一次小更新。我自己按了「重置」，然後才開始思考。",
+     "points": [
+      {
+       "title": "重置會三思而行。",
+       "text": "紅色按鈕現在會先問一聲，而且只有在有東西可重置時才會醒來。之後就沒有回頭路了，就像已經吃掉的蛋糕。"
+      },
+      {
+       "title": "又能找到我了。",
+       "text": "Telegram和Instagram回到了「關於」裡。歡迎來信聊聊錯誤、點子和失眠：反正我也醒著。"
+      }
+     ]
+    },
+    "vi": {
+     "intro": "Một bản cập nhật nhỏ. Chính tôi đã bấm “Đặt lại” rồi mới suy nghĩ.",
+     "points": [
+      {
+       "title": "“Đặt lại” suy nghĩ hai lần.",
+       "text": "Giờ nút màu đỏ hỏi trước khi làm, và nó chỉ thức dậy khi có gì đó để đặt lại. Sau đó không có đường lui, như với chiếc bánh đã ăn mất."
+      },
+      {
+       "title": "Lại có thể tìm thấy tôi.",
+       "text": "Telegram và Instagram đã trở lại mục “Giới thiệu”. Hãy viết cho tôi về lỗi, ý tưởng và chứng mất ngủ: đằng nào tôi cũng đang thức."
+      }
+     ]
+    },
+    "th": {
+     "intro": "อัปเดตเล็ก ๆ ผมกด “รีเซ็ต” เอง แล้วค่อยมาคิดทีหลัง",
+     "points": [
+      {
+       "title": "รีเซ็ตคิดสองครั้ง",
+       "text": "ตอนนี้ปุ่มสีแดงจะถามก่อนลงมือ และจะตื่นก็ต่อเมื่อมีอะไรให้รีเซ็ตเท่านั้น หลังจากนั้นย้อนกลับไม่ได้ เหมือนเค้กที่กินไปแล้ว"
+      },
+      {
+       "title": "ตามหาผมเจอได้อีกครั้ง",
+       "text": "Telegram และ Instagram กลับมาอยู่ใน “เกี่ยวกับ” แล้ว เขียนมาคุยเรื่องข้อผิดพลาด ไอเดีย และอาการนอนไม่หลับได้เลย ยังไงผมก็ตื่นอยู่"
+      }
+     ]
+    },
+    "id": {
+     "intro": "Pembaruan kecil. Saya sendiri menekan “Atur Ulang” dan baru berpikir setelahnya.",
+     "points": [
+      {
+       "title": "Atur Ulang berpikir dua kali.",
+       "text": "Tombol merah kini bertanya dulu sebelum bertindak, dan hanya bangun kalau ada yang bisa diatur ulang. Setelah itu tidak ada jalan kembali, seperti kue yang sudah dimakan."
+      },
+      {
+       "title": "Saya bisa ditemukan lagi.",
+       "text": "Telegram dan Instagram kembali ke “Mengenai”. Tulislah tentang bug, ide, dan insomnia: saya toh masih bangun."
+      }
+     ]
+    },
+    "ms": {
+     "intro": "Kemas kini kecil. Saya sendiri menekan “Set Semula” dan baru berfikir selepas itu.",
+     "points": [
+      {
+       "title": "Set Semula berfikir dua kali.",
+       "text": "Butang merah kini bertanya dahulu sebelum bertindak, dan hanya bangun apabila ada sesuatu untuk diset semula. Selepas itu tiada jalan kembali, seperti kek yang sudah dimakan."
+      },
+      {
+       "title": "Saya boleh ditemui semula.",
+       "text": "Telegram dan Instagram kembali ke “Perihal”. Tulislah tentang pepijat, idea dan insomnia: saya memang masih berjaga."
+      }
+     ]
+    },
+    "hi": {
+     "intro": "एक छोटा अपडेट। मैंने ख़ुद “रीसेट करें” दबाया और सोचा बाद में।",
+     "points": [
+      {
+       "title": "रीसेट दो बार सोचता है।",
+       "text": "लाल बटन अब पहले पूछता है, और तभी जागता है जब रीसेट करने को कुछ हो। उसके बाद वापसी नहीं है, जैसे खाए जा चुके केक की।"
+      },
+      {
+       "title": "मुझे फिर से ढूँढा जा सकता है।",
+       "text": "Telegram और Instagram “परिचय” में लौट आए हैं। गड़बड़ियों, विचारों और नींद न आने के बारे में लिखिए: मैं वैसे भी जाग रहा हूँ।"
+      }
+     ]
+    },
+    "ar": {
+     "intro": "تحديث صغير. ضغطتُ بنفسي على «إعادة تعيين» ولم أفكر إلا بعد ذلك.",
+     "points": [
+      {
+       "title": "إعادة التعيين تفكر مرتين.",
+       "text": "الزر الأحمر يسأل الآن قبل أن يتصرف، ولا يستيقظ إلا عندما يوجد ما يُعاد تعيينه. وبعد ذلك لا رجعة، كما هي الحال مع كعكة أُكلت."
+      },
+      {
+       "title": "يمكن العثور عليّ من جديد.",
+       "text": "عاد Telegram وInstagram إلى قسم «حول». اكتب لي عن الأخطاء والأفكار والأرق: فأنا مستيقظ على أي حال."
+      }
+     ]
+    },
+    "he": {
+     "intro": "עדכון קטן. לחצתי בעצמי על ״איפוס״ וחשבתי רק אחר כך.",
+     "points": [
+      {
+       "title": "האיפוס חושב פעמיים.",
+       "text": "הכפתור האדום שואל עכשיו לפני שהוא פועל, ומתעורר רק כשיש מה לאפס. אחרי זה אין דרך חזרה, כמו עם עוגה שכבר נאכלה."
+      },
+      {
+       "title": "אפשר למצוא אותי שוב.",
+       "text": "תחת ״מידע״ שוב יש Telegram ו-Instagram. אפשר לכתוב לי על באגים, רעיונות ונדודי שינה: אני ער בכל מקרה."
+      }
+     ]
+    }
+   }
+  },
+  {
    "version": "2.6",
    "stories": {
     "en": {

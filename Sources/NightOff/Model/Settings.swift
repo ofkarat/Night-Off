@@ -135,43 +135,50 @@ final class Settings: ObservableObject {
                        "lowBattery", "lowBatteryLevel", "buttons", "caffeineButtons", "caffeineTime", "caffeineDisplay", "caffeineLidClosed", "menuBar", "menuBarSign",
                        "menuBarTime", "menuBarCaffeineTime", "panel", "ownTime", "ownClock", "closing", "saidWhereItIs"]
 
-    /// Everything as on the first day, at once in all windows.
-    func reset() {
-        show(Saved(nil))
-        clock = ClockChoice()
-        Self.keys.forEach(defaults.removeObject)
+    /// Something that "Reset" would put back. Themes and icons are a matter of taste and do not count, nor do the times used last.
+    var isChanged: Bool {
+        let usual = Saved(nil)
+        var menu = panel
+        menu.theme = usual.panel.theme
+        guard language == usual.language, warning == usual.warning, actions == usual.actions, quitRule == usual.quitRule,
+              restoresAfterWake == usual.restoresAfterWake, sleepsOnLowBattery == usual.sleepsOnLowBattery, lowBatteryLevel == usual.lowBatteryLevel,
+              buttons == usual.buttons, caffeineButtons == usual.caffeineButtons, keepsDisplayOn == usual.keepsDisplayOn, staysAwakeShut == usual.staysAwakeShut,
+              showsInMenuBar == usual.showsInMenuBar, menuBarTime == usual.menuBarTime, showsCaffeineTime == usual.showsCaffeineTime,
+              menu == usual.panel, closing == usual.closing else { return true }
+        return false
     }
 
-    /// What is saved has been changed from outside.
-    func reload() { show(Saved(defaults)) }
-
-    private func show(_ saved: Saved) {
-        language = saved.language
-        icon = saved.icon
-        warning = saved.warning
-        theme = saved.theme
-        followsSystem = saved.followsSystem
-        dayTheme = saved.dayTheme
-        nightTheme = saved.nightTheme
-        actions = saved.actions
-        chosen = saved.actions.on
-        quitRule = saved.quitRule
-        restoresAfterWake = saved.restoresAfterWake
-        sleepsOnLowBattery = saved.sleepsOnLowBattery
-        lowBatteryLevel = saved.lowBatteryLevel
-        buttons = saved.buttons
-        caffeineButtons = saved.caffeineButtons
-        caffeineTime = saved.caffeineTime
-        keepsDisplayOn = saved.keepsDisplayOn
-        staysAwakeShut = saved.staysAwakeShut
-        showsInMenuBar = saved.showsInMenuBar
-        menuBarSign = saved.menuBarSign
-        menuBarTime = saved.menuBarTime
-        showsCaffeineTime = saved.showsCaffeineTime
-        panel = saved.panel
-        ownTime = saved.ownTime
-        ownClock = saved.ownClock
-        closing = saved.closing
+    /// Everything as on the first day, at once in all windows.
+    func reset() {
+        let usual = Saved(nil)
+        language = usual.language
+        icon = usual.icon
+        warning = usual.warning
+        theme = usual.theme
+        followsSystem = usual.followsSystem
+        dayTheme = usual.dayTheme
+        nightTheme = usual.nightTheme
+        actions = usual.actions
+        chosen = usual.actions.on
+        quitRule = usual.quitRule
+        restoresAfterWake = usual.restoresAfterWake
+        sleepsOnLowBattery = usual.sleepsOnLowBattery
+        lowBatteryLevel = usual.lowBatteryLevel
+        clock = ClockChoice()
+        buttons = usual.buttons
+        caffeineButtons = usual.caffeineButtons
+        caffeineTime = usual.caffeineTime
+        keepsDisplayOn = usual.keepsDisplayOn
+        staysAwakeShut = usual.staysAwakeShut
+        showsInMenuBar = usual.showsInMenuBar
+        menuBarSign = usual.menuBarSign
+        menuBarTime = usual.menuBarTime
+        showsCaffeineTime = usual.showsCaffeineTime
+        panel = usual.panel
+        ownTime = usual.ownTime
+        ownClock = usual.ownClock
+        closing = usual.closing
+        Self.keys.forEach(defaults.removeObject)
     }
 
     // MARK: Changing the actions

@@ -6,10 +6,11 @@ import SwiftUI
 struct AboutPage: View {
     @ObservedObject var settings: Settings
     @ObservedObject var updates: UpdateController
+    let device: SettingsView.Device
     @UIState private var showsLicense = false
     @UIState private var showsNews = false
-    /// The way back, as long as the page is open.
-    @UIState private var reset: FactoryReset?
+    @UIState private var asksToReset = false
+    @UIState private var opensAtLogin = false
     @Environment(\.palette) private var palette
 
     static let developer = "Karat"
@@ -26,6 +27,10 @@ struct AboutPage: View {
                 }
                 .fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 0)
+                HStack(spacing: 10) {
+                    link("telegram", "Telegram", "https://t.me/ofkarat")
+                    link("instagram", "Instagram", "https://www.instagram.com/ofkarat/")
+                }
             }
             .padding(.horizontal, 14)
             .padding(.vertical, 9)
@@ -35,7 +40,20 @@ struct AboutPage: View {
             Text(verbatim: L("© 2026 Karat. All rights reserved.")).font(.system(size: 12)).foregroundStyle(palette.secondary.color)
         }
         .frame(maxWidth: .infinity)
-        .onAppear { updates.forgetMessage() }
+        .onAppear {
+            updates.forgetMessage()
+            look()
+        }
+        .onReceive(NotificationCenter.default.publisher(for: NSApplication.didBecomeActiveNotification)) { _ in look() }
+        .alert(Text(verbatim: L("Reset everything to factory settings?")), isPresented: $asksToReset) {
+            Button(role: .destructive) {
+                FactoryReset.run(settings, updates)
+                look()
+            } label: { Text(verbatim: L("Reset")) }
+            Button(role: .cancel) {} label: { Text(verbatim: L("Cancel")) }
+        } message: {
+            Text(verbatim: L("Everything will be as on the first day, the theme and the icon too. There is no way back."))
+        }
         .sheet(isPresented: $showsLicense) {
             Themed(settings: settings) { LicenseView { showsLicense = false } }
         }
@@ -80,16 +98,10 @@ struct AboutPage: View {
     }
 
     private var resetRow: some View {
-        SettingsRow(title: L("Reset everything to factory settings"), note: reset == nil ? nil : L("Everything is as on the first day"),
-                    sign: { SignTile(isRed: true) { Image(systemName: "arrow.counterclockwise").font(.system(size: 14, weight: .medium)) } }) {
-            if let reset {
-                RowButton(L("Undo")) {
-                    reset.undo()
-                    self.reset = nil
-                }
-            } else {
-                RowButton(L("Reset"), isRed: true) { reset = FactoryReset(settings, updates) }
-            }
+        let isNeeded = FactoryReset.isNeeded(settings, updates, opensAtLogin: opensAtLogin)
+        return SettingsRow(title: L("Reset everything to factory settings"), note: isNeeded ? nil : L("Everything is as on the first day"),
+                           sign: { SignTile(isRed: true) { Image(systemName: "arrow.counterclockwise").font(.system(size: 14, weight: .medium)) } }) {
+            RowButton(L("Reset"), isRed: true) { asksToReset = true }.disabled(!isNeeded)
         }
     }
 
@@ -103,8 +115,20 @@ struct AboutPage: View {
         }
     }
 
+    private func look() { opensAtLogin = device.opensAtLogin ?? LoginItem.isOn }
+
     private func symbol(_ name: String) -> some View {
         SignTile { Image(systemName: name).font(.system(size: 14, weight: .medium)) }
+    }
+
+    private func link(_ sign: String, _ name: String, _ address: String) -> some View {
+        Button { if let url = URL(string: address) { NSWorkspace.shared.open(url) } } label: {
+            Image(nsImage: AppImages.sign(sign)).resizable().frame(width: 18, height: 18)
+        }
+        .buttonStyle(RoundButtonStyle(size: 40))
+        .help(name)
+        .accessibilityLabel(Text(verbatim: name))
+        .accessibilityAddTraits(.isLink)
     }
 }
 

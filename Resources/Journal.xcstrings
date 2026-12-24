@@ -2321,35 +2321,6 @@
         }
       }
     },
-    "The settings from before the reset are back": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The settings from before the reset are back"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Настройки, которые были до сброса, вернулись"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Параметри, що були до скидання, повернулися"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Han vuelto los ajustes de antes del restablecimiento"
-          }
-        }
-      }
-    },
     "The sound of \"%@\" is as it was": {
       "extractionState": "manual",
       "localizations": {

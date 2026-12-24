@@ -143,16 +143,19 @@ struct ChipButtonStyle: ButtonStyle {
         @Environment(\.isFocused) private var isFocused
         @UIState private var isHovered = false
 
+        /// While there is nothing to press, it is as gray as the others.
+        private var isAlert: Bool { isRed && isEnabled }
+
         var body: some View {
             configuration.label
                 .font(.system(size: 13, weight: .medium))
-                .foregroundStyle((isRed ? palette.onRed : selected ? palette.onText : isEnabled ? palette.text : palette.secondary).color)
+                .foregroundStyle((isAlert ? palette.onRed : selected ? palette.onText : isEnabled ? palette.text : palette.secondary).color)
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
                 .padding(.horizontal, margin)
                 .frame(maxWidth: wide ? .infinity : nil, minHeight: height)
                 .background {
-                    if isRed {
+                    if isAlert {
                         Capsule().fill(palette.red.color).brightness(configuration.isPressed ? -0.09 : isHovered ? -0.04 : 0)
                     } else if selected {
                         Capsule().fill(palette.on.gradient).brightness(configuration.isPressed ? -0.07 : isHovered ? 0.04 : 0)
