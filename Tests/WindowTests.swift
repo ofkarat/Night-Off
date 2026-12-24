@@ -223,12 +223,6 @@ import SwiftUI
             for text in [L("Keep the display on too"), L("Stay awake with the lid closed")] { fits(text, 13, .medium, in: 2 * 225, least: 1) }
         }
     }
-    await test("only a copy in the folder with programs opens at login") {
-        let home = URL(fileURLWithPath: "/Users/someone")
-        func isAtHome(_ path: String) -> Bool { LoginItem.isAtHome(URL(fileURLWithPath: path), home: home) }
-        for path in ["/Applications/Night Off.app", "/Applications/Tools/Night Off.app", "/Users/someone/Applications/Night Off.app"] { expect(isAtHome(path), path) }
-        for path in ["/Volumes/Night Off/Night Off.app", "/Users/someone/Downloads/Night Off.app", "/private/var/folders/x/AppTranslocation/y/Night Off.app"] { expect(!isAtHome(path), path) }
-    }
     await test("opened by macOS at login or by the user") {
         func event(_ id: AEEventID, _ property: OSType? = nil) -> NSAppleEventDescriptor {
             let event = NSAppleEventDescriptor(eventClass: AEEventClass(kCoreEventClass), eventID: id, targetDescriptor: nil, returnID: AEReturnID(kAutoGenerateReturnID), transactionID: AETransactionID(kAnyTransactionID))

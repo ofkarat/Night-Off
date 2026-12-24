@@ -18,7 +18,7 @@ struct LowBatteryGuard {
         case callOff
     }
 
-    static let levels = 5...90
+    static let levels = 5...50
     /// The charge has to rise this far above the threshold before the guard works again.
     static let margin = 5
 

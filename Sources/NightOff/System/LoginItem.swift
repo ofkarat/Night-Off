@@ -10,12 +10,6 @@ enum LoginItem {
     /// The user has turned Night Off off in System Settings: only there it can be turned on again.
     static var needsApproval: Bool { SMAppService.mainApp.status == .requiresApproval }
 
-    /// Only what stays where it is can be opened at every login: not a copy from the disk image or from Downloads.
-    nonisolated static func isAtHome(_ bundle: URL = Bundle.main.bundleURL, home: URL = FileManager.default.homeDirectoryForCurrentUser) -> Bool {
-        let folder = bundle.deletingLastPathComponent().path
-        return folder == "/Applications" || folder.hasPrefix("/Applications/") || folder == home.appendingPathComponent("Applications").path
-    }
-
     static func set(_ on: Bool) {
         guard !DryRun.isOn else { return journal(on ? J("Night Off would open at login from now on") : J("Night Off would no longer open at login")) }
         do {

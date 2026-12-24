@@ -14701,6 +14701,251 @@
         }
       }
     },
+    "Everything is as on the first day": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything is as on the first day"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Усе як у перший день"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Всё как в первый день"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alles ist wie am ersten Tag"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout est comme au premier jour"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo está como el primer día"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo está como el primer día"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "È tutto come il primo giorno"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Está tudo como no primeiro dia"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Está tudo como no primeiro dia"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alles is zoals op de eerste dag"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wszystko jest jak pierwszego dnia"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Všechno je jako první den"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Všetko je ako v prvý deň"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vse je kot prvi dan"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sve je kao prvog dana"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minden olyan, mint az első napon"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totul este ca în prima zi"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Всичко е като в първия ден"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Όλα είναι όπως την πρώτη μέρα"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Her şey ilk günkü gibi"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allt är som första dagen"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alt er som den første dag"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alt er som den første dagen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaikki on kuin ensimmäisenä päivänä"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kõik on nagu esimesel päeval"
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viss ir kā pirmajā dienā"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viskas kaip pirmą dieną"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tot és com el primer dia"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべて最初の日のままです"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모든 것이 첫날 그대로예요"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一切都和第一天一样"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一切都和第一天一樣"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mọi thứ như ngày đầu tiên"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ทุกอย่างเหมือนวันแรก"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semuanya seperti hari pertama"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semuanya seperti hari pertama"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सब कुछ पहले दिन जैसा है"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كل شيء كما في اليوم الأول"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הכול כמו ביום הראשון"
+          }
+        }
+      }
+    },
     "Fairy Tale": {
       "extractionState": "manual",
       "localizations": {
@@ -37486,6 +37731,496 @@
         }
       }
     },
+    "Reset": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скинути"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сбросить"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zurücksetzen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réinitialiser"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ripristina"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redefinir"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repor"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stel opnieuw in"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyzeruj"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obnovit"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obnoviť"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ponastavi"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resetiraj"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visszaállítás"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resetare"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нулиране"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επαναφορά"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sıfırla"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Återställ"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nulstil"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nullstill"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nollaa"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lähtesta"
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atiestatīt"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atstatyti"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablir"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リセット"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "재설정"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还原"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "รีเซ็ต"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atur Ulang"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set Semula"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "रीसेट करें"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعادة تعيين"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "איפוס"
+          }
+        }
+      }
+    },
+    "Reset everything to factory settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset everything to factory settings"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скинути все до заводських налаштувань"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сбросить всё к заводским настройкам"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alles auf Werkseinstellungen zurücksetzen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout rétablir aux réglages d’usine"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer todo a los ajustes de fábrica"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer todo a la configuración de fábrica"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riporta tutto alle impostazioni di fabbrica"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar tudo para os ajustes de fábrica"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repor tudo para as definições de fábrica"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zet alles terug naar de fabrieksinstellingen"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przywróć wszystko do ustawień fabrycznych"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vrátit vše do továrního nastavení"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vrátiť všetko na výrobné nastavenia"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ponastavi vse na tovarniške nastavitve"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vrati sve na tvorničke postavke"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minden visszaállítása gyári beállításokra"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Readu totul la configurările din fabrică"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Връщане на всичко към фабричните настройки"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επαναφορά όλων στις εργοστασιακές ρυθμίσεις"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Her şeyi fabrika ayarlarına sıfırla"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Återställ allt till fabriksinställningar"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nulstil alt til fabriksindstillingerne"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilbakestill alt til fabrikkinnstillingene"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palauta kaikki tehdasasetuksiin"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lähtesta kõik tehaseseadetele"
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atiestatīt visu uz rūpnīcas iestatījumiem"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atstatyti viską į gamyklinius nustatymus"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restableix-ho tot als valors de fàbrica"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべてを工場出荷時の設定に戻す"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모두 공장 초기 설정으로 재설정"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将一切还原为出厂设置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將一切重置為原廠設定"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại mọi thứ về cài đặt gốc"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "รีเซ็ตทุกอย่างเป็นการตั้งค่าจากโรงงาน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kembalikan semuanya ke pengaturan pabrik"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set semula semuanya kepada seting kilang"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सब कुछ फ़ैक्टरी सेटिंग पर रीसेट करें"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعادة كل شيء إلى إعدادات المصنع"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "איפוס הכול להגדרות היצרן"
+          }
+        }
+      }
+    },
     "Restore after waking up": {
       "extractionState": "manual",
       "localizations": {
@@ -46796,251 +47531,6 @@
         }
       }
     },
-    "The icon has left the Dock so as not to be in the way. You can choose otherwise: General, the red button.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The icon has left the Dock so as not to be in the way. You can choose otherwise: General, the red button."
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Іконка пішла з Dock, щоб не заважати. Можна й інакше: «Загальні», розділ про червону кнопку."
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Значок ушёл из Dock, чтобы не мешать. Можно и иначе: «Основные», раздел про красную кнопку."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Das Symbol hat das Dock verlassen, um nicht im Weg zu sein. Es geht auch anders: „Allgemein“, die rote Taste."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "L’icône a quitté le Dock pour ne pas gêner. Vous pouvez en décider autrement : Général, le bouton rouge."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El icono ha salido del Dock para no estorbar. Puedes elegir otra cosa: General, el botón rojo."
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El ícono salió del Dock para no estorbar. Puedes elegir otra cosa: General, el botón rojo."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "L’icona ha lasciato il Dock per non dare fastidio. Puoi scegliere diversamente: Generali, il pulsante rosso."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "O ícone saiu do Dock para não atrapalhar. Dá para escolher diferente: Geral, o botão vermelho."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "O ícone saiu da Dock para não estorvar. Pode escolher de outra forma: Geral, o botão vermelho."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Het symbool is uit het Dock gegaan om niet in de weg te zitten. Het kan ook anders: Algemeen, de rode knop."
-          }
-        },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ikona zniknęła z Docka, żeby nie przeszkadzać. Możesz wybrać inaczej: Ogólne, czerwony przycisk."
-          }
-        },
-        "cs": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ikona odešla z Docku, aby nepřekážela. Můžete to mít i jinak: Obecné, červené tlačítko."
-          }
-        },
-        "sk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ikona odišla z Docku, aby neprekážala. Môžete to mať aj inak: Všeobecné, červené tlačidlo."
-          }
-        },
-        "sl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ikona je zapustila Dock, da ne bi bila v napoto. Lahko izberete drugače: Splošno, rdeči gumb."
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ikona je napustila Dock da ne smeta. Možete odabrati i drukčije: Općenito, crvena tipka."
-          }
-        },
-        "hu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Az ikon elhagyta a Dockot, hogy ne legyen útban. Másképp is választhat: Általános, a piros gomb."
-          }
-        },
-        "ro": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pictograma a părăsit Dockul ca să nu încurce. Puteți alege altfel: General, butonul roșu."
-          }
-        },
-        "bg": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Иконата напусна Dock, за да не пречи. Може и иначе: „Общи“, червеният бутон."
-          }
-        },
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Το εικονίδιο έφυγε από το Dock για να μην ενοχλεί. Μπορείτε να επιλέξετε αλλιώς: Γενικά, το κόκκινο κουμπί."
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Simge, yolunuza çıkmamak için Dock’tan ayrıldı. Başka türlüsünü de seçebilirsiniz: Genel, kırmızı düğme."
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Symbolen har lämnat Dock för att inte vara i vägen. Du kan välja något annat: Allmänt, den röda knappen."
-          }
-        },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Symbolet har forladt Dock for ikke at være i vejen. Du kan vælge noget andet: Generelt, den røde knap."
-          }
-        },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Symbolet har forlatt Dock for ikke å være i veien. Du kan velge noe annet: Generelt, den røde knappen."
-          }
-        },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kuvake poistui Dockista, ettei se olisi tiellä. Voit valita toisinkin: Yleiset, punainen painike."
-          }
-        },
-        "et": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ikoon lahkus Dockist, et mitte ees olla. Võite valida ka teisiti: Üldine, punane nupp."
-          }
-        },
-        "lv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ikona pameta Dock, lai netraucētu. Var izvēlēties arī citādi: Vispārīgi, sarkanā poga."
-          }
-        },
-        "lt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Piktograma paliko „Dock“, kad netrukdytų. Galite pasirinkti ir kitaip: „Bendrieji“, raudonas mygtukas."
-          }
-        },
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La icona ha sortit del Dock per no fer nosa. Pots triar una altra cosa: General, el botó vermell."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "じゃまにならないよう、アイコンはDockから消えました。変更もできます：「一般」の赤いボタン。"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "방해되지 않도록 아이콘이 Dock을 떠났습니다. 다르게 선택할 수도 있습니다: 일반, 빨간색 버튼."
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "图标离开了程序坞，以免碍事。你也可以另作选择：“通用”，红色按钮。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "圖像離開了Dock，以免礙事。你也可以另作選擇：「一般」，紅色按鈕。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Biểu tượng đã rời Dock để không vướng. Bạn có thể chọn khác: Cài đặt chung, nút màu đỏ."
-          }
-        },
-        "th": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ไอคอนออกจาก Dock แล้วเพื่อไม่ให้เกะกะ คุณเลือกแบบอื่นได้: ทั่วไป ปุ่มสีแดง"
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ikon meninggalkan Dock agar tidak mengganggu. Anda bisa memilih cara lain: Umum, tombol merah."
-          }
-        },
-        "ms": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ikon meninggalkan Dock supaya tidak mengganggu. Anda boleh memilih cara lain: Umum, butang merah."
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "आइकॉन Dock से हट गया है ताकि रास्ते में न आए। आप कुछ और भी चुन सकते हैं: सामान्य, लाल बटन।"
-          }
-        },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "غادرت الأيقونة Dock كي لا تعيقك. يمكنك اختيار غير ذلك: عام، الزر الأحمر."
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "האייקון יצא מה-Dock כדי לא להפריע. אפשר לבחור אחרת: ״כללי״, הכפתור האדום."
-          }
-        }
-      }
-    },
     "The icon in the menu bar is off, so I stay in the Dock.": {
       "extractionState": "manual",
       "localizations": {
@@ -54212,7 +54702,7 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Herstel"
+            "value": "Maak ongedaan"
           }
         },
         "pl": {
@@ -54224,7 +54714,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odvolat akci"
+            "value": "Odvolat"
           }
         },
         "sk": {
@@ -54254,7 +54744,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Infirmați"
+            "value": "Anulare"
           }
         },
         "bg": {
@@ -54296,7 +54786,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peru"
+            "value": "Kumoa"
           }
         },
         "et": {
@@ -54314,13 +54804,13 @@
         "lt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuliuoti"
+            "value": "Atšaukti"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desfés"
+            "value": "Desfer"
           }
         },
         "ja": {
@@ -54362,7 +54852,7 @@
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Urung"
+            "value": "Urungkan"
           }
         },
         "ms": {
@@ -54374,7 +54864,7 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "पहले जैसा करें"
+            "value": "पूर्ववत करें"
           }
         },
         "ar": {
@@ -54386,7 +54876,7 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "ביטול הפעולה האחרונה"
+            "value": "ביטול"
           }
         }
       }

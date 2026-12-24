@@ -21,11 +21,11 @@ import Foundation
     await test("version 2.1: the actions and the buttons of \"Countdown\", the usual order becomes the new one") {
         launch(["durationActions": set(oldOrder, on: ["pause", "wifi", "sleep"]), "clockActions": set(oldOrder, on: ["mute"]),
                 "durationButtons": [600, 60], "additionButtons": [300], "duration": 5415, "theme": "night", "icon": "aurora", "warning": 120, "language": "ru",
-                "lowBattery": true, "lowBatteryLevel": 20, "restoreAfterWake": false, "windowIsOpen": false]) { s in
+                "lowBattery": true, "lowBatteryLevel": 35, "restoreAfterWake": false, "windowIsOpen": false]) { s in
             equal(s.actions.order, NightAction.standardOrder); equal(s.selection, [.sleep, .pause, .wifi])
             equal(s.buttons, [600, 60]); equal(s.ownTime, 5400, "the panel has no seconds")
             equal(s.theme, .nightOff); equal(s.icon, .aurora); equal(s.warning, 120); equal(s.language, .ru)
-            expect(s.sleepsOnLowBattery && !s.restoresAfterWake && !s.isWindowOpen); equal(s.lowBatteryLevel, 20)
+            expect(s.sleepsOnLowBattery && !s.restoresAfterWake && !s.isWindowOpen); equal(s.lowBatteryLevel, 35)
         }
     }
     await test("version 2.1: an order of the user's own is kept") {

@@ -43,6 +43,851 @@
  },
  "versions": [
   {
+   "version": "2.6",
+   "stories": {
+    "en": {
+     "intro": "I asked myself what people need on the first day. It turned out: less of me.",
+     "points": [
+      {
+       "title": "A modest start.",
+       "text": "The red button now leaves the app in the Dock, and it opens together with the Mac only if you ask it to. I used to move in without knocking."
+      },
+      {
+       "title": "Everything as it was.",
+       "text": "In About there is now a red Reset button. One press, and all settings are as on the first day. A pity that Mondays have no such button."
+      },
+      {
+       "title": "Low battery on a slider.",
+       "text": "Choose at what charge the Mac goes to bed. The usual is now 20%: at ten it was already fainting."
+      },
+      {
+       "title": "Fewer words.",
+       "text": "When I go up into the menu bar, I say so in one line, and the settings always open at the first page. It used to be a speech with a bookmark in the middle."
+      }
+     ]
+    },
+    "uk": {
+     "intro": "Я спитав себе, що потрібно людині в перший день. Виявилося, менше мене.",
+     "points": [
+      {
+       "title": "Скромний початок.",
+       "text": "Червона кнопка тепер залишає програму в Dock, а разом із Маком вона відкривається, тільки якщо попросити. Раніше я заселявся без стуку."
+      },
+      {
+       "title": "Усе як було.",
+       "text": "У розділі «Про програму» з’явилася червона кнопка «Скинути». Одне натискання, і всі параметри як у перший день. Шкода, що в понеділка такої немає."
+      },
+      {
+       "title": "Низький заряд на повзунку.",
+       "text": "Сам обери, за якого заряду Маку час спати. Типово тепер 20 %: на десяти він уже непритомнів."
+      },
+      {
+       "title": "Менше слів.",
+       "text": "Коли я йду в рядок меню, кажу про це одним рядком, а параметри завжди відкриваються з першої сторінки. Раніше була промова із закладкою посередині."
+      }
+     ]
+    },
+    "ru": {
+     "intro": "Я спросил себя, что нужно человеку в первый день. Оказалось, поменьше меня.",
+     "points": [
+      {
+       "title": "Скромное начало.",
+       "text": "Красная кнопка теперь оставляет программу в Dock, а вместе с Маком она открывается, только если попросить. Раньше я заселялся без стука."
+      },
+      {
+       "title": "Всё как было.",
+       "text": "В разделе «О программе» появилась красная кнопка «Сбросить». Одно нажатие, и все настройки как в первый день. Жаль, что у понедельника такой нет."
+      },
+      {
+       "title": "Низкий заряд на ползунке.",
+       "text": "Сам выбери, при каком заряде Маку пора спать. По умолчанию теперь 20 %: на десяти он уже падал в обморок."
+      },
+      {
+       "title": "Меньше слов.",
+       "text": "Когда я ухожу в строку меню, говорю об этом одной строчкой, а настройки всегда открываются с первой страницы. Раньше была речь с закладкой посередине."
+      }
+     ]
+    },
+    "de": {
+     "intro": "Ich habe mich gefragt, was man am ersten Tag braucht. Wie sich zeigte: weniger von mir.",
+     "points": [
+      {
+       "title": "Ein bescheidener Anfang.",
+       "text": "Die rote Taste lässt die App jetzt im Dock, und zusammen mit dem Mac öffnet sie sich nur, wenn du es möchtest. Früher bin ich eingezogen, ohne anzuklopfen."
+      },
+      {
+       "title": "Alles wie früher.",
+       "text": "Unter „Info“ gibt es jetzt eine rote Taste „Zurücksetzen“. Einmal drücken, und alle Einstellungen sind wie am ersten Tag. Schade, dass Montage keine solche Taste haben."
+      },
+      {
+       "title": "Leere Batterie mit Regler.",
+       "text": "Wähle selbst, bei welcher Ladung der Mac ins Bett geht. Üblich sind jetzt 20 %: Bei zehn fiel er schon in Ohnmacht."
+      },
+      {
+       "title": "Weniger Worte.",
+       "text": "Wenn ich in die Menüleiste umziehe, sage ich das in einer Zeile, und die Einstellungen öffnen sich immer auf der ersten Seite. Früher war das eine Rede mit Lesezeichen in der Mitte."
+      }
+     ]
+    },
+    "fr": {
+     "intro": "Je me suis demandé ce qu’il faut le premier jour. Réponse : un peu moins de moi.",
+     "points": [
+      {
+       "title": "Un début modeste.",
+       "text": "Le bouton rouge laisse maintenant l’app dans le Dock, et elle ne s’ouvre avec le Mac que si tu le lui demandes. Avant, j’emménageais sans frapper."
+      },
+      {
+       "title": "Tout comme avant.",
+       "text": "Dans « À propos », il y a maintenant un bouton rouge « Réinitialiser ». Un clic, et tous les réglages sont comme au premier jour. Dommage que les lundis n’en aient pas."
+      },
+      {
+       "title": "Batterie faible au curseur.",
+       "text": "Choisis à quel niveau de charge le Mac va se coucher. C’est maintenant 20 % par défaut : à dix, il s’évanouissait déjà."
+      },
+      {
+       "title": "Moins de mots.",
+       "text": "Quand je monte dans la barre des menus, je le dis en une ligne, et les réglages s’ouvrent toujours à la première page. Avant, c’était un discours avec un marque-page au milieu."
+      }
+     ]
+    },
+    "es": {
+     "intro": "Me pregunté qué necesita la gente el primer día. Resultó que menos de mí.",
+     "points": [
+      {
+       "title": "Un comienzo modesto.",
+       "text": "El botón rojo ahora deja la app en el Dock, y solo se abre con el Mac si se lo pides. Antes me instalaba sin llamar a la puerta."
+      },
+      {
+       "title": "Todo como estaba.",
+       "text": "En «Información» hay ahora un botón rojo «Restablecer». Una pulsación y todos los ajustes quedan como el primer día. Lástima que los lunes no lo tengan."
+      },
+      {
+       "title": "Batería baja con regulador.",
+       "text": "Elige con qué carga se va a dormir el Mac. Lo normal ahora es el 20 %: con el diez ya se desmayaba."
+      },
+      {
+       "title": "Menos palabras.",
+       "text": "Cuando subo a la barra de menús, lo digo en una línea, y los ajustes siempre se abren por la primera página. Antes era un discurso con el marcapáginas en medio."
+      }
+     ]
+    },
+    "es-419": {
+     "intro": "Me pregunté qué necesita la gente el primer día. Resultó que menos de mí.",
+     "points": [
+      {
+       "title": "Un comienzo modesto.",
+       "text": "El botón rojo ahora deja la app en el Dock, y solo se abre con la Mac si se lo pides. Antes me instalaba sin tocar la puerta."
+      },
+      {
+       "title": "Todo como estaba.",
+       "text": "En “Información” hay ahora un botón rojo “Restablecer”. Lo presionas una vez y toda la configuración queda como el primer día. Lástima que los lunes no lo tengan."
+      },
+      {
+       "title": "Batería baja con control deslizante.",
+       "text": "Elige con qué carga se va a dormir la Mac. Lo normal ahora es 20%: con diez ya se desmayaba."
+      },
+      {
+       "title": "Menos palabras.",
+       "text": "Cuando subo a la barra de menús, lo digo en una línea, y la configuración siempre se abre en la primera página. Antes era un discurso con el separador en medio."
+      }
+     ]
+    },
+    "it": {
+     "intro": "Mi sono chiesto di cosa c’è bisogno il primo giorno. È venuto fuori: di meno me.",
+     "points": [
+      {
+       "title": "Un inizio modesto.",
+       "text": "Il pulsante rosso ora lascia l’app nel Dock, e l’app si apre insieme al Mac solo se glielo chiedi. Prima mi trasferivo senza bussare."
+      },
+      {
+       "title": "Tutto com’era.",
+       "text": "In “Informazioni” ora c’è un pulsante rosso “Ripristina”. Un clic e tutte le impostazioni sono come il primo giorno. Peccato che i lunedì non ne abbiano uno."
+      },
+      {
+       "title": "Batteria scarica con il cursore.",
+       "text": "Scegli con quanta carica il Mac va a letto. Di solito ora è il 20%: al dieci stava già svenendo."
+      },
+      {
+       "title": "Meno parole.",
+       "text": "Quando salgo nella barra dei menu lo dico in una riga, e le impostazioni si aprono sempre alla prima pagina. Prima era un discorso con il segnalibro a metà."
+      }
+     ]
+    },
+    "pt-BR": {
+     "intro": "Eu me perguntei do que as pessoas precisam no primeiro dia. Descobri: de menos de mim.",
+     "points": [
+      {
+       "title": "Um começo modesto.",
+       "text": "O botão vermelho agora deixa o app no Dock, e ele só abre junto com o Mac se você pedir. Antes eu me mudava sem bater na porta."
+      },
+      {
+       "title": "Tudo como era.",
+       "text": "Em “Sobre” agora há um botão vermelho “Redefinir”. Um clique, e todos os ajustes ficam como no primeiro dia. Pena que as segundas-feiras não tenham um."
+      },
+      {
+       "title": "Bateria fraca no controle deslizante.",
+       "text": "Escolha com quanta carga o Mac vai dormir. O padrão agora é 20%: com dez ele já estava desmaiando."
+      },
+      {
+       "title": "Menos palavras.",
+       "text": "Quando subo para a barra de menus, digo isso em uma linha, e os ajustes sempre abrem na primeira página. Antes era um discurso com o marcador no meio."
+      }
+     ]
+    },
+    "pt-PT": {
+     "intro": "Perguntei-me do que as pessoas precisam no primeiro dia. Afinal era de menos de mim.",
+     "points": [
+      {
+       "title": "Um começo modesto.",
+       "text": "O botão vermelho agora deixa a aplicação na Dock, e ela só abre com o Mac se lhe pedires. Antes eu mudava-me sem bater à porta."
+      },
+      {
+       "title": "Tudo como estava.",
+       "text": "Em “Informações” há agora um botão vermelho “Repor”. Um clique, e todas as definições ficam como no primeiro dia. É pena as segundas-feiras não terem um."
+      },
+      {
+       "title": "Bateria fraca com nivelador.",
+       "text": "Escolhe com que carga o Mac vai dormir. O normal agora são 20%: com dez já desmaiava."
+      },
+      {
+       "title": "Menos palavras.",
+       "text": "Quando subo para a barra de menus, digo-o numa linha, e as definições abrem sempre na primeira página. Antes era um discurso com o marcador a meio."
+      }
+     ]
+    },
+    "nl": {
+     "intro": "Ik vroeg me af wat mensen op de eerste dag nodig hebben. Het antwoord: minder van mij.",
+     "points": [
+      {
+       "title": "Een bescheiden begin.",
+       "text": "De rode knop laat de app nu in het Dock, en hij gaat alleen samen met de Mac open als je erom vraagt. Vroeger trok ik in zonder te kloppen."
+      },
+      {
+       "title": "Alles zoals het was.",
+       "text": "In ‘Info’ staat nu een rode knop ‘Stel opnieuw in’. Eén klik, en alle instellingen zijn zoals op de eerste dag. Jammer dat maandagen zo’n knop niet hebben."
+      },
+      {
+       "title": "Batterij bijna leeg, met schuifknop.",
+       "text": "Kies zelf bij welke lading de Mac naar bed gaat. Standaard is dat nu 20%: bij tien viel hij al flauw."
+      },
+      {
+       "title": "Minder woorden.",
+       "text": "Als ik naar de menubalk verhuis, zeg ik dat in één regel, en de instellingen gaan altijd open op de eerste pagina. Vroeger was het een toespraak met een boekenlegger halverwege."
+      }
+     ]
+    },
+    "pl": {
+     "intro": "Zadałem sobie pytanie, czego człowiek potrzebuje pierwszego dnia. Okazało się, że mniej mnie.",
+     "points": [
+      {
+       "title": "Skromny początek.",
+       "text": "Czerwony przycisk zostawia teraz aplikację w Docku, a razem z Makiem otwiera się ona tylko wtedy, gdy o to poprosisz. Dawniej wprowadzałem się bez pukania."
+      },
+      {
+       "title": "Wszystko jak było.",
+       "text": "W „O programie” jest teraz czerwony przycisk „Wyzeruj”. Jedno kliknięcie i wszystkie ustawienia są jak pierwszego dnia. Szkoda, że poniedziałki takiego nie mają."
+      },
+      {
+       "title": "Niski poziom baterii na suwaku.",
+       "text": "Sam wybierz, przy jakim naładowaniu Mac idzie spać. Zwykle jest to teraz 20%: przy dziesięciu już mdlał."
+      },
+      {
+       "title": "Mniej słów.",
+       "text": "Kiedy przenoszę się na pasek menu, mówię o tym w jednej linijce, a ustawienia zawsze otwierają się na pierwszej stronie. Dawniej była to przemowa z zakładką w środku."
+      }
+     ]
+    },
+    "cs": {
+     "intro": "Zeptal jsem se sám sebe, co člověk potřebuje první den. Ukázalo se, že míň mě.",
+     "points": [
+      {
+       "title": "Skromný začátek.",
+       "text": "Červené tlačítko teď nechává aplikaci v Docku a spolu s Macem se otevře, jen když ji o to požádáš. Dřív jsem se stěhoval dovnitř bez zaklepání."
+      },
+      {
+       "title": "Všechno jako dřív.",
+       "text": "V části „O aplikaci“ je teď červené tlačítko „Obnovit“. Jedno stisknutí a celé nastavení je jako první den. Škoda, že pondělky takové nemají."
+      },
+      {
+       "title": "Slabá baterie na posuvníku.",
+       "text": "Sám si vyber, při jakém nabití jde Mac spát. Obvykle je to teď 20 %: při deseti už omdléval."
+      },
+      {
+       "title": "Míň slov.",
+       "text": "Když se stěhuju do řádku nabídek, řeknu to jednou větou a nastavení se vždycky otevře na první stránce. Dřív to byl proslov se záložkou uprostřed."
+      }
+     ]
+    },
+    "sk": {
+     "intro": "Spýtal som sa sám seba, čo človek potrebuje v prvý deň. Ukázalo sa, že menej mňa.",
+     "points": [
+      {
+       "title": "Skromný začiatok.",
+       "text": "Červené tlačidlo teraz necháva apku v Docku a spolu s Macom sa otvorí, len ak ju o to požiadaš. Kedysi som sa nasťahoval bez zaklopania."
+      },
+      {
+       "title": "Všetko ako predtým.",
+       "text": "V časti „O apke“ je teraz červené tlačidlo „Obnoviť“. Jedno stlačenie a všetky nastavenia sú ako v prvý deň. Škoda, že pondelky také nemajú."
+      },
+      {
+       "title": "Slabá batéria na posuvníku.",
+       "text": "Sám si vyber, pri akom nabití ide Mac spať. Zvyčajne je to teraz 20 %: pri desiatich už odpadával."
+      },
+      {
+       "title": "Menej slov.",
+       "text": "Keď sa sťahujem do lišty, poviem to jednou vetou a nastavenia sa vždy otvoria na prvej strane. Kedysi to bol prejav so záložkou uprostred."
+      }
+     ]
+    },
+    "sl": {
+     "intro": "Vprašal sem se, kaj človek potrebuje prvi dan. Izkazalo se je, da manj mene.",
+     "points": [
+      {
+       "title": "Skromen začetek.",
+       "text": "Rdeči gumb zdaj pusti aplikacijo v Docku, skupaj z Macom pa se odpre samo, če jo prosiš. Včasih sem se vselil brez trkanja."
+      },
+      {
+       "title": "Vse, kot je bilo.",
+       "text": "V razdelku »O aplikaciji« je zdaj rdeč gumb »Ponastavi«. En pritisk in vse nastavitve so kot prvi dan. Škoda, da ga ponedeljki nimajo."
+      },
+      {
+       "title": "Skoraj prazna baterija na drsniku.",
+       "text": "Sam izberi, pri kakšni napolnjenosti gre Mac spat. Običajno je zdaj 20 %: pri desetih je že omedleval."
+      },
+      {
+       "title": "Manj besed.",
+       "text": "Ko se preselim v menijsko vrstico, to povem v eni vrstici, nastavitve pa se vedno odprejo na prvi strani. Včasih je bil to govor z zaznamkom na sredini."
+      }
+     ]
+    },
+    "hr": {
+     "intro": "Pitao sam se što čovjek treba prvog dana. Pokazalo se: manje mene.",
+     "points": [
+      {
+       "title": "Skroman početak.",
+       "text": "Crvena tipka sada ostavlja aplikaciju u Docku, a zajedno s Macom otvara se samo ako je zamoliš. Prije sam se useljavao bez kucanja."
+      },
+      {
+       "title": "Sve kako je bilo.",
+       "text": "U odjeljku „O aplikaciji” sada je crvena tipka „Resetiraj”. Jedan pritisak i sve su postavke kao prvog dana. Šteta što ponedjeljci nemaju takvu."
+      },
+      {
+       "title": "Slaba baterija na klizaču.",
+       "text": "Sam odaberi pri kojoj napunjenosti Mac ide spavati. Uobičajeno je sada 20 %: na deset se već onesvještavao."
+      },
+      {
+       "title": "Manje riječi.",
+       "text": "Kad odem na traku s izbornicima, kažem to u jednom retku, a postavke se uvijek otvaraju na prvoj stranici. Prije je to bio govor s oznakom na sredini."
+      }
+     ]
+    },
+    "hu": {
+     "intro": "Feltettem magamnak a kérdést, mire van szükség az első napon. Kiderült: kevesebbre belőlem.",
+     "points": [
+      {
+       "title": "Szerény kezdet.",
+       "text": "A piros gomb mostantól a Dockban hagyja az appot, és az csak akkor nyílik meg a Mackel együtt, ha kéred. Régen kopogás nélkül költöztem be."
+      },
+      {
+       "title": "Minden a régi.",
+       "text": "A „Névjegy” alatt van most egy piros „Visszaállítás” gomb. Egy kattintás, és minden beállítás olyan, mint az első napon. Kár, hogy a hétfőknek nincs ilyenjük."
+      },
+      {
+       "title": "Alacsony töltöttség csúszkán.",
+       "text": "Válaszd ki, milyen töltöttségnél menjen aludni a Mac. Az alapérték most 20%: tíznél már ájuldozott."
+      },
+      {
+       "title": "Kevesebb szó.",
+       "text": "Amikor felköltözöm a menüsorba, egyetlen sorban szólok, a beállítások pedig mindig az első oldalon nyílnak meg. Régen ez egy beszéd volt, könyvjelzővel a közepén."
+      }
+     ]
+    },
+    "ro": {
+     "intro": "M-am întrebat de ce are nevoie omul în prima zi. S-a dovedit că de mai puțin din mine.",
+     "points": [
+      {
+       "title": "Un început modest.",
+       "text": "Butonul roșu lasă acum aplicația în Dock, iar ea se deschide odată cu Mac-ul doar dacă i-o ceri. Înainte mă mutam fără să bat la ușă."
+      },
+      {
+       "title": "Totul ca înainte.",
+       "text": "În „Despre” există acum un buton roșu, „Resetare”. O apăsare și toate configurările sunt ca în prima zi. Păcat că zilele de luni nu au așa ceva."
+      },
+      {
+       "title": "Baterie slabă pe glisor.",
+       "text": "Alege la ce nivel de încărcare merge Mac-ul la culcare. Valoarea obișnuită este acum 20%: la zece deja leșina."
+      },
+      {
+       "title": "Mai puține cuvinte.",
+       "text": "Când urc în bara de meniu, o spun într-un singur rând, iar configurările se deschid mereu la prima pagină. Înainte era un discurs cu semnul de carte la mijloc."
+      }
+     ]
+    },
+    "bg": {
+     "intro": "Попитах се от какво има нужда човек в първия ден. Оказа се: от по-малко от мен.",
+     "points": [
+      {
+       "title": "Скромно начало.",
+       "text": "Червеният бутон вече оставя приложението в Dock, а заедно с Mac то се отваря само ако го помолиш. Преди се нанасях, без да почукам."
+      },
+      {
+       "title": "Всичко както беше.",
+       "text": "В „Относно“ вече има червен бутон „Нулиране“. Едно натискане и всички настройки са като в първия ден. Жалко, че понеделниците нямат такъв."
+      },
+      {
+       "title": "Изтощена батерия с плъзгач.",
+       "text": "Избери сам при какъв заряд Mac да си ляга. Обичайното вече е 20%: на десет той вече припадаше."
+      },
+      {
+       "title": "По-малко думи.",
+       "text": "Когато се качвам в лентата с менюта, го казвам на един ред, а настройките винаги се отварят на първата страница. Преди беше реч с отбелязка по средата."
+      }
+     ]
+    },
+    "el": {
+     "intro": "Αναρωτήθηκα τι χρειάζεται κανείς την πρώτη μέρα. Αποδείχτηκε: λιγότερο από μένα.",
+     "points": [
+      {
+       "title": "Ένα σεμνό ξεκίνημα.",
+       "text": "Το κόκκινο κουμπί αφήνει πια την εφαρμογή στο Dock, και ανοίγει μαζί με το Mac μόνο αν της το ζητήσεις. Παλιά μετακόμιζα χωρίς να χτυπήσω την πόρτα."
+      },
+      {
+       "title": "Όλα όπως ήταν.",
+       "text": "Στις «Πληροφορίες» υπάρχει τώρα ένα κόκκινο κουμπί «Επαναφορά». Ένα πάτημα και όλες οι ρυθμίσεις είναι όπως την πρώτη μέρα. Κρίμα που οι Δευτέρες δεν έχουν τέτοιο."
+      },
+      {
+       "title": "Χαμηλή μπαταρία με ρυθμιστικό.",
+       "text": "Διάλεξε με πόση φόρτιση πηγαίνει το Mac για ύπνο. Το συνηθισμένο είναι τώρα 20%: στο δέκα λιποθυμούσε ήδη."
+      },
+      {
+       "title": "Λιγότερα λόγια.",
+       "text": "Όταν ανεβαίνω στη γραμμή μενού, το λέω σε μία γραμμή, και οι ρυθμίσεις ανοίγουν πάντα στην πρώτη σελίδα. Παλιά ήταν ολόκληρος λόγος με σελιδοδείκτη στη μέση."
+      }
+     ]
+    },
+    "tr": {
+     "intro": "Kendime insanın ilk gün neye ihtiyacı olduğunu sordum. Meğer benden biraz daha azına.",
+     "points": [
+      {
+       "title": "Mütevazı bir başlangıç.",
+       "text": "Kırmızı düğme artık uygulamayı Dock’ta bırakıyor ve uygulama Mac ile birlikte yalnızca sen istersen açılıyor. Eskiden kapıyı çalmadan taşınırdım."
+      },
+      {
+       "title": "Her şey eskisi gibi.",
+       "text": "“Hakkında” bölümünde artık kırmızı bir “Sıfırla” düğmesi var. Bir kez bas, bütün ayarlar ilk günkü gibi olsun. Yazık ki pazartesilerin böyle bir düğmesi yok."
+      },
+      {
+       "title": "Pil azaldığında: artık sürgülü.",
+       "text": "Mac’in hangi şarjda uyumaya gideceğini seç. Olağan değer artık %20: onda çoktan bayılıyordu."
+      },
+      {
+       "title": "Daha az söz.",
+       "text": "Menü çubuğuna çıktığımda bunu tek satırda söylüyorum, ayarlar da hep ilk sayfadan açılıyor. Eskiden bu, ortasında ayraç olan bir konuşmaydı."
+      }
+     ]
+    },
+    "sv": {
+     "intro": "Jag frågade mig vad man behöver första dagen. Det visade sig: mindre av mig.",
+     "points": [
+      {
+       "title": "En blygsam start.",
+       "text": "Den röda knappen lämnar nu appen i Dock, och den öppnas tillsammans med datorn bara om du ber om det. Förr flyttade jag in utan att knacka."
+      },
+      {
+       "title": "Allt som förut.",
+       "text": "Under ”Om” finns nu en röd knapp, ”Återställ”. Ett tryck, och alla inställningar är som första dagen. Synd att måndagar inte har någon sådan."
+      },
+      {
+       "title": "Låg batterinivå med reglage.",
+       "text": "Välj vid vilken laddning datorn går och lägger sig. Det vanliga är nu 20 %: vid tio svimmade den redan."
+      },
+      {
+       "title": "Färre ord.",
+       "text": "När jag går upp i menyraden säger jag det på en rad, och inställningarna öppnas alltid på första sidan. Förr var det ett tal med bokmärke i mitten."
+      }
+     ]
+    },
+    "da": {
+     "intro": "Jeg spurgte mig selv, hvad man har brug for den første dag. Det viste sig: mindre af mig.",
+     "points": [
+      {
+       "title": "En beskeden start.",
+       "text": "Den røde knap lader nu appen blive i Dock, og den åbner kun sammen med din Mac, hvis du beder om det. Før flyttede jeg ind uden at banke på."
+      },
+      {
+       "title": "Alt, som det var.",
+       "text": "Under “Om” er der nu en rød knap, “Nulstil”. Ét tryk, og alle indstillinger er som den første dag. Ærgerligt, at mandage ikke har sådan en."
+      },
+      {
+       "title": "Lavt batteri med mærke.",
+       "text": "Vælg, ved hvilken opladning din Mac går i seng. Det normale er nu 20 %: Ved ti var den allerede ved at besvime."
+      },
+      {
+       "title": "Færre ord.",
+       "text": "Når jeg går op i menulinjen, siger jeg det på én linje, og indstillingerne åbner altid på første side. Før var det en tale med et bogmærke i midten."
+      }
+     ]
+    },
+    "nb": {
+     "intro": "Jeg spurte meg selv hva man trenger den første dagen. Det viste seg: mindre av meg.",
+     "points": [
+      {
+       "title": "En beskjeden start.",
+       "text": "Den røde knappen lar nå appen bli i Dock, og den åpnes sammen med Macen bare hvis du ber om det. Før flyttet jeg inn uten å banke på."
+      },
+      {
+       "title": "Alt som før.",
+       "text": "Under «Om» finnes det nå en rød knapp, «Nullstill». Ett trykk, og alle innstillinger er som den første dagen. Synd at mandager ikke har en slik."
+      },
+      {
+       "title": "Lavt batterinivå med skyveknapp.",
+       "text": "Velg ved hvilken lading Macen går og legger seg. Det vanlige er nå 20 %: Ved ti holdt den allerede på å besvime."
+      },
+      {
+       "title": "Færre ord.",
+       "text": "Når jeg går opp i menylinjen, sier jeg det på én linje, og innstillingene åpnes alltid på første side. Før var det en tale med bokmerke i midten."
+      }
+     ]
+    },
+    "fi": {
+     "intro": "Kysyin itseltäni, mitä ihminen tarvitsee ensimmäisenä päivänä. Selvisi: vähemmän minua.",
+     "points": [
+      {
+       "title": "Vaatimaton alku.",
+       "text": "Punainen painike jättää apin nyt Dockiin, ja se avautuu Macin mukana vain, jos pyydät. Ennen muutin sisään koputtamatta."
+      },
+      {
+       "title": "Kaikki kuten ennen.",
+       "text": "Tietoja-kohdassa on nyt punainen Nollaa-painike. Yksi painallus, ja kaikki asetukset ovat kuin ensimmäisenä päivänä. Harmi, ettei maanantailla ole sellaista."
+      },
+      {
+       "title": "Vähissä oleva virta liukusäätimellä.",
+       "text": "Valitse, millä varauksella Mac menee nukkumaan. Tavallinen on nyt 20 %: kymmenessä se jo pyörtyili."
+      },
+      {
+       "title": "Vähemmän sanoja.",
+       "text": "Kun siirryn valikkoriville, sanon sen yhdellä rivillä, ja asetukset avautuvat aina ensimmäiseltä sivulta. Ennen se oli puhe, jossa oli kirjanmerkki puolivälissä."
+      }
+     ]
+    },
+    "et": {
+     "intro": "Küsisin endalt, mida inimene esimesel päeval vajab. Selgus: vähem mind.",
+     "points": [
+      {
+       "title": "Tagasihoidlik algus.",
+       "text": "Punane nupp jätab rakenduse nüüd Docki ja koos Maciga avaneb see ainult siis, kui sa palud. Varem kolisin sisse koputamata."
+      },
+      {
+       "title": "Kõik nagu enne.",
+       "text": "Jaotises „Teave“ on nüüd punane nupp „Lähtesta“. Üks vajutus ja kõik seaded on nagu esimesel päeval. Kahju, et esmaspäevadel sellist pole."
+      },
+      {
+       "title": "Madal akutase liuguril.",
+       "text": "Vali ise, millise laetuse juures Mac magama läheb. Tavaline on nüüd 20%: kümne juures ta juba minestas."
+      },
+      {
+       "title": "Vähem sõnu.",
+       "text": "Kui ma menüüribale lähen, ütlen seda ühe reaga, ja seaded avanevad alati esimeselt lehelt. Varem oli see kõne, järjehoidja keskel."
+      }
+     ]
+    },
+    "lv": {
+     "intro": "Es sev pajautāju, kas cilvēkam vajadzīgs pirmajā dienā. Izrādījās: mazāk manis.",
+     "points": [
+      {
+       "title": "Pieticīgs sākums.",
+       "text": "Sarkanā poga tagad atstāj lietotni Dock, un kopā ar Mac tā atveras tikai tad, ja to palūdz. Agrāk es ievācos, nepieklauvējis."
+      },
+      {
+       "title": "Viss, kā bija.",
+       "text": "Sadaļā “Par lietotni” tagad ir sarkana poga “Atiestatīt”. Viens spiediens, un visi iestatījumi ir kā pirmajā dienā. Žēl, ka pirmdienām tādas nav."
+      },
+      {
+       "title": "Zems uzlādes līmenis ar slīdni.",
+       "text": "Pats izvēlies, pie kādas uzlādes Mac iet gulēt. Parasti tagad ir 20%: pie desmit tas jau ģība."
+      },
+      {
+       "title": "Mazāk vārdu.",
+       "text": "Kad pāreju uz izvēlņu joslu, es to pasaku vienā rindā, un iestatījumi vienmēr atveras pirmajā lapā. Agrāk tā bija runa ar grāmatzīmi vidū."
+      }
+     ]
+    },
+    "lt": {
+     "intro": "Paklausiau savęs, ko žmogui reikia pirmą dieną. Pasirodė: mažiau manęs.",
+     "points": [
+      {
+       "title": "Kukli pradžia.",
+       "text": "Raudonas mygtukas dabar palieka programą „Dock“, o kartu su „Mac“ ji atsidaro tik tada, jei paprašai. Anksčiau įsikraustydavau nepasibeldęs."
+      },
+      {
+       "title": "Viskas, kaip buvo.",
+       "text": "Skiltyje „Apie“ dabar yra raudonas mygtukas „Atstatyti“. Vienas paspaudimas, ir visi nustatymai kaip pirmą dieną. Gaila, kad pirmadieniai tokio neturi."
+      },
+      {
+       "title": "Žemas įkrovos lygis su slankikliu.",
+       "text": "Pats pasirink, kiek įkrautas „Mac“ eina miegoti. Įprasta dabar yra 20 %: ties dešimčia jis jau alpdavo."
+      },
+      {
+       "title": "Mažiau žodžių.",
+       "text": "Kai persikeliu į meniu juostą, pasakau tai viena eilute, o nustatymai visada atsidaro nuo pirmo puslapio. Anksčiau tai buvo kalba su skirtuku viduryje."
+      }
+     ]
+    },
+    "ca": {
+     "intro": "Em vaig preguntar què necessita la gent el primer dia. Va resultar que menys de mi.",
+     "points": [
+      {
+       "title": "Un començament modest.",
+       "text": "El botó vermell ara deixa l’app al Dock, i només s’obre amb el Mac si l’hi demanes. Abans m’instal·lava sense trucar a la porta."
+      },
+      {
+       "title": "Tot com estava.",
+       "text": "A «Informació» ara hi ha un botó vermell «Restablir». Un clic i tota la configuració queda com el primer dia. Llàstima que els dilluns no en tinguin."
+      },
+      {
+       "title": "Bateria baixa amb regulador.",
+       "text": "Tria amb quina càrrega se’n va a dormir el Mac. El normal ara és el 20%: amb el deu ja es desmaiava."
+      },
+      {
+       "title": "Menys paraules.",
+       "text": "Quan pujo a la barra de menús, ho dic en una línia, i la configuració sempre s’obre per la primera pàgina. Abans era un discurs amb el punt de llibre al mig."
+      }
+     ]
+    },
+    "ja": {
+     "intro": "最初の日に必要なものは何か、考えてみました。答えは、わたしの出番を減らすことでした。",
+     "points": [
+      {
+       "title": "控えめな始まり。",
+       "text": "赤いボタンを押しても、アプリはDockに残ります。Macと一緒に開くのは、頼まれたときだけです。前はノックもせずに引っ越してきていました。"
+      },
+      {
+       "title": "すべて元どおり。",
+       "text": "「情報」に赤い「リセット」ボタンができました。一度押すだけで、すべての設定が最初の日に戻ります。月曜日にもあればいいのに。"
+      },
+      {
+       "title": "バッテリー残量低下はスライダで。",
+       "text": "残量が何パーセントになったらMacが眠るかを選べます。標準は20%になりました。10%ではもう気を失いかけていました。"
+      },
+      {
+       "title": "言葉は少なめに。",
+       "text": "メニューバーに移るときは、一行だけでお知らせします。設定はいつも最初のページから開きます。前は、途中にしおりを挟んだ演説でした。"
+      }
+     ]
+    },
+    "ko": {
+     "intro": "첫날에 무엇이 필요할지 스스로에게 물어봤어요. 답은 제가 조금 덜 나서는 거였어요.",
+     "points": [
+      {
+       "title": "겸손한 시작.",
+       "text": "이제 빨간색 버튼을 눌러도 앱은 Dock에 남아요. Mac과 함께 열리는 건 부탁받았을 때뿐이고요. 예전에는 노크도 없이 이사 왔거든요."
+      },
+      {
+       "title": "모두 예전처럼.",
+       "text": "‘정보’에 빨간색 ‘재설정’ 버튼이 생겼어요. 한 번만 누르면 모든 설정이 첫날로 돌아가요. 월요일에도 이런 버튼이 있으면 좋을 텐데요."
+      },
+      {
+       "title": "배터리 부족은 슬라이더로.",
+       "text": "배터리가 얼마나 남았을 때 Mac이 자러 갈지 직접 골라요. 이제 기본값은 20%예요. 10%에서는 이미 쓰러지기 직전이었거든요."
+      },
+      {
+       "title": "말은 더 짧게.",
+       "text": "메뉴 막대로 옮겨 갈 때 한 줄로만 말하고, 설정은 항상 첫 페이지부터 열려요. 예전에는 중간에 책갈피를 꽂아 둔 연설이었어요."
+      }
+     ]
+    },
+    "zh-Hans": {
+     "intro": "我问自己，人们第一天需要什么。答案是：少一点我。",
+     "points": [
+      {
+       "title": "低调的开始。",
+       "text": "现在点红色按钮，App会留在程序坞；只有你要求，它才会随Mac一起打开。以前我都是不敲门就搬进来的。"
+      },
+      {
+       "title": "一切如初。",
+       "text": "“关于”里多了一个红色的“还原”按钮。点一下，所有设置就回到第一天。可惜星期一没有这样的按钮。"
+      },
+      {
+       "title": "用滑块设置低电量。",
+       "text": "由你决定Mac在电量剩多少时去睡觉。现在默认是20%：到10%时它早就晕过去了。"
+      },
+      {
+       "title": "少说几句。",
+       "text": "我搬到菜单栏时，只用一行字告诉你；设置也总是从第一页打开。以前那可是一篇中间还夹着书签的演讲。"
+      }
+     ]
+    },
+    "zh-Hant": {
+     "intro": "我問自己，人們第一天需要什麼。答案是：少一點我。",
+     "points": [
+      {
+       "title": "低調的開始。",
+       "text": "現在按紅色按鈕，App會留在Dock；只有你要求，它才會隨Mac一起打開。以前我都是不敲門就搬進來的。"
+      },
+      {
+       "title": "一切如初。",
+       "text": "「關於」裡多了一個紅色的「重置」按鈕。按一下，所有設定就回到第一天。可惜星期一沒有這樣的按鈕。"
+      },
+      {
+       "title": "用滑桿設定低電量。",
+       "text": "由你決定Mac在電量剩多少時去睡覺。現在預設是20%：到10%時它早就暈過去了。"
+      },
+      {
+       "title": "少說幾句。",
+       "text": "我搬到選單列時，只用一行字告訴你；設定也總是從第一頁打開。以前那可是一篇中間還夾著書籤的演講。"
+      }
+     ]
+    },
+    "vi": {
+     "intro": "Tôi tự hỏi người ta cần gì trong ngày đầu tiên. Hóa ra là bớt tôi đi một chút.",
+     "points": [
+      {
+       "title": "Khởi đầu khiêm tốn.",
+       "text": "Giờ nút màu đỏ để ứng dụng ở lại trong Dock, và nó chỉ mở cùng máy Mac khi bạn yêu cầu. Trước đây tôi dọn vào mà không gõ cửa."
+      },
+      {
+       "title": "Mọi thứ như cũ.",
+       "text": "Trong mục “Giới thiệu” giờ có nút “Đặt lại” màu đỏ. Bấm một lần là mọi cài đặt trở về như ngày đầu tiên. Tiếc là thứ Hai không có nút như vậy."
+      },
+      {
+       "title": "Pin yếu có thanh trượt.",
+       "text": "Hãy chọn mức pin mà máy Mac sẽ đi ngủ. Mặc định giờ là 20%: ở mức mười, nó đã ngất rồi."
+      },
+      {
+       "title": "Ít lời hơn.",
+       "text": "Khi chuyển lên thanh menu, tôi báo bằng một dòng, còn cài đặt luôn mở ở trang đầu tiên. Trước đây đó là cả một bài phát biểu có kẹp dấu trang ở giữa."
+      }
+     ]
+    },
+    "th": {
+     "intro": "ผมถามตัวเองว่าวันแรกคนเราต้องการอะไร คำตอบคือ ให้ผมน้อยลงหน่อย",
+     "points": [
+      {
+       "title": "เริ่มต้นอย่างถ่อมตัว",
+       "text": "ตอนนี้ปุ่มสีแดงจะปล่อยให้แอปอยู่ใน Dock และแอปจะเปิดพร้อม Mac ก็ต่อเมื่อคุณขอเท่านั้น เมื่อก่อนผมย้ายเข้ามาโดยไม่เคาะประตู"
+      },
+      {
+       "title": "ทุกอย่างเหมือนเดิม",
+       "text": "ใน “เกี่ยวกับ” มีปุ่มสีแดง “รีเซ็ต” แล้ว กดครั้งเดียว การตั้งค่าทั้งหมดก็กลับไปเหมือนวันแรก เสียดายที่วันจันทร์ไม่มีปุ่มแบบนี้"
+      },
+      {
+       "title": "แบตเตอรี่ต่ำ ปรับด้วยแถบเลื่อน",
+       "text": "เลือกเองได้ว่าจะให้ Mac เข้านอนตอนแบตเตอรี่เหลือเท่าไร ค่าปกติตอนนี้คือ 20% เพราะพอถึงสิบมันก็เป็นลมไปแล้ว"
+      },
+      {
+       "title": "พูดน้อยลง",
+       "text": "พอผมย้ายไปแถบเมนู ผมจะบอกแค่บรรทัดเดียว ส่วนการตั้งค่าจะเปิดที่หน้าแรกเสมอ เมื่อก่อนมันเป็นสุนทรพจน์ที่มีที่คั่นหนังสืออยู่ตรงกลาง"
+      }
+     ]
+    },
+    "id": {
+     "intro": "Saya bertanya pada diri sendiri, apa yang dibutuhkan orang di hari pertama. Ternyata: lebih sedikit saya.",
+     "points": [
+      {
+       "title": "Awal yang sederhana.",
+       "text": "Tombol merah kini membiarkan app tetap di Dock, dan app hanya terbuka bersama Mac kalau kamu memintanya. Dulu saya pindah masuk tanpa mengetuk pintu."
+      },
+      {
+       "title": "Semuanya seperti semula.",
+       "text": "Di “Mengenai” kini ada tombol merah “Atur Ulang”. Sekali tekan, semua pengaturan kembali seperti hari pertama. Sayang hari Senin tidak punya tombol seperti itu."
+      },
+      {
+       "title": "Baterai lemah dengan penggeser.",
+       "text": "Pilih sendiri pada daya berapa Mac pergi tidur. Biasanya sekarang 20%: di angka sepuluh ia sudah pingsan."
+      },
+      {
+       "title": "Lebih sedikit kata.",
+       "text": "Saat naik ke bar menu, saya memberi tahu dengan satu baris saja, dan pengaturan selalu terbuka di halaman pertama. Dulu itu pidato dengan pembatas buku di tengahnya."
+      }
+     ]
+    },
+    "ms": {
+     "intro": "Saya tanya diri sendiri, apa yang orang perlukan pada hari pertama. Rupanya: kurangkan sedikit saya.",
+     "points": [
+      {
+       "title": "Permulaan yang sederhana.",
+       "text": "Butang merah kini membiarkan app kekal dalam Dock, dan app hanya dibuka bersama Mac jika anda memintanya. Dahulu saya berpindah masuk tanpa mengetuk pintu."
+      },
+      {
+       "title": "Semuanya seperti dahulu.",
+       "text": "Dalam “Perihal” kini ada butang merah “Set Semula”. Sekali tekan, semua seting kembali seperti hari pertama. Sayangnya hari Isnin tiada butang begitu."
+      },
+      {
+       "title": "Bateri lemah dengan gelangsar.",
+       "text": "Pilih sendiri pada cas berapa Mac pergi tidur. Lazimnya kini 20%: pada sepuluh ia sudah pengsan."
+      },
+      {
+       "title": "Kurang kata-kata.",
+       "text": "Apabila naik ke bar menu, saya memberitahu dalam satu baris sahaja, dan seting sentiasa dibuka pada halaman pertama. Dahulu itu satu ucapan dengan penanda buku di tengah-tengahnya."
+      }
+     ]
+    },
+    "hi": {
+     "intro": "मैंने ख़ुद से पूछा कि पहले दिन लोगों को क्या चाहिए। जवाब मिला: थोड़ा कम मैं।",
+     "points": [
+      {
+       "title": "सादगी भरी शुरुआत।",
+       "text": "लाल बटन अब ऐप को Dock में ही रहने देता है, और वह Mac के साथ तभी खुलता है जब आप कहें। पहले मैं बिना दरवाज़ा खटखटाए रहने आ जाता था।"
+      },
+      {
+       "title": "सब कुछ पहले जैसा।",
+       "text": "“परिचय” में अब “रीसेट करें” नाम का लाल बटन है। एक बार दबाइए और सारी सेटिंग पहले दिन जैसी हो जाती है। अफ़सोस, सोमवार के पास ऐसा बटन नहीं है।"
+      },
+      {
+       "title": "कम बैटरी के लिए स्लाइडर।",
+       "text": "ख़ुद चुनिए कि कितने चार्ज पर Mac सोने जाए। अब आम तौर पर 20% है: दस पर तो वह बेहोश होने लगता था।"
+      },
+      {
+       "title": "कम शब्द।",
+       "text": "जब मैं मेनू बार में जाता हूँ, तो एक ही पंक्ति में बता देता हूँ, और सेटिंग हमेशा पहले पेज पर खुलती है। पहले यह बीच में बुकमार्क लगा हुआ पूरा भाषण था।"
+      }
+     ]
+    },
+    "ar": {
+     "intro": "سألت نفسي ما الذي يحتاجه المرء في اليوم الأول. واتضح أنه يحتاج إلى القليل مني.",
+     "points": [
+      {
+       "title": "بداية متواضعة.",
+       "text": "الزر الأحمر يُبقي التطبيق الآن في Dock، ولا يُفتح مع الـ Mac إلا إذا طلبت ذلك. كنت في السابق أنتقل للسكن دون أن أطرق الباب."
+      },
+      {
+       "title": "كل شيء كما كان.",
+       "text": "في قسم «حول» يوجد الآن زر أحمر «إعادة تعيين». ضغطة واحدة وتعود كل الإعدادات كما في اليوم الأول. من المؤسف أن أيام الاثنين لا تملك زرًا كهذا."
+      },
+      {
+       "title": "شحن منخفض بشريط تمرير.",
+       "text": "اختر عند أي نسبة شحن يذهب الـ Mac إلى النوم. المعتاد الآن هو 20%: عند العشرة كان يُغمى عليه."
+      },
+      {
+       "title": "كلام أقل.",
+       "text": "عندما أصعد إلى شريط القائمة أقول ذلك في سطر واحد، وتُفتح الإعدادات دائمًا من صفحتها الأولى. كان ذلك في السابق خطابًا فيه إشارة مرجعية في المنتصف."
+      }
+     ]
+    },
+    "he": {
+     "intro": "שאלתי את עצמי מה צריך ביום הראשון. התברר: פחות ממני.",
+     "points": [
+      {
+       "title": "התחלה צנועה.",
+       "text": "הכפתור האדום משאיר עכשיו את היישום ב-Dock, והוא נפתח יחד עם ה-Mac רק אם מבקשים. פעם הייתי עובר לגור בלי לדפוק בדלת."
+      },
+      {
+       "title": "הכול כמו שהיה.",
+       "text": "תחת ״מידע״ יש עכשיו כפתור אדום, ״איפוס״. לחיצה אחת, וכל ההגדרות כמו ביום הראשון. חבל שלימי שני אין כפתור כזה."
+      },
+      {
+       "title": "סוללה חלשה עם מחוון.",
+       "text": "אפשר לבחור באיזו טעינה ה-Mac הולך לישון. הרגיל עכשיו הוא 20%: בעשרה הוא כבר היה מתעלף."
+      },
+      {
+       "title": "פחות מילים.",
+       "text": "כשאני עולה לשורת התפריטים, אני אומר את זה בשורה אחת, וההגדרות נפתחות תמיד בעמוד הראשון. פעם זה היה נאום עם סימנייה באמצע."
+      }
+     ]
+    }
+   }
+  },
+  {
    "version": "2.5",
    "stories": {
     "en": {

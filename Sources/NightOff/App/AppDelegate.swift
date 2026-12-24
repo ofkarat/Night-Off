@@ -31,7 +31,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
                                                        openSettings: { [weak self] in self?.showSettings(nil) })
     private lazy var warning = PlateController(settings: settings) { [unowned self] in WarningView(timer: timer, settings: settings) }
     private lazy var batteryWarning = PlateController(settings: settings) { [unowned self] in WarningView(timer: battery, settings: settings, charge: power.reading?.level ?? 0) }
-    private lazy var notice = PlateController(settings: settings) { [unowned self] in NoticeView { [weak self] in self?.showSettings(.general) } }
+    private lazy var notice: PlateController<NoticeView> = PlateController(settings: settings) { [unowned self] in NoticeView { [weak self] in self?.notice.hide() } }
     private let mainNavigation = MainNavigation()
     private let navigation = SettingsNavigation()
     private var mainWindow: NSWindow?
@@ -62,20 +62,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
         timer.restore()
         if let actions = timer.active?.actions { settings.choose(actions) }
         statusItem.update()
-        openAtLoginFromNowOn()
         // At login the window comes back only when it was open the last time.
         let isLogin = LoginItem.opened(by: event) || DryRun.opensAtLogin
         if !isLogin { showMainWindow() } else if settings.isWindowOpen { showMainWindow(quietly: true) }
         powerChanged()
         updates.schedule()
         leaveDock()
-    }
-
-    /// The first launch from the folder with programs: Night Off opens at login until the user decides otherwise.
-    private func openAtLoginFromNowOn() {
-        guard !settings.hasSetLoginItem, LoginItem.isAtHome() else { return }
-        settings.hasSetLoginItem = true
-        if !LoginItem.isOn { LoginItem.set(true) }
     }
 
     private func connect() {
@@ -418,7 +410,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
     private func sayWhereItIs() {
         guard !settings.hasSaidWhereItIs, !warning.isShown, !batteryWarning.isShown else { return }
         settings.hasSaidWhereItIs = true
-        notice.show(for: 12)
+        notice.show(for: 5)
     }
 
     @objc private func openSettings() { showSettings(nil) }
@@ -426,7 +418,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
     @objc private func showSupport() { showSettings(.support) }
 
     private func showSettings(_ tab: SettingsTab?) {
-        if let tab { navigation.tab = tab }
+        navigation.open(tab, isOpen: settingsWindow != nil)
         if settingsWindow == nil {
             let device = SettingsView.Device(hasBattery: power.reading != nil, hasBuiltInKeyboard: BluetoothPower.hasBuiltInKeyboard)
             let window = WindowFactory.settings(SettingsView(settings: settings, limits: limits, lid: lid, navigation: navigation, updates: updates, apps: InstalledApps(), device: device))

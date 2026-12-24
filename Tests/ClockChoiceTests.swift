@@ -97,7 +97,7 @@ import Foundation
         equal([0, 5].map { minute.type($0) }, [0, 5])
         var hour = NumberEntry(range: 0...23)
         equal([2, 4].map { hour.type($0) }, [2, 4])
-        var percent = NumberEntry(range: LowBatteryGuard.levels)
+        var percent = NumberEntry(range: 5...90)
         equal([1, 5].map { percent.type($0) }, [5, 15], "never below the least")
     }
     await test("the arrows go round") {

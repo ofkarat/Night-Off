@@ -3,11 +3,9 @@
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="#night-off-по-русски">Русский</a><br><br>
+  <b>English</b> · <a href="#night-off-по-русски">Русский</a> · <a href="#night-off-українською">Українська</a><br><br>
   <a href="../../releases/latest"><b>Download for Mac</b></a> ·
-  <a href="CHANGELOG.md">What's new</a> ·
-  <a href="https://t.me/ofkarat">Telegram</a> ·
-  <a href="https://www.instagram.com/ofkarat/">Instagram</a>
+  <a href="CHANGELOG.md">What's new</a>
 </p>
 
 # Night Off: sleep timer and keep-awake app for Mac
@@ -30,7 +28,7 @@ Press **+30 min**, press **Start**, close your eyes. When the time is up, Night 
 - turn off Wi-Fi and Bluetooth, and turn them back on after the Mac wakes up;
 - quit apps: all of them, all except the ones you choose, or only the ones you choose. Apps with unsaved documents stay open.
 
-You can also type an exact time or choose a date up to 30 days ahead. If the battery runs low, the Mac can go to sleep by itself.
+You can also type an exact time or choose a date up to 30 days ahead. If the battery runs low, the Mac can go to sleep by itself: a slider sets the charge.
 
 ## Caffeine: keep your Mac awake
 
@@ -65,8 +63,9 @@ Night Off, Light, Dark, Aurora and Fairy Tale, with a forest at night and firefl
 ## And also
 
 - Your own quick buttons and your own set of actions.
-- You decide what the red button does: the app goes up into the menu bar and leaves the Dock, stays in the Dock, or quits.
-- Opens together with the Mac, so that the timer is always at hand. You can turn it off in Settings.
+- You decide what the red button does: the app stays in the Dock, goes up into the menu bar and leaves the Dock, or quits.
+- Can open together with the Mac, so that the timer is always at hand. It does so only when you turn it on.
+- One red button brings all settings back to how they were on the first day. A press by mistake can be undone.
 - 40 languages. The app speaks the language of your Mac, or any other you choose.
 - Built with Swift for macOS. No subscriptions, ads, accounts or tracking.
 
@@ -110,16 +109,16 @@ Night Off is free, and I want to keep it that way. If it helps you sleep, or not
 
 | Network | Coins | Address |
 | --- | --- | --- |
-| Bitcoin | BTC | `bc1qpf6652uylwk0uxdnpel9dv8mfka5kmygxsgz7a` |
 | TRON (TRC-20) | USDT | `TXtfWdscD8mvumh8SzhXg8zQvtg5biB7jR` |
 | BNB Smart Chain (BEP-20) | BNB, USDT, USDC | `0x7377C8F47a56203Da955e5f089F87524CCDE9479` |
 | Ethereum (ERC-20) | ETH, USDT, USDC | `0x7377C8F47a56203Da955e5f089F87524CCDE9479` |
+| Bitcoin | BTC | `bc1qpf6652uylwk0uxdnpel9dv8mfka5kmygxsgz7a` |
 | Solana (SPL) | SOL, USDC, USDT | `BLSXYZVqeC4nM7Wr4wiaKUnCPbZqSo7PooWaiLE8pbJC` |
 | TON | GRAM, USDT | `UQAh6CJCNZZ-1WiuQBYbqWzjlsU2wlkD-NPeQn6f_TdBQ2_Q` |
 
 Please check the network before sending: a transfer over another network cannot be returned. A star on GitHub costs nothing and makes me happy too.
 
-Found a bug or have an idea? Open an [issue](../../issues) or write to me on [Telegram](https://t.me/ofkarat).
+Found a bug or have an idea? Open an [issue](../../issues), in any language.
 
 ---
 
@@ -143,7 +142,7 @@ Found a bug or have an idea? Open an [issue](../../issues) or write to me on [Te
 - отключить Wi-Fi и Bluetooth, а после пробуждения включить их обратно;
 - закрыть программы: все, все кроме выбранных или только выбранные. Те, где есть несохранённые документы, останутся открытыми.
 
-Можно ввести точное время или выбрать дату до 30 дней вперёд. А при низком заряде Мак может уснуть сам.
+Можно ввести точное время или выбрать дату до 30 дней вперёд. А при низком заряде Мак может уснуть сам: при каком именно, выбираешь ползунком.
 
 ## Кофеин: антислип для Мака
 
@@ -164,8 +163,9 @@ Night Off, Светлая, Тёмная, Сияние и Сказка: ночн�
 ## И ещё
 
 - Свои быстрые кнопки и свой набор действий.
-- Ты решаешь, что делает красная кнопка: программа уходит в строку меню и не занимает место в Dock, остаётся в Dock или закрывается совсем.
-- Программа открывается вместе с Маком, чтобы таймер был под рукой. Это можно выключить.
+- Ты решаешь, что делает красная кнопка: программа остаётся в Dock, уходит в строку меню и не занимает место в Dock или закрывается совсем.
+- Программа может открываться вместе с Маком, чтобы таймер был под рукой. Но только если ты сам это включишь.
+- Одна красная кнопка возвращает все настройки к первому дню. Нажал случайно, отмени.
 - 40 языков. Программа говорит на языке твоего Мака или на любом другом, который ты выберешь.
 - Без подписок, рекламы, аккаунтов и слежки.
 
@@ -199,7 +199,88 @@ Night Off, Светлая, Тёмная, Сияние и Сказка: ночн�
 **Программа следит за мной?**
 Нет. Раз в сутки она спрашивает у GitHub, нет ли новой версии, и это можно выключить. Аккаунтов, рекламы и слежки нет.
 
-**Поддержать меня** можно по адресам из [таблицы выше](#support-the-project). Одна чашка кофе равна примерно трём исправленным ошибкам и одной новой. Нашёл ошибку или есть идея, пиши в [Telegram](https://t.me/ofkarat).
+**Поддержать меня** можно по адресам из [таблицы выше](#support-the-project). Одна чашка кофе равна примерно трём исправленным ошибкам и одной новой. Нашёл ошибку или есть идея, напиши в [Issues](../../issues), можно по-русски.
+
+---
+
+# Night Off українською
+
+**Таймер сну для Mac і кофеїн, з яким Мак не засинає.**
+
+Я засинав під фільми, а мій MacBook додивлявся їх без мене. Тому я зробив Night Off, безплатну програму для macOS, яка добре вміє дві протилежні речі:
+
+- **Сон** присипляє Мак у той час, який ти обрав.
+- **Кофеїн** не дає Маку заснути стільки, скільки потрібно.
+
+[**Завантажити для Mac**](../../releases/latest)
+
+## Таймер сну на Мак
+
+Натисни **+30 хв**, натисни **«Запустити»**, заплющ очі. Коли час мине, Night Off може:
+
+- приспати Мак і заблокувати екран;
+- поставити фільм або музику на паузу й вимкнути звук;
+- вимкнути Wi-Fi і Bluetooth, а після пробудження ввімкнути їх знову;
+- закрити програми: усі, усі крім обраних або тільки обрані. Ті, де є незбережені документи, залишаться відкритими.
+
+Можна ввести точний час або обрати дату до 30 днів наперед. А за низького заряду Мак може заснути сам: за якого саме, обираєш повзунком.
+
+## Кофеїн: антисон для Мака
+
+Треба, щоб Мак не засинав? Завантаження, довгий рендер, презентація, дзвінок: увімкни **«Кофеїн»**, і він сам не піде в сон. На пів години, на вісім годин або доки ти не скажеш «досить». Екран теж може не гаснути.
+
+MacBook може не спати навіть із закритою кришкою. Це окремий параметр, типово він вимкнений. Один раз він попросить пароль Мака: звичайним програмам macOS такого не дозволяє.
+
+## У рядку меню
+
+Натисни на іконку й обери, коли заснути, або ввімкни кофеїн, не відкриваючи вікно. Під кожною кнопкою видно, о котрій Мак засне.
+
+Що буде в цьому меню, вирішуєш ти. Візьми готову схему або збери свою з блоків, зміни порядок, обери іконку, відлік поруч із нею і навіть окрему тему для меню. А можна й зовсім прибрати іконку.
+
+## П’ять тем
+
+Night Off, Світла, Темна, Сяйво і Казка: нічний ліс зі світлячками. Можна взяти одну на день, іншу на ніч. До кожної є своя іконка програми.
+
+## І ще
+
+- Свої швидкі кнопки і свій набір дій.
+- Ти вирішуєш, що робить червона кнопка: програма залишається в Dock, іде в рядок меню й не займає місця в Dock або закривається зовсім.
+- Програма може відкриватися разом із Маком, щоб таймер був під рукою. Але тільки якщо ти сам це ввімкнеш.
+- Одна червона кнопка повертає всі параметри до першого дня. Натиснув випадково, скасуй.
+- 40 мов. Програма говорить мовою твого Мака або будь-якою іншою, яку ти обереш.
+- Без підписок, реклами, акаунтів і стеження.
+
+## Як установити
+
+Потрібна macOS 14.2 або новіша, підходить для Apple Silicon та Intel.
+
+1. Завантаж `Night-Off-<версія>.dmg` з [останнього випуску](../../releases/latest).
+2. Відкрий його й перетягни Night Off у «Програми».
+3. Відкрий Night Off. Програму не завірено в Apple, тому перший запуск macOS зупинить. Зайди в **Системні параметри → Приватність і безпека**, прокрути вниз і натисни **«Усе одно відкрити»**.
+
+Це потрібно зробити один раз. Нові версії встановлюються прямо з програми.
+
+## Питання
+
+**Як поставити таймер сну на MacBook?**
+Відкрий Night Off, натисни швидку кнопку, наприклад «+30 хв», або введи час і натисни «Запустити». За хвилину до сну Мак попередить: можна скасувати або додати 15 хвилин.
+
+**Як зробити, щоб Мак не йшов у сон?**
+Відкрий розділ «Кофеїн», обери термін і натисни на чашку.
+
+**А із закритою кришкою?**
+Можна, якщо ввімкнути цей параметр. Не клади працюючий MacBook у сумку: він гріється. За низького заряду та перегріву Night Off сам вимкне цей режим.
+
+**Можна, щоб деякі програми не закривалися?**
+Так. У параметрах, у розділі «Дії», обери програми, які чіпати не можна, або навпаки, тільки ті, які треба закрити. Доки ти сам не ввімкнеш цю дію, програми не закриваються.
+
+**Я користувався Caffeine, KeepingYouAwake або Amphetamine. Це схоже?**
+Розділ «Кофеїн» робить те саме. Різниця в тому, що Night Off уміє й навпаки: присипляти Мак за таймером.
+
+**Програма стежить за мною?**
+Ні. Раз на добу вона питає в GitHub, чи немає нової версії, і це можна вимкнути. Акаунтів, реклами та стеження немає.
+
+**Підтримати мене** можна за адресами з [таблиці вище](#support-the-project). Одна чашка кави дорівнює приблизно трьом виправленим помилкам і одній новій. Знайшов помилку або маєш ідею, напиши в [Issues](../../issues), можна українською.
 
 ---
 

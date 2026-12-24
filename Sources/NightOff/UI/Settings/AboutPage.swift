@@ -8,6 +8,8 @@ struct AboutPage: View {
     @ObservedObject var updates: UpdateController
     @UIState private var showsLicense = false
     @UIState private var showsNews = false
+    /// The way back, as long as the page is open.
+    @UIState private var reset: FactoryReset?
     @Environment(\.palette) private var palette
 
     static let developer = "Karat"
@@ -24,15 +26,12 @@ struct AboutPage: View {
                 }
                 .fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 0)
-                HStack(spacing: 10) {
-                    link("telegram", "Telegram", "https://t.me/ofkarat")
-                    link("instagram", "Instagram", "https://www.instagram.com/ofkarat/")
-                }
             }
             .padding(.horizontal, 14)
             .padding(.vertical, 9)
             card { updateRows }
             card { otherRows }
+            Card(padding: 0, isRed: true) { resetRow.padding(.horizontal, 14) }
             Text(verbatim: L("© 2026 Karat. All rights reserved.")).font(.system(size: 12)).foregroundStyle(palette.secondary.color)
         }
         .frame(maxWidth: .infinity)
@@ -80,6 +79,20 @@ struct AboutPage: View {
         }
     }
 
+    private var resetRow: some View {
+        SettingsRow(title: L("Reset everything to factory settings"), note: reset == nil ? nil : L("Everything is as on the first day"),
+                    sign: { SignTile(isRed: true) { Image(systemName: "arrow.counterclockwise").font(.system(size: 14, weight: .medium)) } }) {
+            if let reset {
+                RowButton(L("Undo")) {
+                    reset.undo()
+                    self.reset = nil
+                }
+            } else {
+                RowButton(L("Reset"), isRed: true) { reset = FactoryReset(settings, updates) }
+            }
+        }
+    }
+
     /// Nil until something is known.
     private var note: String? {
         switch updates.check {
@@ -92,16 +105,6 @@ struct AboutPage: View {
 
     private func symbol(_ name: String) -> some View {
         SignTile { Image(systemName: name).font(.system(size: 14, weight: .medium)) }
-    }
-
-    private func link(_ sign: String, _ name: String, _ address: String) -> some View {
-        Button { if let url = URL(string: address) { NSWorkspace.shared.open(url) } } label: {
-            Image(nsImage: AppImages.sign(sign)).resizable().frame(width: 18, height: 18)
-        }
-        .buttonStyle(RoundButtonStyle(size: 40))
-        .help(name)
-        .accessibilityLabel(Text(verbatim: name))
-        .accessibilityAddTraits(.isLink)
     }
 }
 

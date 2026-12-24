@@ -68,6 +68,11 @@ struct Palette: Equatable {
     var track: Tone { surface(theme.track) }
     var trackSelected: Tone { theme.trackSelected }
     var switchOff: Tone { surface(theme.switchOff) }
+    /// The one item that nobody should press by accident.
+    var red: Tone { Tone(0xD0342C) }
+    var onRed: Tone { Tone(0xFFFFFF) }
+    var redCard: Tone { surface(Tone(0xD0342C, theme.isDark ? 0.3 : 0.1)) }
+    var redLine: Tone { theme.isDark ? Tone(0xFF7F75, increased ? 0.9 : 0.45) : Tone(0xD0342C, increased ? 0.9 : 0.35) }
     var ring: [Tone] { theme.ring }
     var ringTrack: Tone { theme.ringTrack }
 }

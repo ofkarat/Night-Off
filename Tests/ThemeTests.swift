@@ -56,6 +56,9 @@ import AppKit
                         check(p.text, p.field.over(surface), "a field")
                         if name == "card" { check(p.small, p.button.over(surface), "the end under a time of the panel") }
                     }
+                    let red = p.redCard.over(window)
+                    for (text, kind) in [(p.text, "text"), (p.secondary, "secondary")] { check(text, red, "\(kind) on the red card") }
+                    for button in [p.button, p.buttonHover, p.buttonPressed] { check(p.text, button.over(red), "a button on the red card") }
                     // The switch of the modes stands in the upper part of the windows.
                     if height < 0.45 {
                         let track = p.track.over(window)
@@ -79,6 +82,7 @@ import AppKit
                 }
                 for tone in p.on { check(p.onText, tone, "what is switched on") }
                 for tone in p.start { check(p.onText, tone, "Start") }
+                check(p.onRed, p.red, "the red button")
             }
         }
     }
@@ -105,7 +109,7 @@ import AppKit
     }
     await test("the five icons and the signs are in the app") {
         for icon in AppIcon.allCases { expect(AppImages.icon(icon).size.width > 0, icon.rawValue) }
-        for sign in ["bluetooth-off", "telegram", "instagram"] { expect(AppImages.sign(sign).size.width > 0, sign) }
+        expect(AppImages.sign("bluetooth-off").size.width > 0)
         let symbols = try quoted(after: "systemName: |\\bsymbol\\(|\\bturn\\(").union(SettingsTab.allCases.compactMap(\.symbol)).union(MenuBarSign.allCases.compactMap(\.symbol))
             .union(["checkmark", "doc.on.doc", "checkmark.circle", "exclamationmark.triangle"])
         expect(symbols.count > 25, "\(symbols.count) symbols")

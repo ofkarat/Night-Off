@@ -35,13 +35,14 @@ import AppKit
         equal(CloseAction.menuBar.note(showsInMenuBar: false), L("The icon in the menu bar is off, so I stay in the Dock."))
     }
     await test("the choice is remembered; an unknown one is the usual one") {
-        equal(Settings(defaults: defaults).closing, .menuBar)
+        equal(Settings(defaults: defaults).closing, .dock)
         for action in CloseAction.allCases {
             Settings(defaults: defaults).closing = action
             equal(Settings(defaults: defaults).closing, action)
         }
         defaults.set("somewhere", forKey: "closing")
-        equal(Settings(defaults: defaults).closing, .menuBar)
+        equal(Settings(defaults: defaults).closing, .dock)
+        equal(CloseAction.allCases, [.dock, .menuBar, .quit], "the usual one comes first")
     }
     await test("the plate \"I am up here\": once, and only for new people") {
         defaults.removePersistentDomain(forName: name)
@@ -53,7 +54,7 @@ import AppKit
             defaults.removePersistentDomain(forName: name)
             old.forEach { defaults.set($1, forKey: $0) }
             let settings = Settings(defaults: defaults)
-            expect(settings.hasSaidWhereItIs, "\(old)"); equal(settings.closing, .menuBar)
+            expect(settings.hasSaidWhereItIs, "\(old)"); equal(settings.closing, .dock)
         }
     }
 }

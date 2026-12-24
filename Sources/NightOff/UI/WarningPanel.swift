@@ -173,27 +173,18 @@ struct WarningView: View {
     }
 }
 
-/// The icon has left the Dock for the first time: nobody should think that the app is gone. A click opens the settings.
+/// The icon has left the Dock for the first time: one line about where the app is now. A click puts it away.
 struct NoticeView: View {
-    let open: () -> Void
-    @Environment(\.palette) private var palette
+    let close: () -> Void
 
     var body: some View {
-        Button(action: open) {
-            HStack(alignment: .top, spacing: 10) {
+        Button(action: close) {
+            HStack(spacing: 10) {
                 PlateSign()
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(verbatim: L("I am up here, in the menu bar")).font(.system(size: 14, weight: .medium))
-                    Text(verbatim: L("The icon has left the Dock so as not to be in the way. You can choose otherwise: General, the red button."))
-                        .font(.system(size: 12.5))
-                        .foregroundStyle(palette.secondary.color)
-                }
-                .multilineTextAlignment(.leading)
-                .fixedSize(horizontal: false, vertical: true)
-                .frame(maxWidth: .infinity, alignment: .leading)
+                Text(verbatim: L("I am up here, in the menu bar")).font(.system(size: 14, weight: .medium))
             }
-            .frame(width: 290)
             .modifier(PlateFace())
+            .fixedSize()
         }
         .buttonStyle(.plain)
     }

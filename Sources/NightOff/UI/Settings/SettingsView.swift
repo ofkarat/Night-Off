@@ -35,6 +35,9 @@ enum SettingsTab: String, CaseIterable {
 final class SettingsNavigation: ObservableObject {
     @Published var tab: SettingsTab
     init(_ tab: SettingsTab = .general) { self.tab = tab }
+
+    /// The settings always begin with their first page, unless another one is asked for. A window that is open already stays where it is.
+    func open(_ asked: SettingsTab?, isOpen: Bool) { if let new = asked ?? (isOpen ? nil : .general), new != tab { tab = new } }
 }
 
 /// The Settings window (Command-comma): the menu on one side, a page on the other.
@@ -211,23 +214,25 @@ struct SettingsRow<Sign: View, Control: View>: View {
 /// The button of a row. All of them are as wide as the widest one, so that they stand in a column.
 struct RowButton: View {
     let title: String
+    let isRed: Bool
     let action: () -> Void
 
-    init(_ title: String, _ action: @escaping () -> Void) {
+    init(_ title: String, isRed: Bool = false, _ action: @escaping () -> Void) {
         self.title = title
+        self.isRed = isRed
         self.action = action
     }
 
     var body: some View {
         Button(action: action) { Text(verbatim: title).frame(width: Self.width - 2 * Self.margin) }
-            .buttonStyle(ChipButtonStyle(height: 30, wide: false, bordered: true, margin: Self.margin))
+            .buttonStyle(ChipButtonStyle(height: 30, wide: false, bordered: true, isRed: isRed, margin: Self.margin))
     }
 
     private static let margin: CGFloat = 12
 
     static var width: CGFloat {
         let font = NSFont.systemFont(ofSize: 13, weight: .medium)
-        let titles = [L("Check"), L("Show"), L("Open"), L("Update"), L("Put back"), L("Remove")]
+        let titles = [L("Check"), L("Show"), L("Open"), L("Update"), L("Put back"), L("Remove"), L("Reset"), L("Undo")]
         return max(104, (titles.map { ($0 as NSString).size(withAttributes: [.font: font]).width }.max() ?? 0).rounded(.up) + 2 * margin + 2)
     }
 }
@@ -240,14 +245,15 @@ extension SettingsRow where Sign == EmptyView {
 
 /// The tile with a sign at the beginning of a row.
 struct SignTile<Sign: View>: View {
+    var isRed = false
     @ViewBuilder var sign: () -> Sign
     @Environment(\.palette) private var palette
 
     var body: some View {
         sign()
-            .foregroundStyle(palette.accent.color)
+            .foregroundStyle((isRed ? palette.onRed : palette.accent).color)
             .frame(width: 30, height: 30)
-            .background(palette.button.color, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+            .background((isRed ? palette.red : palette.button).color, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
             .accessibilityHidden(true)
     }
 }

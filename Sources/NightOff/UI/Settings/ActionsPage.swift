@@ -137,7 +137,14 @@ struct ActionsPage: View {
                     }
                     Divide()
                     SettingsRow(title: L("At a charge of"), sign: { symbol("percent") }) {
-                        NumberField(title: L("At a charge of"), range: LowBatteryGuard.levels, value: $settings.lowBatteryLevel, size: .small, width: 54, format: { Fmt.percent($0) })
+                        HStack(spacing: 10) {
+                            ThemeSlider(label: L("At a charge of"), value: $settings.lowBatteryLevel, range: LowBatteryGuard.levels, spoken: { Fmt.percent($0) }).frame(width: 190)
+                            Text(verbatim: Fmt.percent(settings.lowBatteryLevel))
+                                .font(.system(size: 13, weight: .medium))
+                                .monospacedDigit()
+                                .frame(width: 42, alignment: .trailing)
+                                .accessibilityHidden(true)
+                        }
                     }
                     .disabled(!settings.sleepsOnLowBattery)
                 }

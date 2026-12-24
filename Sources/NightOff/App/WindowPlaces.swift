@@ -46,7 +46,7 @@ enum WindowPlace {
 /// Remembers where the two windows stand and puts them back there.
 @MainActor
 final class WindowPlaces {
-    enum Kind: String {
+    enum Kind: String, CaseIterable {
         case main = "mainWindow", settings = "settingsWindow"
 
         @MainActor var size: CGSize { self == .main ? MainView.size : SettingsView.size }

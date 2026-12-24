@@ -12,13 +12,13 @@ import Foundation
         equal(s.theme, .nightOff); expect(!s.followsSystem); equal(s.dayTheme, .light); equal(s.nightTheme, .dark)
         equal(s.language, .system); equal(s.icon, .night); equal(s.warning, 60)
         equal(s.actions, .standard); equal(s.actions.order, [.sleep, .lock, .pause, .mute, .wifi, .bluetooth, .quitApps]); equal(s.selection, [.sleep, .lock, .pause])
-        expect(s.restoresAfterWake); expect(!s.sleepsOnLowBattery); equal(s.lowBatteryLevel, 10)
+        expect(s.restoresAfterWake); expect(!s.sleepsOnLowBattery); equal(s.lowBatteryLevel, 20)
         equal(s.buttons, [300, 900, 1800, 3600, 7200, 10_800], "minutes in the first row, hours in the second")
         equal(s.caffeineButtons, [1800, 3600, 7200, 14_400, 28_800]); equal(s.caffeineTime, 3600)
         expect(s.keepsDisplayOn && !s.staysAwakeShut)
         equal(s.panel, PanelLayout()); equal(s.ownTime, 2700); equal(s.ownClock, 23 * 60)
         expect(s.showsInMenuBar && s.showsCaffeineTime); equal(s.menuBarSign, .logo); equal(s.menuBarTime, .words)
-        equal(s.quitRule, QuitRule()); expect(!s.hasSetLoginItem)
+        equal(s.quitRule, QuitRule()); equal(s.closing, .dock)
         expect(s.clock.isLive && s.target(now: Date()) == nil, "nothing to start yet")
     }
     await test("every choice is remembered") {
@@ -29,7 +29,7 @@ import Foundation
         s.lowBatteryHasWorked = true
         s.setButtons([60, 5]); s.setCaffeineButtons([600, 60]); s.caffeineTime = 60; s.keepsDisplayOn = false; s.staysAwakeShut = true
         s.panel.choose(.quick); s.panel.setTimes([1200], for: .sleepIn); s.ownClock = 95
-        s.showsInMenuBar = false; s.menuBarSign = .zzz; s.menuBarTime = .digits; s.showsCaffeineTime = false; s.hasSetLoginItem = true
+        s.showsInMenuBar = false; s.menuBarSign = .zzz; s.menuBarTime = .digits; s.showsCaffeineTime = false; s.closing = .quit
         s.quitRule.choose(ChosenApp(id: "com.apple.Safari", name: "Safari"), true)
         let again = Settings(defaults: defaults)
         equal(again.ownTime, 5400); equal(again.warning, 0); equal(again.language, .es419)
@@ -39,9 +39,63 @@ import Foundation
         equal(again.buttons, [60, 5]); equal(again.caffeineButtons, [600, 60]); equal(again.caffeineTime, 60)
         expect(!again.keepsDisplayOn && again.staysAwakeShut)
         equal(again.panel, s.panel); equal(again.ownClock, 95)
-        expect(!again.showsInMenuBar && !again.showsCaffeineTime && again.hasSetLoginItem); equal(again.menuBarSign, .zzz); equal(again.menuBarTime, .digits)
+        expect(!again.showsInMenuBar && !again.showsCaffeineTime); equal(again.closing, .quit); equal(again.menuBarSign, .zzz); equal(again.menuBarTime, .digits)
         equal(again.quitRule, s.quitRule)
         defaults.removePersistentDomain(forName: name)
+    }
+    /// Everything that can be chosen, one line for each published property.
+    @MainActor func choices(_ s: Settings) -> [Choice] {
+        let looks: [any Equatable] = [s.language, s.icon, s.warning, s.theme.id, s.followsSystem, s.dayTheme.id, s.nightTheme.id]
+        let actions: [any Equatable] = [s.actions, s.chosen, s.quitRule, s.restoresAfterWake, s.sleepsOnLowBattery, s.lowBatteryLevel]
+        let times: [any Equatable] = [s.clock.isLive, s.buttons, s.caffeineButtons, s.caffeineTime, s.keepsDisplayOn, s.staysAwakeShut]
+        let bar: [any Equatable] = [s.showsInMenuBar, s.menuBarSign, s.menuBarTime, s.showsCaffeineTime, s.panel, s.ownTime, s.ownClock, s.closing]
+        return (looks + actions + times + bar).map(Choice.init)
+    }
+    @MainActor func changeAll(_ s: Settings) {
+        s.language = .de; s.icon = .tale; s.warning = 300; s.theme = .tale; s.followsSystem = true; s.dayTheme = .aurora; s.nightTheme = .tale
+        s.setDefault(.lock, false); s.setDefault(.mute, true); s.quitRule.mode = .only; s.restoresAfterWake = false; s.sleepsOnLowBattery = true; s.lowBatteryLevel = 45
+        s.clock.add(900, now: Date(), calendar: .current); s.setButtons([60]); s.setCaffeineButtons([600]); s.keepsDisplayOn = false; s.staysAwakeShut = true
+        s.showsInMenuBar = false; s.menuBarSign = .bed; s.menuBarTime = .digits; s.showsCaffeineTime = false; s.panel.choose(.quick); s.ownTime = 600; s.ownClock = 5; s.closing = .quit
+        s.hasSaidWhereItIs = true
+    }
+    await test("reset: every choice is as on the first day, one press more takes it back") {
+        defer { defaults.removePersistentDomain(forName: name) }
+        let fresh = Settings(defaults: defaults), usual = choices(fresh)
+        // The look of macOS is no choice; everything else is in the list.
+        equal(Mirror(reflecting: fresh).children.filter { $0.label?.hasPrefix("_") == true }.count, usual.count + 1)
+        let s = Settings(defaults: defaults), updates = UpdateController(defaults: defaults, source: UpdateSource(), installer: nil)
+        changeAll(s)
+        updates.isAutomatic = false
+        s.isWindowOpen = false; s.lowBatteryHasWorked = true
+        defaults.set("{{1, 2}, {3, 4}}", forKey: "mainWindow")
+        let changed = choices(s)
+        for (one, other) in zip(changed, usual) { expect(one != other, "not changed by the test: \(one)") }
+
+        let reset = FactoryReset(s, updates, defaults: defaults)
+        equal(choices(s), usual); expect(updates.isAutomatic && !s.hasSaidWhereItIs)
+        equal(Loc.code, Loc.resolve(.system), "the language too")
+        for key in Settings.keys + ["mainWindow", "settingsWindow"] { expect(defaults.object(forKey: key) == nil, "\(key) is still saved") }
+        equal(choices(Settings(defaults: defaults)), usual, "after the next launch as well")
+        expect(!s.isWindowOpen && s.lowBatteryHasWorked, "what has happened is not a choice")
+
+        reset.undo()
+        // The time in the main window is not saved, so it does not come back.
+        for (index, (now, before)) in zip(choices(s), changed).enumerated() where index != 13 { equal(now, before, "\(index)") }
+        expect(!updates.isAutomatic && s.hasSaidWhereItIs); equal(defaults.string(forKey: "mainWindow"), "{{1, 2}, {3, 4}}")
+        for (index, (saved, before)) in zip(choices(Settings(defaults: defaults)), changed).enumerated() where index != 13 { equal(saved, before, "\(index) after the next launch") }
+        s.language = .system
+    }
+    await test("every key of the settings is known to the reset") {
+        let code = try String(contentsOf: repository.appendingPathComponent("Sources/NightOff/Model/Settings.swift"), encoding: .utf8)
+        let pattern = try NSRegularExpression(pattern: "defaults\\.set\\([^\n]*?forKey: \"([^\"]+)\"\\)")
+        let written = Set(pattern.matches(in: code, range: NSRange(code.startIndex..., in: code)).map { String(code[Range($0.range(at: 1), in: code)!]) })
+        equal(written.subtracting(["lowBatteryHasWorked", "windowIsOpen"]), Set(Settings.keys))
+    }
+    await test("the settings begin with the first page, a window that is open stays where it is") {
+        let navigation = SettingsNavigation(.about)
+        navigation.open(nil, isOpen: true); equal(navigation.tab, .about)
+        navigation.open(nil, isOpen: false); equal(navigation.tab, SettingsTab.allCases[0])
+        for isOpen in [true, false] { navigation.open(.support, isOpen: isOpen); equal(navigation.tab, .support) }
     }
     await test("the theme goes along with macOS only when it is asked to") {
         let s = Settings(defaults: defaults)
@@ -109,12 +163,22 @@ import Foundation
     }
     await test("Tandem Sound only passes the sound on: it does not count as playing") {
         expect(!AudioActivity.soundingApps().contains { $0.name.contains("Tandem") })
-        expect(AudioActivity.isBystander("com.ab.tandemsound"))
+        for id in ["com.ofkarat.tandemsound", "com.ab.tandemsound"] { expect(AudioActivity.isBystander(id), id) }
         expect(!AudioActivity.isBystander("com.ab.nightoff"))
         expect(!AudioActivity.isBystander("com.google.Chrome.helper"))
     }
     await test("a sound of a notification does not count as playing") {
         expect(AudioActivity.isBystander("com.apple.systemsoundserverd"))
         expect(!AudioActivity.isBystander("com.apple.Music"))
+    }
+}
+
+/// One choice of any kind, compared by its value: a set is written down in any order.
+private struct Choice: Equatable {
+    let value: any Equatable
+
+    static func == (one: Choice, other: Choice) -> Bool {
+        func isSame<Value: Equatable>(_ value: Value) -> Bool { value == other.value as? Value }
+        return isSame(one.value)
     }
 }

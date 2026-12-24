@@ -95,46 +95,83 @@ final class Settings: ObservableObject {
         set { defaults.set(newValue, forKey: "saidWhereItIs") }
     }
 
-    /// Night Off has asked macOS once to open it at login. From then on the switch belongs to the user.
-    var hasSetLoginItem: Bool {
-        get { defaults.bool(forKey: "loginItemIsSet") }
-        set { defaults.set(newValue, forKey: "loginItemIsSet") }
-    }
-
     init(defaults: UserDefaults) {
         self.defaults = defaults
         Migration.run(defaults)
-        language = defaults.string(forKey: "language").flatMap(AppLanguage.init) ?? .system
-        icon = defaults.string(forKey: "icon").flatMap(AppIcon.init) ?? .night
-        let saved = defaults.object(forKey: "warning") as? Int ?? 60
-        warning = Self.warningChoices.contains(saved) ? saved : 60
-        theme = Theme.named(defaults.string(forKey: "theme")) ?? .nightOff
-        followsSystem = defaults.bool(forKey: "themeFollowsSystem")
-        dayTheme = Theme.named(defaults.string(forKey: "dayTheme")) ?? .light
-        nightTheme = Theme.named(defaults.string(forKey: "nightTheme")) ?? .dark
-        let set = ActionSet(stored: defaults.object(forKey: "actions")) ?? .standard
-        actions = set
-        chosen = set.on
-        quitRule = QuitRule(stored: defaults.object(forKey: "quitRule"))
-        restoresAfterWake = defaults.object(forKey: "restoreAfterWake") as? Bool ?? true
-        sleepsOnLowBattery = defaults.bool(forKey: "lowBattery")
-        let level = defaults.object(forKey: "lowBatteryLevel") as? Int ?? 10
-        lowBatteryLevel = min(max(level, LowBatteryGuard.levels.lowerBound), LowBatteryGuard.levels.upperBound)
-        buttons = QuickButtons.clean(defaults.array(forKey: "buttons") as? [Int] ?? QuickButtons.standard, limit: QuickButtons.limit)
-        let times = QuickButtons.clean(defaults.array(forKey: "caffeineButtons") as? [Int] ?? QuickButtons.standardCaffeine, limit: QuickButtons.caffeineLimit)
-        caffeineButtons = times
-        caffeineTime = Self.offered(defaults.object(forKey: "caffeineTime") as? Int ?? 3600, among: times)
-        keepsDisplayOn = defaults.object(forKey: "caffeineDisplay") as? Bool ?? true
-        staysAwakeShut = defaults.bool(forKey: "caffeineLidClosed")
-        showsInMenuBar = defaults.object(forKey: "menuBar") as? Bool ?? true
-        menuBarSign = defaults.string(forKey: "menuBarSign").flatMap(MenuBarSign.init) ?? .logo
-        menuBarTime = defaults.string(forKey: "menuBarTime").flatMap(MenuBarTime.init) ?? .words
-        showsCaffeineTime = defaults.object(forKey: "menuBarCaffeineTime") as? Bool ?? true
-        panel = PanelLayout(stored: defaults.object(forKey: "panel"))
-        closing = defaults.string(forKey: "closing").flatMap(CloseAction.init) ?? .menuBar
-        ownClock = min(max(defaults.object(forKey: "ownClock") as? Int ?? 23 * 60, 0), 24 * 60 - 1)
-        ownTime = Schedule.clamp(seconds: defaults.object(forKey: "ownTime") as? Int ?? 2700)
+        let saved = Saved(defaults)
+        language = saved.language
+        icon = saved.icon
+        warning = saved.warning
+        theme = saved.theme
+        followsSystem = saved.followsSystem
+        dayTheme = saved.dayTheme
+        nightTheme = saved.nightTheme
+        actions = saved.actions
+        chosen = saved.actions.on
+        quitRule = saved.quitRule
+        restoresAfterWake = saved.restoresAfterWake
+        sleepsOnLowBattery = saved.sleepsOnLowBattery
+        lowBatteryLevel = saved.lowBatteryLevel
+        buttons = saved.buttons
+        caffeineButtons = saved.caffeineButtons
+        caffeineTime = saved.caffeineTime
+        keepsDisplayOn = saved.keepsDisplayOn
+        staysAwakeShut = saved.staysAwakeShut
+        showsInMenuBar = saved.showsInMenuBar
+        menuBarSign = saved.menuBarSign
+        menuBarTime = saved.menuBarTime
+        showsCaffeineTime = saved.showsCaffeineTime
+        panel = saved.panel
+        ownTime = saved.ownTime
+        ownClock = saved.ownClock
+        closing = saved.closing
         Loc.apply(language)
+    }
+
+    // MARK: Starting over
+
+    /// What the user has chosen. The rest is not a choice: whether the window is open, what the low charge has already done.
+    static let keys = ["language", "icon", "warning", "theme", "themeFollowsSystem", "dayTheme", "nightTheme", "actions", "quitRule", "restoreAfterWake",
+                       "lowBattery", "lowBatteryLevel", "buttons", "caffeineButtons", "caffeineTime", "caffeineDisplay", "caffeineLidClosed", "menuBar", "menuBarSign",
+                       "menuBarTime", "menuBarCaffeineTime", "panel", "ownTime", "ownClock", "closing", "saidWhereItIs"]
+
+    /// Everything as on the first day, at once in all windows.
+    func reset() {
+        show(Saved(nil))
+        clock = ClockChoice()
+        Self.keys.forEach(defaults.removeObject)
+    }
+
+    /// What is saved has been changed from outside.
+    func reload() { show(Saved(defaults)) }
+
+    private func show(_ saved: Saved) {
+        language = saved.language
+        icon = saved.icon
+        warning = saved.warning
+        theme = saved.theme
+        followsSystem = saved.followsSystem
+        dayTheme = saved.dayTheme
+        nightTheme = saved.nightTheme
+        actions = saved.actions
+        chosen = saved.actions.on
+        quitRule = saved.quitRule
+        restoresAfterWake = saved.restoresAfterWake
+        sleepsOnLowBattery = saved.sleepsOnLowBattery
+        lowBatteryLevel = saved.lowBatteryLevel
+        buttons = saved.buttons
+        caffeineButtons = saved.caffeineButtons
+        caffeineTime = saved.caffeineTime
+        keepsDisplayOn = saved.keepsDisplayOn
+        staysAwakeShut = saved.staysAwakeShut
+        showsInMenuBar = saved.showsInMenuBar
+        menuBarSign = saved.menuBarSign
+        menuBarTime = saved.menuBarTime
+        showsCaffeineTime = saved.showsCaffeineTime
+        panel = saved.panel
+        ownTime = saved.ownTime
+        ownClock = saved.ownClock
+        closing = saved.closing
     }
 
     // MARK: Changing the actions
@@ -213,7 +250,7 @@ final class Settings: ObservableObject {
     }
 
     /// The choice has to be one of the buttons: otherwise nobody could see what is chosen.
-    private static func offered(_ time: Int, among buttons: [Int]) -> Int {
+    fileprivate static func offered(_ time: Int, among buttons: [Int]) -> Int {
         time == 0 || buttons.contains(time) ? time : buttons.first ?? 0
     }
 
@@ -224,5 +261,51 @@ final class Settings: ObservableObject {
         guard !clock.isLive else { return nil }
         let result = clock.result(now: now, calendar: calendar)
         return result.hasPassed ? nil : result.date
+    }
+}
+
+/// What is saved, and the usual value of everything that is not. Nil: a Mac that has never seen Night Off.
+@MainActor
+private struct Saved {
+    let language: AppLanguage, icon: AppIcon, warning: Int
+    let theme: Theme, followsSystem: Bool, dayTheme: Theme, nightTheme: Theme
+    let actions: ActionSet, quitRule: QuitRule, restoresAfterWake: Bool
+    let sleepsOnLowBattery: Bool, lowBatteryLevel: Int
+    let buttons: [Int], caffeineButtons: [Int], caffeineTime: Int
+    let keepsDisplayOn: Bool, staysAwakeShut: Bool
+    let showsInMenuBar: Bool, menuBarSign: MenuBarSign, menuBarTime: MenuBarTime, showsCaffeineTime: Bool
+    let panel: PanelLayout, ownTime: Int, ownClock: Int
+    let closing: CloseAction
+
+    init(_ defaults: UserDefaults?) {
+        func value<Value>(_ key: String, _ usual: Value) -> Value { defaults?.object(forKey: key) as? Value ?? usual }
+        func word(_ key: String) -> String? { defaults?.string(forKey: key) }
+
+        language = word("language").flatMap(AppLanguage.init) ?? .system
+        icon = word("icon").flatMap(AppIcon.init) ?? .night
+        let seconds = value("warning", 60)
+        warning = Settings.warningChoices.contains(seconds) ? seconds : 60
+        theme = Theme.named(word("theme")) ?? .nightOff
+        followsSystem = value("themeFollowsSystem", false)
+        dayTheme = Theme.named(word("dayTheme")) ?? .light
+        nightTheme = Theme.named(word("nightTheme")) ?? .dark
+        actions = ActionSet(stored: defaults?.object(forKey: "actions")) ?? .standard
+        quitRule = QuitRule(stored: defaults?.object(forKey: "quitRule"))
+        restoresAfterWake = value("restoreAfterWake", true)
+        sleepsOnLowBattery = value("lowBattery", false)
+        lowBatteryLevel = min(max(value("lowBatteryLevel", 20), LowBatteryGuard.levels.lowerBound), LowBatteryGuard.levels.upperBound)
+        buttons = QuickButtons.clean(value("buttons", QuickButtons.standard), limit: QuickButtons.limit)
+        caffeineButtons = QuickButtons.clean(value("caffeineButtons", QuickButtons.standardCaffeine), limit: QuickButtons.caffeineLimit)
+        caffeineTime = Settings.offered(value("caffeineTime", 3600), among: caffeineButtons)
+        keepsDisplayOn = value("caffeineDisplay", true)
+        staysAwakeShut = value("caffeineLidClosed", false)
+        showsInMenuBar = value("menuBar", true)
+        menuBarSign = word("menuBarSign").flatMap(MenuBarSign.init) ?? .logo
+        menuBarTime = word("menuBarTime").flatMap(MenuBarTime.init) ?? .words
+        showsCaffeineTime = value("menuBarCaffeineTime", true)
+        panel = PanelLayout(stored: defaults?.object(forKey: "panel"))
+        ownTime = Schedule.clamp(seconds: value("ownTime", 2700))
+        ownClock = min(max(value("ownClock", 23 * 60), 0), 24 * 60 - 1)
+        closing = word("closing").flatMap(CloseAction.init) ?? .dock
     }
 }

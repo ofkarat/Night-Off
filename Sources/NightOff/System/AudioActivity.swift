@@ -14,7 +14,7 @@ struct SoundingApp: Equatable {
 enum AudioActivity {
     /// What does not play by itself: programs that only pass the sound of others on and keep their stream open
     /// all the time, and the short sounds of macOS, such as those of notifications.
-    static let bystanders = ["com.ab.tandemsound", "com.apple.systemsoundserverd", "systemsoundserverd", "com.apple.powerchime"]
+    static let bystanders = ["com.ofkarat.tandemsound", "com.ab.tandemsound", "com.apple.systemsoundserverd", "systemsoundserverd", "com.apple.powerchime"]
 
     static func isBystander(_ bundleID: String?) -> Bool {
         guard let bundleID = bundleID?.lowercased() else { return false }

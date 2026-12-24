@@ -33,9 +33,9 @@ enum Migration {
     }
 
     static let oldKeys = NightAction.allCases.map(\.oldKey)
-        + ["mode", "minutes", "clockTime", "duration", "durationActions", "clockActions", "durationButtons", "additionButtons"]
+        + ["mode", "minutes", "clockTime", "duration", "durationActions", "clockActions", "durationButtons", "additionButtons", "loginItemIsSet"]
     /// What an older version leaves behind: the first launch of 2.3, the daily check of 2.1 and later, the choices of the user.
-    private static let traces = oldKeys + ["loginItemIsSet", "nextUpdateCheck", "checksForUpdates", "windowIsOpen", "mainWindow", "language", "theme", "icon", "warning", "actions", "buttons", "menuBar"]
+    private static let traces = oldKeys + ["nextUpdateCheck", "checksForUpdates", "windowIsOpen", "mainWindow", "language", "theme", "icon", "warning", "actions", "buttons", "menuBar"]
 }
 
 private extension NightAction {

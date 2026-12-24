@@ -129,7 +129,7 @@ enum AppImages {
         return image
     }
 
-    /// Signs that Apple's symbols do not have: Bluetooth (Lucide), Telegram and Instagram (Simple Icons).
+    /// A sign that Apple's symbols do not have: Bluetooth switched off (Lucide).
     static func sign(_ name: String) -> NSImage {
         if let ready = signs[name] { return ready }
         let image = Loc.resources.url(forResource: name, withExtension: "svg", subdirectory: "ThirdParty").flatMap(NSImage.init(contentsOf:)) ?? NSImage()

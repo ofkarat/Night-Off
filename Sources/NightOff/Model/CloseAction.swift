@@ -2,12 +2,12 @@
 
 import Foundation
 
-/// What the red button of the main window does.
+/// What the red button of the main window does, in the order of the settings.
 enum CloseAction: String, CaseIterable {
-    /// The icon leaves the Dock, and the app waits in the menu bar.
-    case menuBar
     /// The icon stays in the Dock with its dot, as with most apps.
     case dock
+    /// The icon leaves the Dock, and the app waits in the menu bar.
+    case menuBar
     case quit
 
     /// The user with the red button or Command-W, or the app itself when the panel takes the place of the windows.

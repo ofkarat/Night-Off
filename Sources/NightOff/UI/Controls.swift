@@ -13,6 +13,7 @@ struct Card<Content: View>: View {
     var padding: CGFloat = 13
     /// Takes all the height there is.
     var fills = false
+    var isRed = false
     @ViewBuilder var content: () -> Content
     @Environment(\.palette) private var palette
 
@@ -20,8 +21,8 @@ struct Card<Content: View>: View {
         VStack(alignment: .leading, spacing: 0, content: content)
             .padding(padding)
             .frame(maxWidth: .infinity, maxHeight: fills ? .infinity : nil, alignment: .leading)
-            .background(palette.card.color, in: shape)
-            .overlay(shape.strokeBorder(palette.line.color, lineWidth: 1))
+            .background((isRed ? palette.redCard : palette.card).color, in: shape)
+            .overlay(shape.strokeBorder((isRed ? palette.redLine : palette.line).color, lineWidth: 1))
     }
 
     private var shape: RoundedRectangle { RoundedRectangle(cornerRadius: 16, style: .continuous) }
@@ -121,11 +122,12 @@ struct ChipButtonStyle: ButtonStyle {
     /// False: as wide as its text.
     var wide = true
     var bordered = false
+    var isRed = false
     /// The room at both ends of the text.
     var margin: CGFloat?
 
     func makeBody(configuration: Configuration) -> some View {
-        Face(configuration: configuration, selected: selected, height: height, wide: wide, bordered: bordered, margin: margin ?? (wide ? 8 : 15))
+        Face(configuration: configuration, selected: selected, height: height, wide: wide, bordered: bordered, isRed: isRed, margin: margin ?? (wide ? 8 : 15))
     }
 
     private struct Face: View {
@@ -134,6 +136,7 @@ struct ChipButtonStyle: ButtonStyle {
         let height: CGFloat
         let wide: Bool
         let bordered: Bool
+        let isRed: Bool
         let margin: CGFloat
         @Environment(\.palette) private var palette
         @Environment(\.isEnabled) private var isEnabled
@@ -143,13 +146,15 @@ struct ChipButtonStyle: ButtonStyle {
         var body: some View {
             configuration.label
                 .font(.system(size: 13, weight: .medium))
-                .foregroundStyle((selected ? palette.onText : isEnabled ? palette.text : palette.secondary).color)
+                .foregroundStyle((isRed ? palette.onRed : selected ? palette.onText : isEnabled ? palette.text : palette.secondary).color)
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
                 .padding(.horizontal, margin)
                 .frame(maxWidth: wide ? .infinity : nil, minHeight: height)
                 .background {
-                    if selected {
+                    if isRed {
+                        Capsule().fill(palette.red.color).brightness(configuration.isPressed ? -0.09 : isHovered ? -0.04 : 0)
+                    } else if selected {
                         Capsule().fill(palette.on.gradient).brightness(configuration.isPressed ? -0.07 : isHovered ? 0.04 : 0)
                     } else {
                         Capsule().fill(fill.color)
@@ -361,6 +366,70 @@ struct ThemeToggleStyle: ToggleStyle {
                 .animation(reduceMotion ? nil : .easeOut(duration: 0.15), value: isOn)
                 .onHover { isHovered = $0 }
         }
+    }
+}
+
+// MARK: - Slider
+
+/// A slider in the colors of the theme: with the mouse, and with the arrows of the keyboard.
+struct ThemeSlider: View {
+    let label: String
+    @Binding var value: Int
+    let range: ClosedRange<Int>
+    /// How the value is said aloud.
+    let spoken: (Int) -> String
+    @Environment(\.palette) private var palette
+    @Environment(\.layoutDirection) private var direction
+    @Environment(\.isEnabled) private var isEnabled
+    @FocusState private var isFocused: Bool
+    private static let knob: CGFloat = 18, line: CGFloat = 5
+
+    var body: some View {
+        GeometryReader { area in
+            let room = area.size.width - Self.knob
+            let share = CGFloat(value - range.lowerBound) / CGFloat(range.upperBound - range.lowerBound)
+            ZStack(alignment: .leading) {
+                Capsule().fill(palette.switchOff.color).frame(height: Self.line)
+                Capsule().fill(palette.on.gradient).frame(width: room * share + Self.knob / 2, height: Self.line)
+                Circle().fill(.white)
+                    .shadow(color: .black.opacity(0.3), radius: 1.5, y: 0.5)
+                    .overlay { if palette.increased { Circle().strokeBorder(palette.line.color, lineWidth: 1) } }
+                    .frame(width: Self.knob, height: Self.knob)
+                    .focusRing(Circle(), isFocused)
+                    .offset(x: room * share)
+            }
+            .frame(maxHeight: .infinity)
+            .opacity(isEnabled ? 1 : 0.45)
+            .contentShape(Rectangle())
+            .gesture(DragGesture(minimumDistance: 0).onChanged { drag in
+                // The place of the mouse is always counted from the left.
+                var part = (drag.location.x - Self.knob / 2) / max(1, room)
+                if direction == .rightToLeft { part = 1 - part }
+                set(range.lowerBound + Int((min(max(part, 0), 1) * CGFloat(range.upperBound - range.lowerBound)).rounded()))
+            })
+        }
+        .frame(height: 28)
+        .focusable(true, interactions: .activate)
+        .focused($isFocused)
+        .focusEffectDisabled()
+        .onMoveCommand { move in
+            switch move {
+            case .left: set(value + (direction == .rightToLeft ? 1 : -1))
+            case .right: set(value + (direction == .rightToLeft ? -1 : 1))
+            case .down: set(value - 1)
+            case .up: set(value + 1)
+            default: break
+            }
+        }
+        .accessibilityRepresentation {
+            Slider(value: Binding(get: { Double(value) }, set: { set(Int($0.rounded())) }), in: Double(range.lowerBound)...Double(range.upperBound), step: 1) { Text(verbatim: label) }
+                .accessibilityValue(Text(verbatim: spoken(value)))
+        }
+    }
+
+    private func set(_ new: Int) {
+        let new = min(max(new, range.lowerBound), range.upperBound)
+        if new != value { value = new }
     }
 }
 

@@ -50,7 +50,12 @@ struct GeneralPage: View {
                     }
                 }
             }
-            Part(title: L("The red button of the window")) {
+            VStack(alignment: .leading, spacing: 7) {
+                HStack(spacing: 7) {
+                    RedButtonSign()
+                    Heading(L("The red button of the window"))
+                }
+                .padding(.leading, 4)
                 Card(padding: 0) {
                     VStack(spacing: 0) {
                         ForEach(CloseAction.allCases, id: \.self) { action in
@@ -136,6 +141,18 @@ extension CloseAction {
         case .dock: return L("As with most apps: the dot under the icon shows that it is running.")
         case .quit: return L("Then neither the timer nor Caffeine nor the menu bar work.")
         }
+    }
+}
+
+/// The red button of a window, as macOS shows it under the pointer.
+private struct RedButtonSign: View {
+    var body: some View {
+        Circle()
+            .fill(Tone(0xFF5F57).color)
+            .overlay(Circle().strokeBorder(Tone(0xE0443E).color, lineWidth: 0.75))
+            .overlay(Image(systemName: "xmark").font(.system(size: 7, weight: .black)).foregroundStyle(Tone(0x5A0A06).color))
+            .frame(width: 14, height: 14)
+            .accessibilityHidden(true)
     }
 }
 

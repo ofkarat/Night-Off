@@ -10,10 +10,10 @@ import Vision
 
     await test("the six networks: names, coins, addresses character by character, and their order") {
         let expected = [
-            ("Bitcoin", ["BTC"], "bc1qpf6652uylwk0uxdnpel9dv8mfka5kmygxsgz7a"),
             ("TRON (TRC-20)", ["USDT"], "TXtfWdscD8mvumh8SzhXg8zQvtg5biB7jR"),
             ("BNB Smart Chain (BEP-20)", ["BNB", "USDT", "USDC"], "0x7377C8F47a56203Da955e5f089F87524CCDE9479"),
             ("Ethereum (ERC-20)", ["ETH", "USDT", "USDC"], "0x7377C8F47a56203Da955e5f089F87524CCDE9479"),
+            ("Bitcoin", ["BTC"], "bc1qpf6652uylwk0uxdnpel9dv8mfka5kmygxsgz7a"),
             ("Solana (SPL)", ["SOL", "USDC", "USDT"], "BLSXYZVqeC4nM7Wr4wiaKUnCPbZqSo7PooWaiLE8pbJC"),
             ("TON", ["GRAM", "USDT"], "UQAh6CJCNZZ-1WiuQBYbqWzjlsU2wlkD-NPeQn6f_TdBQ2_Q"),
         ]

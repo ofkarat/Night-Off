@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.6
+
+I asked myself what people need on the first day. It turned out: less of me.
+
+- **A modest start.** The red button now leaves the app in the Dock, and it opens together with the Mac only if you ask it to. I used to move in without knocking.
+- **Everything as it was.** In About there is now a red Reset button. One press, and all settings are as on the first day. A pity that Mondays have no such button.
+- **Low battery on a slider.** Choose at what charge the Mac goes to bed. The usual is now 20%: at ten it was already fainting.
+- **Fewer words.** When I go up into the menu bar, I say so in one line, and the settings always open at the first page. It used to be a speech with a bookmark in the middle.
+
 ## 2.5
 
 Now I brag about every update in 40 languages. The word “modesty” got lost in translation.

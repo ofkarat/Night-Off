@@ -842,6 +842,35 @@
         }
       }
     },
+    "All settings are as on the first day": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All settings are as on the first day"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все настройки как в первый день"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Усі параметри як у перший день"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos los ajustes están como el primer día"
+          }
+        }
+      }
+    },
     "Bluetooth could not be turned on": {
       "extractionState": "manual",
       "localizations": {
@@ -2288,6 +2317,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "La hora fijada (%@) ha pasado mientras el Mac estaba en reposo: el temporizador ha terminado, ahora no ocurre nada"
+          }
+        }
+      }
+    },
+    "The settings from before the reset are back": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The settings from before the reset are back"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройки, которые были до сброса, вернулись"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Параметри, що були до скидання, повернулися"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Han vuelto los ajustes de antes del restablecimiento"
           }
         }
       }
