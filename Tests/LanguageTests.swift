@@ -49,7 +49,7 @@ import Foundation
         let changes = try String(contentsOf: repository.appendingPathComponent("CHANGELOG.md"), encoding: .utf8)
         let lines = changes.components(separatedBy: .newlines).filter { !$0.isEmpty && !$0.hasPrefix("# ") }
         equal(lines, zip(all, english).flatMap { ["## " + $0.version, $1.intro] + $1.points.map { "- **\($0.title)** \($0.text)" } })
-        equal(all.map(\.version), ["2.6.1", "2.6", "2.5", "2.4", "2.3", "2.2", "2.1", "2.0", "1.0"])
+        equal(all.map(\.version), ["2.6.2", "2.6.1", "2.6", "2.5", "2.4", "2.3", "2.2", "2.1", "2.0", "1.0"])
         equal(all.first?.version, try String(contentsOf: repository.appendingPathComponent("VERSION"), encoding: .utf8).trimmingCharacters(in: .whitespacesAndNewlines))
         func texts(_ story: VersionNews.Story) -> [String] { [story.intro] + story.points.flatMap { [$0.title, $0.text] } }
         for (news, original) in zip(all, english) {
@@ -106,6 +106,19 @@ import Foundation
         for (language, journal) in ["ru": "ru", "uk": "uk", "en": "en", "es": "es", "es-419": "es", "de": "en", "ar": "en", "ja": "en"] {
             equal(Loc.journalCode(for: language), journal, language)
         }
+    }
+    await test("the journal goes back seven days and no further") {
+        let text = "2026-12-01 10:00:00  a\nmore of a\n2026-12-10 09:59:59  b\n2026-12-10 10:00:00  c\nmore of c\n2026-12-11 08:00:00  d\n"
+        equal(EventLog.lines(of: text, since: "2026-12-10 10:00:00"), "2026-12-10 10:00:00  c\nmore of c\n2026-12-11 08:00:00  d\n")
+        equal(EventLog.lines(of: text, since: "2026-11-01 00:00:00"), text); equal(EventLog.lines(of: text, since: "2026-12-12 00:00:00"), ""); equal(EventLog.lines(of: "", since: "2026-12-12 00:00:00"), "")
+        let file = EventLog.shared.prepareFile(), aside = file.deletingLastPathComponent().appendingPathComponent("Night Off (old).log")
+        journal("a line of now")
+        let lately = try String(contentsOf: file, encoding: .utf8)
+        try Data(("2020-01-01 00:00:00  long ago\nand more of it\n" + lately).utf8).write(to: file)
+        try Data("older still".utf8).write(to: aside)
+        EventLog.shared.tidy()
+        let kept = try String(contentsOf: file, encoding: .utf8)
+        equal(kept, lately); expect(kept.hasSuffix("a line of now\n") && !FileManager.default.fileExists(atPath: aside.path))
     }
     await test("plural forms and units by the rules of the language") {
         func words(_ seconds: Int, _ code: String) -> String { Fmt.words(seconds, locale: Loc.locale(for: code)) }

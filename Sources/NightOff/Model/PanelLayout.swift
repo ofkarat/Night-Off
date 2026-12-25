@@ -43,6 +43,15 @@ struct PanelLayout: Equatable {
     /// The blocks to show, from top to bottom.
     var shown: [PanelBlock] { order.filter(on.contains) }
 
+    /// While Caffeine is on, everything stays where it is and its buttons appear under it. A panel without its block gets it too, otherwise
+    /// there would be no way to turn it off: after the times of Caffeine, or at the end.
+    func shown(isAwake: Bool) -> [PanelBlock] {
+        var blocks = shown
+        guard isAwake, !blocks.contains(.caffeine) else { return blocks }
+        blocks.insert(.caffeine, at: blocks.firstIndex(of: .caffeineFor).map { $0 + 1 } ?? blocks.count)
+        return blocks
+    }
+
     /// The ready-made scheme this layout is equal to. The times of the buttons and the look do not matter.
     var scheme: Scheme? { order == PanelBlock.allCases ? Scheme.allCases.first { Set($0.blocks) == on } : nil }
 

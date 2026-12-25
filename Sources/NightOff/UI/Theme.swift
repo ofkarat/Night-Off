@@ -53,23 +53,37 @@ private struct WindowLook: NSViewRepresentable {
 /// The background of the windows: a gradient, with a warm glow, northern lights, a forest or a few stars. Nothing in it moves,
 /// so it is drawn once.
 struct ThemeBackground: View {
-    @Environment(\.palette) private var palette
-
     var body: some View {
         ZStack {
-            palette.window.gradient
-            if let glow = palette.glow {
-                GeometryReader { area in
-                    RadialGradient(colors: [glow.color, glow.color.opacity(0)], center: UnitPoint(x: 0.5, y: Palette.glowMiddle),
-                                   startRadius: 0, endRadius: max(area.size.width, area.size.height) * Palette.glowReach)
-                }
-            }
-            if palette.theme.sky == .aurora, !palette.opaque { NorthernLights(strength: palette.increased ? 0.6 : 1) }
-            if palette.theme.sky != .plain { Stars() }
-            if palette.theme.sky == .tale { FairyTale(strength: palette.opaque ? 0 : palette.increased ? 0.6 : 1) }
+            Sky()
+            Ground()
         }
         .ignoresSafeArea()
         .accessibilityHidden(true)
+    }
+
+    struct Sky: View {
+        @Environment(\.palette) private var palette
+
+        var body: some View {
+            ZStack {
+                palette.window.gradient
+                if let glow = palette.glow {
+                    GeometryReader { area in
+                        RadialGradient(colors: [glow.color, glow.color.opacity(0)], center: UnitPoint(x: 0.5, y: Palette.glowMiddle),
+                                       startRadius: 0, endRadius: max(area.size.width, area.size.height) * Palette.glowReach)
+                    }
+                }
+                if palette.theme.sky == .aurora, !palette.opaque { NorthernLights(strength: palette.increased ? 0.6 : 1) }
+                if palette.theme.sky != .plain { Stars() }
+            }
+        }
+    }
+
+    /// What stands on the lower edge.
+    struct Ground: View {
+        @Environment(\.palette) private var palette
+        var body: some View { if palette.theme.sky == .tale { FairyTale(strength: palette.opaque ? 0 : palette.increased ? 0.6 : 1) } }
     }
 
     private struct Stars: View {

@@ -3,13 +3,15 @@
 import Foundation
 import os
 
-/// The journal: ~/Library/Logs/Night Off/Night Off.log, mirrored to the system log.
+/// The journal: ~/Library/Logs/Night Off/Night Off.log, mirrored to the system log. It is there to find out what went wrong last night,
+/// not to keep a record of the user: whatever is older than a week goes away by itself.
 final class EventLog {
     static let shared = EventLog()
 
     private let logger = Logger(subsystem: "com.ab.nightoff", category: "events")
     private let lock = NSLock()
-    private static let limit = 1_000_000
+    private static let day: TimeInterval = 86_400, limit = 1_000_000
+    private var tidied = Date.distantPast
     private let formatter: DateFormatter = {
         let f = DateFormatter()
         f.locale = Locale(identifier: "en_US_POSIX")
@@ -26,28 +28,54 @@ final class EventLog {
         let line = Data("\(formatter.string(from: Date()))  \(trial)\(message)\n".utf8)
         guard let handle = open() else { return }
         defer { try? handle.close() }
-        _ = try? handle.seekToEnd()
+        let size = (try? handle.seekToEnd()) ?? 0
         try? handle.write(contentsOf: line)
+        if size > Self.limit || Date().timeIntervalSince(tidied) > Self.day { forgetOld() }
     }
 
     /// Makes sure there is a file to show.
     func prepareFile() -> URL {
+        tidy()
         lock.lock()
         defer { lock.unlock() }
         try? open()?.close()
         return AppPaths.logFile
     }
 
+    /// Also at every launch: Night Off may have been closed for weeks.
+    func tidy() {
+        lock.lock()
+        defer { lock.unlock() }
+        forgetOld()
+    }
+
+    private func forgetOld() {
+        tidied = Date()
+        // Older versions put a long journal aside.
+        try? FileManager.default.removeItem(at: AppPaths.logs.appendingPathComponent("Night Off (old).log"))
+        guard let data = try? Data(contentsOf: AppPaths.logFile) else { return }
+        let text = String(decoding: data, as: UTF8.self)
+        var week = Self.lines(of: text, since: formatter.string(from: tidied.addingTimeInterval(-7 * Self.day)))
+        // Something writes again and again: only the last lines matter.
+        if week.utf8.count > Self.limit { week = String(week.suffix(Self.limit / 4).drop { $0 != "\n" }.dropFirst()) }
+        if week.utf8.count < text.utf8.count { try? Data(week.utf8).write(to: AppPaths.logFile, options: .atomic) }
+    }
+
+    /// The journal from a moment on, both as it is written in the lines. A line without a time belongs to the one before it.
+    static func lines(of text: String, since moment: String) -> String {
+        var start = text.startIndex
+        while start < text.endIndex {
+            let line = text[start...].prefix { $0 != "\n" }
+            if line.first?.isNumber == true, line.prefix(moment.count) >= moment { return String(text[start...]) }
+            start = line.endIndex < text.endIndex ? text.index(after: line.endIndex) : text.endIndex
+        }
+        return ""
+    }
+
     private func open() -> FileHandle? {
         let fm = FileManager.default
         let url = AppPaths.logFile
         try? fm.createDirectory(at: AppPaths.logs, withIntermediateDirectories: true)
-        let size = ((try? fm.attributesOfItem(atPath: url.path))?[.size] as? NSNumber)?.intValue ?? 0
-        if size > Self.limit {
-            let old = AppPaths.logs.appendingPathComponent("Night Off (old).log")
-            try? fm.removeItem(at: old)
-            try? fm.moveItem(at: url, to: old)
-        }
         if !fm.fileExists(atPath: url.path) { fm.createFile(atPath: url.path, contents: nil) }
         return try? FileHandle(forWritingTo: url)
     }

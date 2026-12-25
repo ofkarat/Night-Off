@@ -21071,251 +21071,6 @@
         }
       }
     },
-    "In case something went wrong": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "In case something went wrong"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Якщо щось пішло не так"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Если что-то пошло не так"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Falls etwas schiefgegangen ist"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Au cas où quelque chose aurait mal tourné"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Por si algo ha salido mal"
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Por si algo salió mal"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Se qualcosa è andato storto"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Caso algo tenha dado errado"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Caso algo tenha corrido mal"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Voor als er iets misging"
-          }
-        },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gdyby coś poszło nie tak"
-          }
-        },
-        "cs": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kdyby se něco pokazilo"
-          }
-        },
-        "sk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keby sa niečo pokazilo"
-          }
-        },
-        "sl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Če gre kaj narobe"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ako je nešto pošlo po zlu"
-          }
-        },
-        "hu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ha valami rosszul sült el"
-          }
-        },
-        "ro": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "În caz că ceva nu a mers bine"
-          }
-        },
-        "bg": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ако нещо се обърка"
-          }
-        },
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Σε περίπτωση που κάτι πήγε στραβά"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bir şeyler ters giderse diye"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Om något gick fel"
-          }
-        },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hvis noget gik galt"
-          }
-        },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "I tilfelle noe gikk galt"
-          }
-        },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Jos jokin meni pieleen"
-          }
-        },
-        "et": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Juhuks, kui midagi läks valesti"
-          }
-        },
-        "lv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ja kaut kas nogāja greizi"
-          }
-        },
-        "lt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Jei kas nors nepavyko"
-          }
-        },
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Per si alguna cosa no ha anat bé"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "何かうまくいかなかったときに"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "문제가 생겼을 때를 대비해"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "以防出了什么问题"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "以防出了什麼問題"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Phòng khi có gì trục trặc"
-          }
-        },
-        "th": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "เผื่อมีอะไรผิดพลาด"
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kalau-kalau ada yang tidak beres"
-          }
-        },
-        "ms": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sekiranya ada yang tidak kena"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "अगर कुछ गड़बड़ हो जाए"
-          }
-        },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "في حال حدث خطأ ما"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "למקרה שמשהו השתבש"
-          }
-        }
-      }
-    },
     "Installing…": {
       "extractionState": "manual",
       "localizations": {
@@ -48511,6 +48266,251 @@
         }
       }
     },
+    "The last 7 days, in case something went wrong": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The last 7 days, in case something went wrong"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Останні 7 днів, якщо щось пішло не так"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Последние 7 дней, если что-то пошло не так"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die letzten 7 Tage, falls etwas schiefgegangen ist"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les 7 derniers jours, au cas où quelque chose aurait mal tourné"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los últimos 7 días, por si algo ha salido mal"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los últimos 7 días, por si algo salió mal"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gli ultimi 7 giorni, se qualcosa è andato storto"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os últimos 7 dias, caso algo tenha dado errado"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os últimos 7 dias, caso algo tenha corrido mal"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De laatste 7 dagen, voor als er iets misging"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostatnie 7 dni, gdyby coś poszło nie tak"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posledních 7 dní, kdyby se něco pokazilo"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posledných 7 dní, keby sa niečo pokazilo"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadnjih 7 dni, če gre kaj narobe"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posljednjih 7 dana, ako je nešto pošlo po zlu"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az utolsó 7 nap, ha valami rosszul sült el"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ultimele 7 zile, în caz că ceva nu a mers bine"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Последните 7 дни, ако нещо се обърка"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Οι τελευταίες 7 ημέρες, σε περίπτωση που κάτι πήγε στραβά"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Son 7 gün, bir şeyler ters giderse diye"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De senaste 7 dagarna, om något gick fel"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De seneste 7 dage, hvis noget gik galt"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De siste 7 dagene, i tilfelle noe gikk galt"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viimeiset 7 päivää, jos jokin meni pieleen"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viimased 7 päeva juhuks, kui midagi läks valesti"
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pēdējās 7 dienas, ja kaut kas nogāja greizi"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paskutinės 7 dienos, jei kas nors nepavyko"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Els últims 7 dies, per si alguna cosa no ha anat bé"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "過去7日間。何かうまくいかなかったときに"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지난 7일치, 문제가 생겼을 때를 대비해"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近7天，以防出了什么问题"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近7天，以防出了什麼問題"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 ngày gần nhất, phòng khi có gì trục trặc"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 วันล่าสุด เผื่อมีอะไรผิดพลาด"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 hari terakhir, kalau-kalau ada yang tidak beres"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 hari terakhir, sekiranya ada yang tidak kena"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पिछले 7 दिन, अगर कुछ गड़बड़ हो जाए"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آخر 7 أيام، في حال حدث خطأ ما"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שבעת הימים האחרונים, למקרה שמשהו השתבש"
+          }
+        }
+      }
+    },
     "The last block stays": {
       "extractionState": "manual",
       "localizations": {
@@ -55612,251 +55612,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "עד שיגידו לו ״מספיק״"
-          }
-        }
-      }
-    },
-    "Up to five buttons, and “No limit” always comes last.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Up to five buttons, and “No limit” always comes last."
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "До п’яти кнопок, а «Без строку» завжди остання."
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "До пяти кнопок, а «Без срока» всегда последняя."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bis zu fünf Tasten, „Unbegrenzt“ steht immer am Ende."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Jusqu’à cinq boutons, et « Sans limite » est toujours en dernier."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hasta cinco botones, y «Sin límite» siempre va al final."
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hasta cinco botones, y “Sin límite” siempre va al final."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fino a cinque pulsanti, e “Senza limite” è sempre l’ultimo."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Até cinco botões, e “Sem limite” é sempre o último."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Até cinco botões, e «Sem limite» é sempre o último."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Maximaal vijf knoppen, en ‘Onbeperkt’ staat altijd achteraan."
-          }
-        },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Do pięciu przycisków, a „Bez limitu” jest zawsze ostatni."
-          }
-        },
-        "cs": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nejvýše pět tlačítek, „Bez limitu“ je vždy poslední."
-          }
-        },
-        "sk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Najviac päť tlačidiel, „Bez limitu“ je vždy posledné."
-          }
-        },
-        "sl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Največ pet gumbov, »Brez omejitve« pa je vedno zadnji."
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Najviše pet tipki, a „Bez ograničenja“ je uvijek zadnja."
-          }
-        },
-        "hu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Legfeljebb öt gomb, és mindig a „Korlátlan” az utolsó."
-          }
-        },
-        "ro": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cel mult cinci butoane, iar „Fără limită” este mereu ultimul."
-          }
-        },
-        "bg": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "До пет бутона, а „Без срок“ винаги е последен."
-          }
-        },
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Έως πέντε κουμπιά, και το «Χωρίς όριο» είναι πάντα τελευταίο."
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "En fazla beş düğme; “Süresiz” her zaman sondadır."
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Upp till fem knappar, och ”Utan gräns” är alltid sist."
-          }
-        },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Op til fem knapper, og “Uden grænse” er altid sidst."
-          }
-        },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Opptil fem knapper, og «Uten grense» er alltid sist."
-          }
-        },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enintään viisi painiketta, ja ”Ei rajaa” on aina viimeisenä."
-          }
-        },
-        "et": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kuni viis nuppu, „Piiranguta“ on alati viimane."
-          }
-        },
-        "lv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ne vairāk kā piecas pogas, un „Bez ierobežojuma” vienmēr ir pēdējā."
-          }
-        },
-        "lt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Iki penkių mygtukų, o „Be ribos“ visada paskutinis."
-          }
-        },
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fins a cinc botons, i «Sense límit» sempre va al final."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ボタンは5個までです。「無期限」は必ず最後になります。"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "버튼은 최대 5개이며 ‘제한 없음’은 항상 마지막입니다."
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "最多五个按钮，“不限时”始终在最后。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "最多五個按鈕，「不限時」一律在最後。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tối đa năm nút, và “Không giới hạn” luôn ở cuối."
-          }
-        },
-        "th": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "สูงสุดห้าปุ่ม และ “ไม่จำกัด” จะอยู่ท้ายสุดเสมอ"
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Maksimal lima tombol, dan “Tanpa batas” selalu di akhir."
-          }
-        },
-        "ms": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sehingga lima butang, dan “Tanpa had” sentiasa di hujung."
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ज़्यादा से ज़्यादा पाँच बटन, और “कोई सीमा नहीं” हमेशा आख़िर में।"
-          }
-        },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "حتى خمسة أزرار، ويأتي «بلا حد» أخيرًا دائمًا."
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "עד חמישה כפתורים, ו״ללא הגבלה״ תמיד אחרון."
           }
         }
       }

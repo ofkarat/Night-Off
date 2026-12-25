@@ -296,7 +296,6 @@ private struct MenuStage: View {
                     .environment(\.palette, look)
                     .environment(\.colorScheme, look.theme.isDark ? .dark : .light)
                     .foregroundStyle(look.text.color)
-                    .shadow(color: .black.opacity(0.4), radius: 16, y: 8)
             }
             .opacity(settings.showsInMenuBar ? 1 : 0)
             .padding(.horizontal, 8)
@@ -397,7 +396,7 @@ private struct TimesEditor: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 11) {
             Heading(block.title).padding(.leading, 4)
-            TimeList(limit: PanelLayout.timesLimit, least: 1, save: { settings.panel.setTimes($0, for: block) }, rows: $rows)
+            TimeList(least: 1, save: { settings.panel.setTimes($0, for: block) }, rows: $rows)
             TimeList.addButton($rows, limit: PanelLayout.timesLimit)
         }
         .padding(14)

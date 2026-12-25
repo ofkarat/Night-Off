@@ -46,16 +46,18 @@ struct PanelView: View {
     var session: Caffeine.Session?
     var commands = PanelCommands()
     @Environment(\.palette) private var palette
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     static let width: CGFloat = 316
     static let radius: CGFloat = 20
-    private static let margin: CGFloat = 12, inset: CGFloat = 11
+    fileprivate static let inset: CGFloat = 11
+    private static let margin: CGFloat = 12, gap: CGFloat = 8
     private static let room = width - 2 * (margin + inset)
 
     private var isAwake: Bool { session != nil }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: Self.gap) {
             if settings.panel.hasHeader { header }
             if let timer {
                 PanelCard { TimerBlock(timer: timer, settings: settings, limits: limits) }
@@ -63,15 +65,37 @@ struct PanelView: View {
                     PanelCard { caffeineRow(isOn: false, note: L("Turn on instead of the timer")) }
                 }
             } else {
-                ForEach(blocks) { view($0) }
+                ForEach(settings.panel.shown(isAwake: isAwake)) { view($0) }
             }
         }
         .padding(Self.margin)
         .frame(width: Self.width)
         .fixedSize(horizontal: false, vertical: true)
-        .background(ThemeBackground())
+        .background(Backdrop(reserve: reserve))
         .clipShape(shape)
         .overlay(shape.strokeBorder(palette.line.color, lineWidth: 1))
+        .background(shape.inset(by: 1).fill(.black).shadow(color: .black.opacity(0.4), radius: 16, y: 8))
+        .animation(reduceMotion ? nil : .easeOut(duration: 0.2), value: isAwake)
+    }
+
+    /// How much higher the panel will be with Caffeine on.
+    var reserve: CGFloat {
+        guard timer == nil, !isAwake else { return 0 }
+        return Self.controls + (settings.panel.shown.contains(.caffeine) ? 0 : Self.gap + 2 * Self.inset + Self.rowHeight)
+    }
+
+    /// The background is made for the full height from the beginning: when the panel grows, the sky stays as it is and the ground goes along with the lower edge.
+    private struct Backdrop: View {
+        let reserve: CGFloat
+
+        var body: some View {
+            GeometryReader { area in
+                let height = area.size.height + reserve
+                ThemeBackground.Sky().frame(height: height)
+                ThemeBackground.Ground().frame(height: height).offset(y: -reserve)
+            }
+            .accessibilityHidden(true)
+        }
     }
 
     private var shape: RoundedRectangle { RoundedRectangle(cornerRadius: Self.radius, style: .continuous) }
@@ -96,12 +120,6 @@ struct PanelView: View {
 
     // MARK: Blocks
 
-    /// While Caffeine is on, it comes first, whatever the layout is: this is what the panel was opened for.
-    private var blocks: [PanelBlock] {
-        let shown = settings.panel.shown
-        return isAwake ? [.caffeine] + shown.filter { $0 != .caffeine && $0 != .caffeineFor } : shown
-    }
-
     @ViewBuilder private func view(_ block: PanelBlock) -> some View {
         switch block {
         case .sleepIn:
@@ -121,22 +139,11 @@ struct PanelView: View {
             .buttonStyle(FallAsleepStyle(wide: true))
         case .caffeine:
             PanelCard {
-                if let session {
-                    EveryMinute(origin: session.end) { now in
-                        VStack(spacing: 10) {
-                            caffeineRow(isOn: true, note: note(session, now))
-                            if session.end != nil { TimeBar(part: session.partLeft(at: now)) }
-                        }
+                EveryMinute(origin: session?.end) { now in
+                    VStack(spacing: 0) {
+                        caffeineRow(isOn: isAwake, note: session.map { note($0, now) } ?? L("The Mac may fall asleep"))
+                        if let session { controls(session, now) }
                     }
-                    HStack(spacing: 7) {
-                        ForEach([1800, 3600], id: \.self) { seconds in
-                            chip(Fmt.plus(seconds)) { commands.extendCaffeine(seconds) }.disabled(session.end == nil)
-                        }
-                        chip(L("No limit"), isOn: session.end == nil) { commands.caffeineFor(0) }
-                    }
-                    .padding(.top, 11)
-                } else {
-                    caffeineRow(isOn: false, note: L("The Mac may fall asleep"))
                 }
             }
         case .caffeineFor:
@@ -175,8 +182,27 @@ struct PanelView: View {
 
     private func chip(_ title: String, isOn: Bool = false, _ action: @escaping () -> Void) -> some View {
         Button(action: action) { Text(verbatim: title) }
-            .buttonStyle(ChipButtonStyle(selected: isOn, height: 32))
+            .buttonStyle(ChipButtonStyle(selected: isOn, height: Self.chipHeight))
             .accessibilityAddTraits(isOn ? .isSelected : [])
+    }
+
+    private static let rowHeight: CGFloat = 32, barGap: CGFloat = 10, chipGap: CGFloat = 11, chipHeight: CGFloat = 32
+    private static let controls = barGap + TimeBar.height + chipGap + chipHeight
+
+    /// Under the switch while Caffeine is on.
+    private func controls(_ session: Caffeine.Session, _ now: Date) -> some View {
+        let isEndless = session.end == nil
+        return VStack(spacing: Self.chipGap) {
+            TimeBar(part: session.partLeft(at: now))
+            HStack(spacing: 7) {
+                // Without a limit these times become one, otherwise they are added to it.
+                ForEach([1800, 3600], id: \.self) { seconds in
+                    chip(isEndless ? Fmt.brief(seconds) : Fmt.plus(seconds)) { if isEndless { commands.caffeineFor(seconds) } else { commands.extendCaffeine(seconds) } }
+                }
+                chip(L("No limit"), isOn: isEndless) { commands.caffeineFor(0) }
+            }
+        }
+        .padding(.top, Self.barGap)
     }
 
     private func note(_ session: Caffeine.Session, _ now: Date) -> String {
@@ -188,7 +214,7 @@ struct PanelView: View {
         HStack(spacing: 11) {
             CupSign(size: 16)
                 .foregroundStyle((isOn ? palette.onText : palette.accent).color)
-                .frame(width: 32, height: 32)
+                .frame(width: Self.rowHeight, height: Self.rowHeight)
                 .background((isOn ? palette.on : [palette.button]).gradient, in: RoundedRectangle(cornerRadius: 9, style: .continuous))
             VStack(alignment: .leading, spacing: 1) {
                 Text(verbatim: L("Caffeine")).font(.system(size: 13.5, weight: .semibold))
@@ -215,15 +241,18 @@ private struct PanelCard<Content: View>: View {
             if let title { Heading(title).padding(.leading, 1).padding(.bottom, 8) }
             content()
         }
-        .padding(11)
+        .padding(PanelView.inset)
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(palette.card.color, in: shape)
+        // What a growing card has no room for yet.
+        .clipShape(shape)
         .overlay(shape.strokeBorder(palette.line.color, lineWidth: 1))
     }
 }
 
 /// How much of the time is left, from the full width to nothing.
 private struct TimeBar: View {
+    static let height: CGFloat = 5
     let part: Double
     @Environment(\.palette) private var palette
 
@@ -234,7 +263,7 @@ private struct TimeBar: View {
                 Capsule().fill(LinearGradient(colors: palette.ring.colors, startPoint: .leading, endPoint: .trailing)).frame(width: max(5, area.size.width * part))
             }
         }
-        .frame(height: 5)
+        .frame(height: Self.height)
         .accessibilityHidden(true)
     }
 }

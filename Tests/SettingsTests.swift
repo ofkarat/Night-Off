@@ -14,7 +14,7 @@ import Foundation
         equal(s.actions, .standard); equal(s.actions.order, [.sleep, .lock, .pause, .mute, .wifi, .bluetooth, .quitApps]); equal(s.selection, [.sleep, .lock, .pause])
         expect(s.restoresAfterWake); expect(!s.sleepsOnLowBattery); equal(s.lowBatteryLevel, 20)
         equal(s.buttons, [300, 900, 1800, 3600, 7200, 10_800], "minutes in the first row, hours in the second")
-        equal(s.caffeineButtons, [1800, 3600, 7200, 14_400, 28_800]); equal(s.caffeineTime, 3600)
+        equal(s.caffeineButtons, [1800, 3600, 7200, 14_400, 28_800, 0], "\"No limit\" comes last"); equal(s.caffeineTime, 0, "and is the one that is chosen")
         expect(s.keepsDisplayOn && !s.staysAwakeShut)
         equal(s.panel, PanelLayout()); equal(s.ownTime, 2700); equal(s.ownClock, 23 * 60)
         expect(s.showsInMenuBar && s.showsCaffeineTime); equal(s.menuBarSign, .logo); equal(s.menuBarTime, .words)
@@ -36,7 +36,7 @@ import Foundation
         equal(again.theme, .aurora); equal(again.icon, .aurora); equal(again.selection, [.sleep, .pause, .wifi])
         expect(again.followsSystem); equal(again.dayTheme, .nightOff); equal(again.nightTheme, .aurora)
         expect(!again.restoresAfterWake); expect(again.sleepsOnLowBattery); equal(again.lowBatteryLevel, 25); expect(again.lowBatteryHasWorked)
-        equal(again.buttons, [60, 5]); equal(again.caffeineButtons, [600, 60]); equal(again.caffeineTime, 60)
+        equal(again.buttons, [60, 5]); equal(again.caffeineButtons, [600, 60, 0]); equal(again.caffeineTime, 60)
         expect(!again.keepsDisplayOn && again.staysAwakeShut)
         equal(again.panel, s.panel); equal(again.ownClock, 95)
         expect(!again.showsInMenuBar && !again.showsCaffeineTime); equal(again.closing, .quit); equal(again.menuBarSign, .zzz); equal(again.menuBarTime, .digits)
@@ -54,7 +54,7 @@ import Foundation
     @MainActor func changeAll(_ s: Settings) {
         s.language = .de; s.icon = .tale; s.warning = 300; s.theme = .tale; s.followsSystem = true; s.dayTheme = .aurora; s.nightTheme = .tale
         s.setDefault(.lock, false); s.setDefault(.mute, true); s.quitRule.mode = .only; s.restoresAfterWake = false; s.sleepsOnLowBattery = true; s.lowBatteryLevel = 45
-        s.clock.add(900, now: Date(), calendar: .current); s.setButtons([60]); s.setCaffeineButtons([600]); s.keepsDisplayOn = false; s.staysAwakeShut = true
+        s.clock.add(900, now: Date(), calendar: .current); s.setButtons([60]); s.setCaffeineButtons([600]); s.caffeineTime = 600; s.keepsDisplayOn = false; s.staysAwakeShut = true
         s.showsInMenuBar = false; s.menuBarSign = .bed; s.menuBarTime = .digits; s.showsCaffeineTime = false; s.panel.choose(.quick); s.ownTime = 600; s.ownClock = 5; s.closing = .quit
         s.hasSaidWhereItIs = true
     }
@@ -140,16 +140,34 @@ import Foundation
         equal(QuickButtons.rows([]), [])
         let s = Settings(defaults: defaults)
         s.setCaffeineButtons([1, 2, 3, 4, 5, 6])
-        equal(s.caffeineButtons, [1, 2, 3, 4, 5], "\"No limit\" is the sixth")
+        equal(s.caffeineButtons, [1, 2, 3, 4, 5, 0], "\"No limit\" is the sixth")
         defaults.removePersistentDomain(forName: name)
+    }
+    await test("\"No limit\" of Caffeine can stand anywhere, but it is always there and only once") {
+        for (list, clean) in [([], [0]), ([600], [600, 0]), ([0, 600], [0, 600]), ([600, 0, 1200], [600, 0, 1200]), ([600, 600, 0, 600, 1200, 0], [600, 0, 1200]),
+                              ([1, 2, 3, 4, 5, 6, 0], [1, 2, 3, 4, 5, 0]), ([0, 1, 2, 3, 4, 5, 6], [0, 1, 2, 3, 4, 5]), ([-5, 0, 86_400, 7], [0, 7])] {
+            equal(QuickButtons.cleanCaffeine(list), clean, "\(list)")
+        }
+        let s = Settings(defaults: defaults)
+        s.setCaffeineButtons([0, 1800, 3600])
+        equal(Settings(defaults: defaults).caffeineButtons, [0, 1800, 3600], "after the next launch")
+        // What version 2.6.1 has saved.
+        defaults.set([1800, 7200], forKey: "caffeineButtons")
+        equal(Settings(defaults: defaults).caffeineButtons, [1800, 7200, 0])
+        defaults.removePersistentDomain(forName: name)
+    }
+    await test("a new button comes before \"No limit\" as long as that is the last one") {
+        equal(TimeList.rows([600, 0]).map(\.hasNoLimit), [false, true])
+        for (list, place) in [([600, 0], 1), ([0, 600], 2), ([0], 0), ([600], 1), ([], 0)] { equal(TimeList.place(in: TimeList.rows(list)), place, "\(list)") }
     }
     await test("the chosen time of Caffeine is always one of its buttons") {
         let s = Settings(defaults: defaults)
+        s.caffeineTime = 3600
         s.setCaffeineButtons([600, 1200])
-        equal(s.caffeineTime, 600, "one hour is gone")
-        s.caffeineTime = 0
-        s.setCaffeineButtons([])
-        equal(s.caffeineTime, 0, "\"No limit\" is always there")
+        equal(s.caffeineTime, 0, "one hour is gone")
+        s.caffeineTime = 1200
+        s.setCaffeineButtons([1200, 0, 600])
+        equal(s.caffeineTime, 1200); equal(Settings(defaults: defaults).caffeineTime, 1200)
         defaults.removePersistentDomain(forName: name)
     }
     await test("zero is not remembered") {

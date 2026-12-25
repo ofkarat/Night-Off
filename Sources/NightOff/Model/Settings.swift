@@ -57,7 +57,7 @@ final class Settings: ObservableObject {
 
     // MARK: Caffeine
 
-    /// The times to choose from; "No limit" comes after them.
+    /// The times to choose from, with "No limit" as zero among them.
     @Published private(set) var caffeineButtons: [Int]
     /// The last choice, in seconds; 0: no limit.
     @Published var caffeineTime: Int { didSet { defaults.set(caffeineTime, forKey: "caffeineTime") } }
@@ -248,7 +248,7 @@ final class Settings: ObservableObject {
     }
 
     func setCaffeineButtons(_ list: [Int]) {
-        let clean = QuickButtons.clean(list, limit: QuickButtons.caffeineLimit)
+        let clean = QuickButtons.cleanCaffeine(list)
         guard clean != caffeineButtons else { return }
         caffeineButtons = clean
         defaults.set(clean, forKey: "caffeineButtons")
@@ -257,9 +257,7 @@ final class Settings: ObservableObject {
     }
 
     /// The choice has to be one of the buttons: otherwise nobody could see what is chosen.
-    fileprivate static func offered(_ time: Int, among buttons: [Int]) -> Int {
-        time == 0 || buttons.contains(time) ? time : buttons.first ?? 0
-    }
+    fileprivate static func offered(_ time: Int, among buttons: [Int]) -> Int { buttons.contains(time) ? time : 0 }
 
     // MARK: Reading
 
@@ -302,8 +300,8 @@ private struct Saved {
         sleepsOnLowBattery = value("lowBattery", false)
         lowBatteryLevel = min(max(value("lowBatteryLevel", 20), LowBatteryGuard.levels.lowerBound), LowBatteryGuard.levels.upperBound)
         buttons = QuickButtons.clean(value("buttons", QuickButtons.standard), limit: QuickButtons.limit)
-        caffeineButtons = QuickButtons.clean(value("caffeineButtons", QuickButtons.standardCaffeine), limit: QuickButtons.caffeineLimit)
-        caffeineTime = Settings.offered(value("caffeineTime", 3600), among: caffeineButtons)
+        caffeineButtons = QuickButtons.cleanCaffeine(value("caffeineButtons", QuickButtons.standardCaffeine))
+        caffeineTime = Settings.offered(value("caffeineTime", 0), among: caffeineButtons)
         keepsDisplayOn = value("caffeineDisplay", true)
         staysAwakeShut = value("caffeineLidClosed", false)
         showsInMenuBar = value("menuBar", true)

@@ -87,6 +87,9 @@ struct SettingsView: View {
                 }
             }
             .background(ThemeBackground())
+            // A click on an empty place ends the typing: no number stays chosen.
+            .contentShape(Rectangle())
+            .gesture(TapGesture().onEnded { NSApp.keyWindow?.makeFirstResponder(nil) })
         }
     }
 

@@ -55,6 +55,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
             return
         }
         connect()
+        DispatchQueue.global(qos: .utility).async { EventLog.shared.tidy() }
         DockIcon.show(settings.icon)
         NSApp.mainMenu = makeMenu()
         lid.recover()

@@ -126,6 +126,11 @@ import SwiftUI
                 }
             }
         }
+        // Whatever the height of the panel is, the window around it stays the same and shows it as a whole.
+        let sign = CGRect(x: 700, y: 944, width: 24, height: 38)
+        let faces = [180.0, 420, 640].map { PanelPlace.frame(CGSize(width: PanelView.width, height: $0), under: sign, on: first) }
+        let windows = faces.map { PanelPlace.window(around: $0, on: first) }
+        for (window, face) in zip(windows, faces) { equal(window, windows[0]); expect(window.contains(face)); equal(window.midX, face.midX) }
         let middle = PanelPlace.frame(CGSize(width: 316, height: 300), under: CGRect(x: 700, y: 944, width: 24, height: 38), on: first)
         equal(middle.midX, 712)
     }
@@ -143,6 +148,35 @@ import SwiftUI
                 let size = NSHostingView(rootView: view).fittingSize
                 equal(size.width, PanelView.width, "\(language.rawValue), \(state)")
                 expect(size.height < 720, "\(language.rawValue), \(state): \(size.height)")
+            }
+        }
+    }
+    await test("Caffeine is turned on and nothing changes its place") {
+        for scheme in PanelLayout.Scheme.allCases {
+            var panel = PanelLayout()
+            panel.choose(scheme)
+            equal(panel.shown(isAwake: true), panel.shown); equal(panel.shown(isAwake: false), panel.shown)
+            panel.move(from: 0, to: 6)
+            equal(panel.shown(isAwake: true), panel.shown, "in an order of the user's own")
+        }
+        // A panel without its block: it has to be turned off somewhere.
+        var panel = PanelLayout()
+        panel.set(.caffeine, false)
+        equal(panel.shown(isAwake: false), [.sleepIn, .ownTime]); equal(panel.shown(isAwake: true), [.sleepIn, .ownTime, .caffeine])
+        panel.set(.caffeineFor, true); panel.set(.now, true)
+        equal(panel.shown(isAwake: true), [.sleepIn, .ownTime, .caffeineFor, .caffeine, .now])
+    }
+    await test("the panel knows how much higher it will be with Caffeine on") {
+        defer { settings.language = .system; settings.panel = PanelLayout() }
+        for language in [AppLanguage.en, .ru, .ar, .th] {
+            settings.language = language
+            for (scheme, hasBlock) in [(PanelLayout.Scheme.usual, true), (.full, true), (.usual, false), (.full, false)] {
+                settings.panel.choose(scheme); settings.panel.set(.caffeine, hasBlock)
+                let sleeping = PanelView(settings: settings, limits: open), heights = [nil, Date().addingTimeInterval(3600)].map { end in
+                    NSHostingView(rootView: PanelView(settings: settings, limits: open, session: .init(start: Date(), end: end))).fittingSize.height
+                }
+                equal(heights[0], heights[1], "with a limit and without one")
+                equal(NSHostingView(rootView: sleeping).fittingSize.height + sleeping.reserve, heights[0], "\(language.rawValue), \(scheme), \(hasBlock)")
             }
         }
     }

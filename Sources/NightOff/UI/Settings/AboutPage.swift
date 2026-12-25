@@ -92,7 +92,7 @@ struct AboutPage: View {
         Divide()
         SettingsRow(title: L("License"), sign: { symbol("scroll") }) { RowButton(L("Show")) { showsLicense = true } }
         Divide()
-        SettingsRow(title: L("Log"), note: L("In case something went wrong"), sign: { symbol("doc.text") }) {
+        SettingsRow(title: L("Log"), note: L("The last 7 days, in case something went wrong"), sign: { symbol("doc.text") }) {
             RowButton(L("Show")) { NSWorkspace.shared.open(EventLog.shared.prepareFile()) }
         }
     }

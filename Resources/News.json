@@ -43,6 +43,851 @@
  },
  "versions": [
   {
+   "version": "2.6.2",
+   "stories": {
+    "en": {
+     "intro": "It was little things that kept me awake, not the caffeine.",
+     "points": [
+      {
+       "title": "Caffeine without a limit.",
+       "text": "By default it now keeps the Mac awake until you say when. The “No limit” button can be dragged to any place."
+      },
+      {
+       "title": "Caffeine stays put.",
+       "text": "In the menu bar it no longer jumps to the top when you turn it on: its buttons open right under it. I had to cut its dose."
+      },
+      {
+       "title": "The dots let go.",
+       "text": "Drag, drop, done. The dots no longer stay lit, as if they were waiting for praise."
+      },
+      {
+       "title": "A log with a short memory.",
+       "text": "It keeps the last 7 days and forgets the rest by itself. I do not remember that much myself."
+      }
+     ]
+    },
+    "uk": {
+     "intro": "Спати мені заважали дрібниці, а не кофеїн.",
+     "points": [
+      {
+       "title": "Кофеїн без строку.",
+       "text": "Типово він тепер не дає Маку заснути, доки ти не скажеш «досить». Кнопку «Без строку» можна перетягнути на будь-яке місце."
+      },
+      {
+       "title": "Кофеїн сидить на місці.",
+       "text": "У рядку меню він більше не стрибає нагору, коли його вмикаєш: його кнопки відкриваються просто під ним. Довелося зменшити йому дозу."
+      },
+      {
+       "title": "Крапки відпускають.",
+       "text": "Перетягнув, відпустив, готово. Крапки більше не світяться, ніби чекають на похвалу."
+      },
+      {
+       "title": "Журнал із короткою пам’яттю.",
+       "text": "Він зберігає останні 7 днів, а решту забуває сам. Я й стільки не пам’ятаю."
+      }
+     ]
+    },
+    "ru": {
+     "intro": "Спать мне мешали мелочи, а не кофеин.",
+     "points": [
+      {
+       "title": "Кофеин без срока.",
+       "text": "По умолчанию он теперь не даёт Маку уснуть, пока ты не скажешь «хватит». Кнопку «Без срока» можно перетащить на любое место."
+      },
+      {
+       "title": "Кофеин сидит на месте.",
+       "text": "В строке меню он больше не прыгает наверх, когда его включаешь: его кнопки открываются прямо под ним. Пришлось урезать ему дозу."
+      },
+      {
+       "title": "Точки отпускают.",
+       "text": "Перетащил, отпустил, готово. Точки больше не светятся, будто ждут похвалы."
+      },
+      {
+       "title": "Журнал с короткой памятью.",
+       "text": "Он хранит последние 7 дней, а остальное забывает сам. Я и столько не помню."
+      }
+     ]
+    },
+    "de": {
+     "intro": "Es waren Kleinigkeiten, die mich wach hielten, nicht das Koffein.",
+     "points": [
+      {
+       "title": "Unbegrenztes Koffein.",
+       "text": "Standardmäßig hält es den Mac jetzt wach, bis du Stopp sagst. Die Taste „Unbegrenzt“ lässt sich an jede Stelle ziehen."
+      },
+      {
+       "title": "Das Koffein bleibt sitzen.",
+       "text": "In der Menüleiste springt es beim Einschalten nicht mehr nach oben: Seine Tasten öffnen sich direkt darunter. Ich musste ihm die Dosis kürzen."
+      },
+      {
+       "title": "Die Punkte lassen los.",
+       "text": "Ziehen, loslassen, fertig. Die Punkte leuchten nicht mehr weiter, als würden sie auf Lob warten."
+      },
+      {
+       "title": "Ein Protokoll mit kurzem Gedächtnis.",
+       "text": "Es behält die letzten 7 Tage und vergisst den Rest von selbst. So viel merke ich mir selbst nicht."
+      }
+     ]
+    },
+    "fr": {
+     "intro": "Ce sont des petits riens qui m’empêchaient de dormir, pas la caféine.",
+     "points": [
+      {
+       "title": "La caféine sans limite.",
+       "text": "Par défaut, elle garde maintenant le Mac éveillé jusqu’à ce que tu dises stop. Le bouton « Sans limite » peut être glissé où tu veux."
+      },
+      {
+       "title": "La caféine reste à sa place.",
+       "text": "Dans la barre des menus, elle ne saute plus en haut quand on l’active : ses boutons s’ouvrent juste en dessous. J’ai dû réduire sa dose."
+      },
+      {
+       "title": "Les points lâchent prise.",
+       "text": "On glisse, on lâche, c’est fait. Les points ne restent plus allumés comme s’ils attendaient des compliments."
+      },
+      {
+       "title": "Un journal à la mémoire courte.",
+       "text": "Il garde les 7 derniers jours et oublie le reste tout seul. Moi-même, je n’en retiens pas autant."
+      }
+     ]
+    },
+    "es": {
+     "intro": "Lo que no me dejaba dormir eran las pequeñeces, no la cafeína.",
+     "points": [
+      {
+       "title": "Cafeína sin límite.",
+       "text": "Por omisión, ahora mantiene despierto el Mac hasta que digas basta. El botón «Sin límite» se puede arrastrar a cualquier sitio."
+      },
+      {
+       "title": "La cafeína se queda en su sitio.",
+       "text": "En la barra de menús ya no salta arriba al activarla: sus botones se abren justo debajo. He tenido que bajarle la dosis."
+      },
+      {
+       "title": "Los puntos se sueltan.",
+       "text": "Arrastrar, soltar y listo. Los puntos ya no se quedan encendidos como si esperaran un elogio."
+      },
+      {
+       "title": "Un registro con poca memoria.",
+       "text": "Guarda los últimos 7 días y olvida el resto él solo. Yo tampoco recuerdo tanto."
+      }
+     ]
+    },
+    "es-419": {
+     "intro": "Lo que no me dejaba dormir eran los detalles, no la cafeína.",
+     "points": [
+      {
+       "title": "Cafeína sin límite.",
+       "text": "De forma predeterminada, ahora mantiene despierta la Mac hasta que digas basta. El botón “Sin límite” se puede arrastrar a cualquier lugar."
+      },
+      {
+       "title": "La cafeína se queda en su lugar.",
+       "text": "En la barra de menús ya no salta arriba cuando la activas: sus botones se abren justo debajo. Tuve que bajarle la dosis."
+      },
+      {
+       "title": "Los puntos se sueltan.",
+       "text": "Arrastrar, soltar y listo. Los puntos ya no se quedan encendidos como si esperaran un elogio."
+      },
+      {
+       "title": "Un registro con poca memoria.",
+       "text": "Guarda los últimos 7 días y olvida el resto solo. Yo tampoco recuerdo tanto."
+      }
+     ]
+    },
+    "it": {
+     "intro": "A tenermi sveglio erano le piccole cose, non la caffeina.",
+     "points": [
+      {
+       "title": "Caffeina senza limite.",
+       "text": "Di serie ora tiene sveglio il Mac finché non dici basta. Il pulsante “Senza limite” si può trascinare dove vuoi."
+      },
+      {
+       "title": "La caffeina resta al suo posto.",
+       "text": "Nella barra dei menu non salta più in alto quando la attivi: i suoi pulsanti si aprono proprio sotto. Ho dovuto ridurle la dose."
+      },
+      {
+       "title": "I puntini mollano la presa.",
+       "text": "Trascini, lasci, fatto. I puntini non restano più accesi come se aspettassero un complimento."
+      },
+      {
+       "title": "Un log dalla memoria corta.",
+       "text": "Conserva gli ultimi 7 giorni e dimentica il resto da solo. Nemmeno io ricordo così tanto."
+      }
+     ]
+    },
+    "pt-BR": {
+     "intro": "O que me tirava o sono eram os detalhes, não a cafeína.",
+     "points": [
+      {
+       "title": "Cafeína sem limite.",
+       "text": "Por padrão, agora ela mantém o Mac acordado até você dizer chega. O botão “Sem limite” pode ser arrastado para qualquer lugar."
+      },
+      {
+       "title": "A cafeína fica no lugar.",
+       "text": "Na barra de menus, ela não pula mais para o topo quando é ativada: seus botões se abrem logo abaixo. Tive que diminuir a dose dela."
+      },
+      {
+       "title": "Os pontinhos soltam.",
+       "text": "Arraste, solte, pronto. Os pontinhos não ficam mais acesos como se esperassem um elogio."
+      },
+      {
+       "title": "Um registro de memória curta.",
+       "text": "Ele guarda os últimos 7 dias e esquece o resto sozinho. Nem eu me lembro de tanto."
+      }
+     ]
+    },
+    "pt-PT": {
+     "intro": "O que me tirava o sono eram os pormenores, não a cafeína.",
+     "points": [
+      {
+       "title": "Cafeína sem limite.",
+       "text": "Por predefinição, agora mantém o Mac acordado até dizeres chega. O botão “Sem limite” pode ser arrastado para qualquer sítio."
+      },
+      {
+       "title": "A cafeína fica no seu lugar.",
+       "text": "Na barra de menus, já não salta para o topo quando a ativas: os botões dela abrem-se logo por baixo. Tive de lhe reduzir a dose."
+      },
+      {
+       "title": "Os pontinhos largam.",
+       "text": "Arrastas, largas, está feito. Os pontinhos já não ficam acesos como se esperassem um elogio."
+      },
+      {
+       "title": "Um registo de memória curta.",
+       "text": "Guarda os últimos 7 dias e esquece o resto sozinho. Nem eu me lembro de tanto."
+      }
+     ]
+    },
+    "nl": {
+     "intro": "Het waren kleinigheden die me wakker hielden, niet de cafeïne.",
+     "points": [
+      {
+       "title": "Onbeperkte cafeïne.",
+       "text": "Standaard houdt die de Mac nu wakker tot je stop zegt. De knop ‘Onbeperkt’ kun je naar elke plek slepen."
+      },
+      {
+       "title": "De cafeïne blijft zitten.",
+       "text": "In de menubalk springt de cafeïne bij het inschakelen niet meer naar boven: de knoppen gaan er vlak onder open. Ik heb de dosis moeten verlagen."
+      },
+      {
+       "title": "De puntjes laten los.",
+       "text": "Slepen, loslaten, klaar. De puntjes blijven niet meer oplichten alsof ze op een compliment wachten."
+      },
+      {
+       "title": "Een logboek met een kort geheugen.",
+       "text": "Het bewaart de laatste 7 dagen en vergeet de rest vanzelf. Zoveel onthoud ik zelf niet eens."
+      }
+     ]
+    },
+    "pl": {
+     "intro": "Spać nie dawały mi drobiazgi, a nie kofeina.",
+     "points": [
+      {
+       "title": "Kofeina bez limitu.",
+       "text": "Domyślnie nie pozwala teraz Makowi zasnąć, dopóki nie powiesz „dość”. Przycisk „Bez limitu” można przeciągnąć w dowolne miejsce."
+      },
+      {
+       "title": "Kofeina siedzi na miejscu.",
+       "text": "Na pasku menu nie skacze już na górę, gdy ją włączasz: jej przyciski otwierają się tuż pod nią. Musiałem zmniejszyć jej dawkę."
+      },
+      {
+       "title": "Kropki puszczają.",
+       "text": "Przeciągasz, puszczasz, gotowe. Kropki nie świecą się już, jakby czekały na pochwałę."
+      },
+      {
+       "title": "Dziennik z krótką pamięcią.",
+       "text": "Przechowuje ostatnie 7 dni, a resztę sam zapomina. Ja nawet tyle nie pamiętam."
+      }
+     ]
+    },
+    "cs": {
+     "intro": "Spát mi nedávaly drobnosti, ne kofein.",
+     "points": [
+      {
+       "title": "Kofein bez limitu.",
+       "text": "Ve výchozím nastavení teď drží Mac vzhůru, dokud neřekneš dost. Tlačítko „Bez limitu“ se dá přetáhnout na libovolné místo."
+      },
+      {
+       "title": "Kofein sedí na místě.",
+       "text": "V řádku nabídek už po zapnutí neskáče nahoru: jeho tlačítka se otevřou hned pod ním. Musel jsem mu snížit dávku."
+      },
+      {
+       "title": "Tečky pouštějí.",
+       "text": "Přetáhneš, pustíš, hotovo. Tečky už nezůstávají svítit, jako by čekaly na pochvalu."
+      },
+      {
+       "title": "Protokol s krátkou pamětí.",
+       "text": "Uchovává posledních 7 dní a zbytek sám zapomene. Já si nepamatuju ani tolik."
+      }
+     ]
+    },
+    "sk": {
+     "intro": "Spať mi nedávali drobnosti, nie kofeín.",
+     "points": [
+      {
+       "title": "Kofeín bez limitu.",
+       "text": "V predvolenom nastavení teraz drží Mac hore, kým nepovieš dosť. Tlačidlo „Bez limitu“ sa dá potiahnuť na ľubovoľné miesto."
+      },
+      {
+       "title": "Kofeín sedí na mieste.",
+       "text": "V lište už po zapnutí neskáče hore: jeho tlačidlá sa otvoria hneď pod ním. Musel som mu znížiť dávku."
+      },
+      {
+       "title": "Bodky púšťajú.",
+       "text": "Potiahneš, pustíš, hotovo. Bodky už nezostávajú svietiť, akoby čakali na pochvalu."
+      },
+      {
+       "title": "Záznam s krátkou pamäťou.",
+       "text": "Uchováva posledných 7 dní a zvyšok sám zabudne. Ja si nepamätám ani toľko."
+      }
+     ]
+    },
+    "sl": {
+     "intro": "Spati mi niso dale malenkosti, ne kofein.",
+     "points": [
+      {
+       "title": "Kofein brez omejitve.",
+       "text": "Privzeto zdaj drži Mac buden, dokler ne rečeš »dovolj«. Gumb »Brez omejitve« lahko povlečeš na katero koli mesto."
+      },
+      {
+       "title": "Kofein sedi na mestu.",
+       "text": "V menijski vrstici ob vklopu ne skače več na vrh: njegovi gumbi se odprejo takoj pod njim. Moral sem mu zmanjšati odmerek."
+      },
+      {
+       "title": "Pike spustijo.",
+       "text": "Povlečeš, spustiš, končano. Pike ne ostanejo več osvetljene, kot da bi čakale na pohvalo."
+      },
+      {
+       "title": "Dnevnik s kratkim spominom.",
+       "text": "Hrani zadnjih 7 dni, preostalo pa pozabi sam. Jaz si niti toliko ne zapomnim."
+      }
+     ]
+    },
+    "hr": {
+     "intro": "Spavati mi nisu dale sitnice, a ne kofein.",
+     "points": [
+      {
+       "title": "Kofein bez ograničenja.",
+       "text": "Prema zadanim postavkama sada drži Mac budnim dok ne kažeš „dosta”. Tipku „Bez ograničenja” možeš povući na bilo koje mjesto."
+      },
+      {
+       "title": "Kofein sjedi na mjestu.",
+       "text": "U traci s izbornicima više ne skače na vrh kad ga uključiš: njegove se tipke otvaraju odmah ispod njega. Morao sam mu smanjiti dozu."
+      },
+      {
+       "title": "Točkice puštaju.",
+       "text": "Povučeš, pustiš, gotovo. Točkice više ne ostaju osvijetljene kao da čekaju pohvalu."
+      },
+      {
+       "title": "Log zapis s kratkim pamćenjem.",
+       "text": "Čuva posljednjih 7 dana, a ostalo sam zaboravi. Ni ja ne pamtim toliko."
+      }
+     ]
+    },
+    "hu": {
+     "intro": "Apróságok nem hagytak aludni, nem a koffein.",
+     "points": [
+      {
+       "title": "Korlátlan koffein.",
+       "text": "Alapértelmezés szerint mostantól addig tartja ébren a Macet, amíg azt nem mondod, hogy elég. A „Korlátlan” gomb bárhová húzható."
+      },
+      {
+       "title": "A koffein a helyén marad.",
+       "text": "A menüsorban bekapcsoláskor már nem ugrik a tetejére: a gombjai közvetlenül alatta nyílnak meg. Csökkentenem kellett az adagját."
+      },
+      {
+       "title": "A pontok elengednek.",
+       "text": "Húzod, elengeded, kész. A pontok már nem világítanak tovább, mintha dicséretre várnának."
+      },
+      {
+       "title": "Egy napló rövid memóriával.",
+       "text": "Az utolsó 7 napot őrzi meg, a többit magától elfelejti. Én még ennyire sem emlékszem."
+      }
+     ]
+    },
+    "ro": {
+     "intro": "Mărunțișurile nu mă lăsau să dorm, nu cofeina.",
+     "points": [
+      {
+       "title": "Cofeină fără limită.",
+       "text": "Implicit, acum ține Mac-ul treaz până spui „destul”. Butonul „Fără limită” poate fi tras oriunde."
+      },
+      {
+       "title": "Cofeina stă la locul ei.",
+       "text": "În bara de meniu nu mai sare sus când o activezi: butoanele ei se deschid chiar dedesubt. A trebuit să-i reduc doza."
+      },
+      {
+       "title": "Punctele dau drumul.",
+       "text": "Tragi, dai drumul, gata. Punctele nu mai rămân aprinse, de parcă ar aștepta o laudă."
+      },
+      {
+       "title": "Un jurnal cu memorie scurtă.",
+       "text": "Păstrează ultimele 7 zile și uită restul singur. Nici eu nu țin minte atât."
+      }
+     ]
+    },
+    "bg": {
+     "intro": "Буден ме държаха дреболии, а не кофеинът.",
+     "points": [
+      {
+       "title": "Кофеин без срок.",
+       "text": "По подразбиране той вече държи Mac буден, докато не кажеш „стига“. Бутонът „Без срок“ може да се плъзне на всяко място."
+      },
+      {
+       "title": "Кофеинът стои на място.",
+       "text": "В лентата с менюта той вече не скача най-горе, когато го включиш: бутоните му се отварят точно под него. Наложи се да му намаля дозата."
+      },
+      {
+       "title": "Точките пускат.",
+       "text": "Плъзваш, пускаш, готово. Точките вече не остават светнати, сякаш чакат похвала."
+      },
+      {
+       "title": "Регистрационен файл с къса памет.",
+       "text": "Пази последните 7 дни, а останалото забравя сам. Аз не помня и толкова."
+      }
+     ]
+    },
+    "el": {
+     "intro": "Μικροπράγματα με κρατούσαν ξύπνιο, όχι η καφεΐνη.",
+     "points": [
+      {
+       "title": "Καφεΐνη χωρίς όριο.",
+       "text": "Από προεπιλογή κρατάει πια το Mac ξύπνιο μέχρι να πεις «φτάνει». Το κουμπί «Χωρίς όριο» σύρεται σε όποια θέση θέλεις."
+      },
+      {
+       "title": "Η καφεΐνη κάθεται στη θέση της.",
+       "text": "Στη γραμμή μενού δεν πηδάει πια στην κορυφή όταν την ενεργοποιείς: τα κουμπιά της ανοίγουν ακριβώς από κάτω. Χρειάστηκε να της μειώσω τη δόση."
+      },
+      {
+       "title": "Οι τελείες αφήνουν.",
+       "text": "Σέρνεις, αφήνεις, έτοιμο. Οι τελείες δεν μένουν πια φωτισμένες, λες και περιμένουν έπαινο."
+      },
+      {
+       "title": "Ένα αρχείο με κοντή μνήμη.",
+       "text": "Κρατάει τις τελευταίες 7 ημέρες και ξεχνάει τα υπόλοιπα μόνο του. Ούτε εγώ θυμάμαι τόσα."
+      }
+     ]
+    },
+    "tr": {
+     "intro": "Beni uyutmayan kafein değil, küçük şeylerdi.",
+     "points": [
+      {
+       "title": "Süresiz kafein.",
+       "text": "Artık varsayılan olarak Mac’i sen “yeter” diyene kadar uyanık tutuyor. “Süresiz” düğmesi istediğin yere sürüklenebilir."
+      },
+      {
+       "title": "Kafein yerinde duruyor.",
+       "text": "Menü çubuğunda açtığında artık en üste sıçramıyor: düğmeleri hemen altında açılıyor. Dozunu azaltmak zorunda kaldım."
+      },
+      {
+       "title": "Noktalar bırakıyor.",
+       "text": "Sürükle, bırak, tamam. Noktalar artık övgü bekler gibi yanık kalmıyor."
+      },
+      {
+       "title": "Kısa hafızalı bir günlük.",
+       "text": "Son 7 günü saklıyor, gerisini kendiliğinden unutuyor. Ben bile o kadarını hatırlamıyorum."
+      }
+     ]
+    },
+    "sv": {
+     "intro": "Det var småsaker som höll mig vaken, inte koffeinet.",
+     "points": [
+      {
+       "title": "Koffein utan gräns.",
+       "text": "Som standard håller det nu datorn vaken tills du säger stopp. Knappen ”Utan gräns” kan dras till vilken plats som helst."
+      },
+      {
+       "title": "Koffeinet sitter still.",
+       "text": "I menyraden hoppar det inte längre högst upp när du slår på det: knapparna öppnas precis under. Jag fick sänka dosen."
+      },
+      {
+       "title": "Prickarna släpper taget.",
+       "text": "Dra, släpp, klart. Prickarna fortsätter inte att lysa som om de väntade på beröm."
+      },
+      {
+       "title": "En logg med kort minne.",
+       "text": "Den sparar de senaste 7 dagarna och glömmer resten själv. Så mycket minns inte ens jag."
+      }
+     ]
+    },
+    "da": {
+     "intro": "Det var småting, der holdt mig vågen, ikke koffeinen.",
+     "points": [
+      {
+       "title": "Koffein uden grænse.",
+       "text": "Som standard holder den nu din Mac vågen, indtil du siger stop. Knappen “Uden grænse” kan trækkes, hvorhen du vil."
+      },
+      {
+       "title": "Koffeinen bliver siddende.",
+       "text": "I menulinjen springer den ikke længere op øverst, når du slår den til: Knapperne åbner lige nedenunder. Jeg måtte sætte dosis ned."
+      },
+      {
+       "title": "Prikkerne giver slip.",
+       "text": "Træk, slip, færdig. Prikkerne bliver ikke længere ved med at lyse, som om de ventede på ros."
+      },
+      {
+       "title": "En log med kort hukommelse.",
+       "text": "Den gemmer de seneste 7 dage og glemmer selv resten. Så meget husker jeg ikke engang selv."
+      }
+     ]
+    },
+    "nb": {
+     "intro": "Det var småting som holdt meg våken, ikke koffeinet.",
+     "points": [
+      {
+       "title": "Koffein uten grense.",
+       "text": "Som standard holder det nå Macen våken til du sier stopp. Knappen «Uten grense» kan dras hvor som helst."
+      },
+      {
+       "title": "Koffeinet blir sittende.",
+       "text": "I menylinjen hopper det ikke lenger øverst når du slår det på: Knappene åpnes rett under. Jeg måtte redusere dosen."
+      },
+      {
+       "title": "Prikkene gir slipp.",
+       "text": "Dra, slipp, ferdig. Prikkene blir ikke lenger stående og lyse som om de ventet på ros."
+      },
+      {
+       "title": "En logg med kort hukommelse.",
+       "text": "Den tar vare på de siste 7 dagene og glemmer resten selv. Så mye husker ikke jeg engang."
+      }
+     ]
+    },
+    "fi": {
+     "intro": "Pikkuasiat pitivät minut hereillä, ei kofeiini.",
+     "points": [
+      {
+       "title": "Kofeiinia ilman rajaa.",
+       "text": "Oletuksena se pitää Macin nyt hereillä, kunnes sanot, että riittää. Ei rajaa -painikkeen voi vetää mihin kohtaan tahansa."
+      },
+      {
+       "title": "Kofeiini pysyy paikallaan.",
+       "text": "Valikkorivillä se ei enää hyppää ylimmäksi, kun laitat sen päälle: sen painikkeet avautuvat heti alle. Jouduin pienentämään sen annosta."
+      },
+      {
+       "title": "Pisteet päästävät irti.",
+       "text": "Vedä, päästä irti, valmis. Pisteet eivät enää jää hehkumaan kuin odottaisivat kehuja."
+      },
+      {
+       "title": "Loki, jolla on lyhyt muisti.",
+       "text": "Se säilyttää viimeiset 7 päivää ja unohtaa loput itse. En minäkään muista niin paljon."
+      }
+     ]
+    },
+    "et": {
+     "intro": "Mind hoidsid ärkvel pisiasjad, mitte kofeiin.",
+     "points": [
+      {
+       "title": "Piiranguta kofeiin.",
+       "text": "Vaikimisi hoiab see Maci nüüd ärkvel, kuni ütled „aitab“. Nupu „Piiranguta“ saab lohistada ükskõik kuhu."
+      },
+      {
+       "title": "Kofeiin püsib paigal.",
+       "text": "Menüüribal ei hüppa see sisselülitamisel enam kõige üles: selle nupud avanevad otse selle all. Pidin ta annust vähendama."
+      },
+      {
+       "title": "Täpid lasevad lahti.",
+       "text": "Lohistad, lased lahti, valmis. Täpid ei jää enam helendama, nagu ootaksid kiitust."
+      },
+      {
+       "title": "Lühikese mäluga logi.",
+       "text": "See säilitab viimased 7 päeva ja unustab ülejäänu ise. Mina ei mäleta sedagi."
+      }
+     ]
+    },
+    "lv": {
+     "intro": "Gulēt man neļāva sīkumi, nevis kofeīns.",
+     "points": [
+      {
+       "title": "Kofeīns bez ierobežojuma.",
+       "text": "Pēc noklusējuma tas tagad neļauj Mac aizmigt, līdz pateiksi “pietiek”. Pogu “Bez ierobežojuma” var vilkt uz jebkuru vietu."
+      },
+      {
+       "title": "Kofeīns sēž savā vietā.",
+       "text": "Izvēlņu joslā tas vairs nelec augšā, kad to ieslēdz: tā pogas atveras tieši zem tā. Nācās samazināt tam devu."
+      },
+      {
+       "title": "Punkti atlaiž.",
+       "text": "Pavelc, atlaid, gatavs. Punkti vairs nepaliek izgaismoti, it kā gaidītu uzslavu."
+      },
+      {
+       "title": "Žurnāls ar īsu atmiņu.",
+       "text": "Tas glabā pēdējās 7 dienas, bet pārējo aizmirst pats. Es neatceros pat tik daudz."
+      }
+     ]
+    },
+    "lt": {
+     "intro": "Miegoti man neleido smulkmenos, o ne kofeinas.",
+     "points": [
+      {
+       "title": "Kofeinas be ribos.",
+       "text": "Pagal numatytuosius nustatymus jis dabar neleidžia „Mac“ užmigti, kol nepasakysi „gana“. Mygtuką „Be ribos“ galima nuvilkti į bet kurią vietą."
+      },
+      {
+       "title": "Kofeinas sėdi vietoje.",
+       "text": "Meniu juostoje įjungtas jis nebešoka į viršų: jo mygtukai atsidaro iškart po juo. Teko sumažinti jam dozę."
+      },
+      {
+       "title": "Taškeliai paleidžia.",
+       "text": "Nuvilkai, paleidai, ir viskas. Taškeliai nebešviečia, tarsi lauktų pagyrimo."
+      },
+      {
+       "title": "Žurnalas su trumpa atmintimi.",
+       "text": "Jis saugo paskutines 7 dienas, o visa kita pamiršta pats. Aš ir tiek neprisimenu."
+      }
+     ]
+    },
+    "ca": {
+     "intro": "El que no em deixava dormir eren les petiteses, no la cafeïna.",
+     "points": [
+      {
+       "title": "Cafeïna sense límit.",
+       "text": "Per omissió, ara manté despert el Mac fins que diguis prou. El botó «Sense límit» es pot arrossegar a qualsevol lloc."
+      },
+      {
+       "title": "La cafeïna es queda al seu lloc.",
+       "text": "A la barra de menús ja no salta a dalt quan l’actives: els seus botons s’obren just a sota. He hagut d’abaixar-li la dosi."
+      },
+      {
+       "title": "Els punts deixen anar.",
+       "text": "Arrossegues, deixes anar i llest. Els punts ja no es queden encesos com si esperessin un elogi."
+      },
+      {
+       "title": "Un registre amb poca memòria.",
+       "text": "Guarda els últims 7 dies i oblida la resta tot sol. Jo tampoc no en recordo tant."
+      }
+     ]
+    },
+    "ja": {
+     "intro": "眠れなかったのは、カフェインではなく小さなことのせいでした。",
+     "points": [
+      {
+       "title": "カフェインは無期限に。",
+       "text": "標準では、「もういい」と言うまでMacを起こしておきます。「無期限」ボタンは好きな場所にドラッグできます。"
+      },
+      {
+       "title": "カフェインは席を立ちません。",
+       "text": "メニューバーでオンにしても、上に飛び出さなくなりました。ボタンはすぐ下に開きます。量を減らしたおかげです。"
+      },
+      {
+       "title": "点々は手を離します。",
+       "text": "ドラッグして、離して、おしまい。ほめられるのを待つように光り続けることはなくなりました。"
+      },
+      {
+       "title": "記憶の短いログ。",
+       "text": "残すのは過去7日間だけで、あとは自分で忘れます。わたしもそんなには覚えていません。"
+      }
+     ]
+    },
+    "ko": {
+     "intro": "잠을 못 자게 한 건 카페인이 아니라 사소한 것들이었어요.",
+     "points": [
+      {
+       "title": "제한 없는 카페인.",
+       "text": "이제 기본으로 그만이라고 할 때까지 Mac을 깨워 둬요. ‘제한 없음’ 버튼은 원하는 자리로 드래그할 수 있어요."
+      },
+      {
+       "title": "카페인이 제자리를 지켜요.",
+       "text": "메뉴 막대에서 켜도 더는 맨 위로 뛰어오르지 않아요. 버튼이 바로 아래에 열려요. 양을 좀 줄였거든요."
+      },
+      {
+       "title": "점들이 손을 놓아요.",
+       "text": "끌어서 놓으면 끝이에요. 이제 칭찬을 기다리듯 계속 빛나고 있지 않아요."
+      },
+      {
+       "title": "기억이 짧은 로그.",
+       "text": "지난 7일만 남기고 나머지는 알아서 잊어요. 저도 그만큼은 기억하지 못해요."
+      }
+     ]
+    },
+    "zh-Hans": {
+     "intro": "让我睡不着的是些小事，不是咖啡因。",
+     "points": [
+      {
+       "title": "不限时的咖啡因。",
+       "text": "现在它默认让Mac一直醒着，直到你说“够了”。“不限时”按钮可以拖到任意位置。"
+      },
+      {
+       "title": "咖啡因坐得住了。",
+       "text": "在菜单栏里打开它时，它不再跳到最上面：按钮就在它下方展开。我只好给它减了量。"
+      },
+      {
+       "title": "小圆点会松手了。",
+       "text": "拖动，松开，完成。小圆点不会再一直亮着，好像在等表扬。"
+      },
+      {
+       "title": "记性很短的日志。",
+       "text": "它只保留最近7天，其余的会自己忘掉。我自己也记不住那么多。"
+      }
+     ]
+    },
+    "zh-Hant": {
+     "intro": "讓我睡不著的是些小事，不是咖啡因。",
+     "points": [
+      {
+       "title": "不限時的咖啡因。",
+       "text": "現在它預設讓Mac一直醒著，直到你說「夠了」。「不限時」按鈕可以拖到任何位置。"
+      },
+      {
+       "title": "咖啡因坐得住了。",
+       "text": "在選單列裡打開它時，它不再跳到最上面：按鈕就在它下方展開。我只好幫它減量。"
+      },
+      {
+       "title": "小圓點會鬆手了。",
+       "text": "拖移，放開，完成。小圓點不會再一直亮著，好像在等稱讚。"
+      },
+      {
+       "title": "記性很短的記錄檔。",
+       "text": "它只保留最近7天，其餘的會自己忘掉。我自己也記不住那麼多。"
+      }
+     ]
+    },
+    "vi": {
+     "intro": "Thứ khiến tôi mất ngủ là những điều nhỏ nhặt, không phải caffeine.",
+     "points": [
+      {
+       "title": "Caffeine không giới hạn.",
+       "text": "Giờ theo mặc định, nó giữ cho máy Mac thức cho đến khi bạn bảo thôi. Nút “Không giới hạn” có thể kéo đến bất kỳ vị trí nào."
+      },
+      {
+       "title": "Caffeine ngồi yên một chỗ.",
+       "text": "Trong thanh menu, nó không còn nhảy lên trên cùng khi được bật: các nút của nó mở ra ngay bên dưới. Tôi đã phải giảm liều cho nó."
+      },
+      {
+       "title": "Các dấu chấm biết buông.",
+       "text": "Kéo, thả, xong. Các dấu chấm không còn sáng mãi như thể đang chờ lời khen."
+      },
+      {
+       "title": "Nhật ký có trí nhớ ngắn.",
+       "text": "Nó giữ 7 ngày gần nhất và tự quên phần còn lại. Chính tôi cũng không nhớ được nhiều đến thế."
+      }
+     ]
+    },
+    "th": {
+     "intro": "ที่ทำให้ผมนอนไม่หลับคือเรื่องเล็ก ๆ น้อย ๆ ไม่ใช่คาเฟอีน",
+     "points": [
+      {
+       "title": "คาเฟอีนแบบไม่จำกัด",
+       "text": "ตอนนี้ค่าเริ่มต้นคือทำให้ Mac ตื่นอยู่จนกว่าคุณจะบอกว่าพอ ส่วนปุ่ม “ไม่จำกัด” ลากไปวางตรงไหนก็ได้"
+      },
+      {
+       "title": "คาเฟอีนนั่งอยู่กับที่",
+       "text": "ในแถบเมนู พอเปิดใช้แล้วมันไม่กระโดดขึ้นไปบนสุดอีกต่อไป ปุ่มของมันจะเปิดออกข้างใต้พอดี ผมต้องลดปริมาณให้มัน"
+      },
+      {
+       "title": "จุดเล็ก ๆ รู้จักปล่อยมือ",
+       "text": "ลาก ปล่อย เสร็จ จุดเล็ก ๆ ไม่สว่างค้างเหมือนรอคำชมอีกแล้ว"
+      },
+      {
+       "title": "บันทึกการใช้งานที่ความจำสั้น",
+       "text": "มันเก็บแค่ 7 วันล่าสุด ที่เหลือลืมเองหมด ผมเองก็จำได้ไม่ถึงขนาดนั้น"
+      }
+     ]
+    },
+    "id": {
+     "intro": "Yang membuat saya terjaga adalah hal-hal kecil, bukan kafein.",
+     "points": [
+      {
+       "title": "Kafein tanpa batas.",
+       "text": "Secara default, kini Mac terus terjaga sampai kamu bilang cukup. Tombol “Tanpa batas” bisa diseret ke mana saja."
+      },
+      {
+       "title": "Kafein duduk di tempatnya.",
+       "text": "Di bar menu, kafein tidak lagi melompat ke atas saat dinyalakan: tombol-tombolnya terbuka tepat di bawahnya. Saya terpaksa mengurangi dosisnya."
+      },
+      {
+       "title": "Titik-titiknya mau melepas.",
+       "text": "Seret, lepas, selesai. Titik-titiknya tidak lagi menyala terus seolah menunggu pujian."
+      },
+      {
+       "title": "Log dengan ingatan pendek.",
+       "text": "Log ini menyimpan 7 hari terakhir dan melupakan sisanya sendiri. Saya sendiri tidak ingat sebanyak itu."
+      }
+     ]
+    },
+    "ms": {
+     "intro": "Yang membuat saya berjaga ialah perkara kecil, bukan kafein.",
+     "points": [
+      {
+       "title": "Kafein tanpa had.",
+       "text": "Secara lalai, kini Mac terus berjaga sehingga anda kata cukup. Butang “Tanpa had” boleh diseret ke mana-mana sahaja."
+      },
+      {
+       "title": "Kafein duduk di tempatnya.",
+       "text": "Dalam bar menu, kafein tidak lagi melompat ke atas apabila dihidupkan: butang-butangnya terbuka betul-betul di bawahnya. Saya terpaksa mengurangkan dosnya."
+      },
+      {
+       "title": "Titik-titiknya melepaskan.",
+       "text": "Seret, lepas, siap. Titik-titiknya tidak lagi terus menyala seolah-olah menunggu pujian."
+      },
+      {
+       "title": "Log dengan ingatan pendek.",
+       "text": "Log ini menyimpan 7 hari terakhir dan melupakan yang lain sendiri. Saya sendiri pun tidak ingat sebanyak itu."
+      }
+     ]
+    },
+    "hi": {
+     "intro": "मुझे छोटी-छोटी बातों ने जगाए रखा, कैफ़ीन ने नहीं।",
+     "points": [
+      {
+       "title": "बिना सीमा की कैफ़ीन।",
+       "text": "अब आम तौर पर यह Mac को तब तक जगाए रखती है जब तक आप “बस” न कहें। “कोई सीमा नहीं” बटन को खींचकर कहीं भी रखा जा सकता है।"
+      },
+      {
+       "title": "कैफ़ीन अपनी जगह पर बैठी रहती है।",
+       "text": "मेनू बार में चालू करने पर यह अब उछलकर ऊपर नहीं जाती: इसके बटन ठीक इसके नीचे खुलते हैं। मुझे इसकी ख़ुराक घटानी पड़ी।"
+      },
+      {
+       "title": "बिंदु अब छोड़ देते हैं।",
+       "text": "खींचिए, छोड़िए, हो गया। बिंदु अब जले नहीं रहते, मानो तारीफ़ का इंतज़ार हो।"
+      },
+      {
+       "title": "छोटी याददाश्त वाला लॉग।",
+       "text": "यह पिछले 7 दिन रखता है और बाक़ी ख़ुद भूल जाता है। इतना तो मुझे भी याद नहीं रहता।"
+      }
+     ]
+    },
+    "ar": {
+     "intro": "ما أبقاني مستيقظًا هو الأشياء الصغيرة، لا الكافيين.",
+     "points": [
+      {
+       "title": "كافيين بلا حد.",
+       "text": "يُبقي الكافيين الـ Mac مستيقظًا الآن افتراضيًا إلى أن تقول «يكفي». ويمكن سحب زر «بلا حد» إلى أي مكان."
+      },
+      {
+       "title": "الكافيين يبقى في مكانه.",
+       "text": "في شريط القائمة لم يعد يقفز إلى الأعلى عند تشغيله: أزراره تُفتح تحته مباشرة. اضطررت إلى تخفيف جرعته."
+      },
+      {
+       "title": "النقاط تُفلت.",
+       "text": "اسحب، أفلت، انتهى الأمر. لم تعد النقاط تبقى مضيئة وكأنها تنتظر المديح."
+      },
+      {
+       "title": "سجل بذاكرة قصيرة.",
+       "text": "يحتفظ بآخر 7 أيام وينسى الباقي من تلقاء نفسه. أنا نفسي لا أتذكر كل هذا."
+      }
+     ]
+    },
+    "he": {
+     "intro": "מה שלא נתן לי לישון היו הדברים הקטנים, לא הקפאין.",
+     "points": [
+      {
+       "title": "קפאין ללא הגבלה.",
+       "text": "כברירת מחדל הוא משאיר עכשיו את ה-Mac ער עד שיגידו לו ״מספיק״. את הכפתור ״ללא הגבלה״ אפשר לגרור לכל מקום."
+      },
+      {
+       "title": "הקפאין יושב במקום.",
+       "text": "בשורת התפריטים הוא כבר לא קופץ למעלה כשמפעילים אותו: הכפתורים שלו נפתחים ממש מתחתיו. נאלצתי להקטין לו את המנה."
+      },
+      {
+       "title": "הנקודות משחררות.",
+       "text": "גוררים, משחררים, וזהו. הנקודות כבר לא נשארות מוארות כאילו הן מחכות למחמאה."
+      },
+      {
+       "title": "קובץ רישום עם זיכרון קצר.",
+       "text": "הוא שומר את שבעת הימים האחרונים ושוכח את השאר בעצמו. גם אני לא זוכר כל כך הרבה."
+      }
+     ]
+    }
+   }
+  },
+  {
    "version": "2.6.1",
    "stories": {
     "en": {

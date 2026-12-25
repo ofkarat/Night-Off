@@ -87,7 +87,7 @@ You only need to do this once. New versions are installed from inside the app.
 Open Night Off, press a quick button such as +30 min or type a time, and press Start. The Mac will warn you a minute before it goes to sleep, and you can cancel or add 15 minutes.
 
 **How do I stop my MacBook from going to sleep?**
-Open the Caffeine section, choose how long, and press the cup.
+Open the Caffeine section and press the cup. The Mac stays awake until you say when, or for as long as you choose.
 
 **Will it stay awake with the lid closed?**
 Yes, if you turn that option on. Do not put a working MacBook in a bag: it gets hot. Night Off ends this mode by itself when the battery is low or the Mac overheats.
@@ -103,7 +103,7 @@ No. It is a small native app, and with the window closed and no timer running it
 
 ## Privacy
 
-Night Off connects to the internet for updates only: once a day it asks GitHub whether there is a new version, and downloads it if you agree. You can turn the daily check off in Settings → About. macOS asks for permission to use Bluetooth only if you choose to turn Bluetooth off with the timer.
+Night Off connects to the internet for updates only: once a day it asks GitHub whether there is a new version, and downloads it if you agree. You can turn the daily check off in Settings → About. macOS asks for permission to use Bluetooth only if you choose to turn Bluetooth off with the timer. The log stays on your Mac and only goes back seven days.
 
 ## Support the project
 
@@ -187,7 +187,7 @@ Night Off, Светлая, Тёмная, Сияние и Сказка: ночн�
 Открой Night Off, нажми быструю кнопку, например «+30 мин», или введи время и нажми «Запустить». За минуту до сна Мак предупредит: можно отменить или добавить 15 минут.
 
 **Как сделать, чтобы Мак не уходил в сон?**
-Открой раздел «Кофеин», выбери срок и нажми на чашку. Это и есть антисон, он же антислип.
+Открой раздел «Кофеин» и нажми на чашку. Мак не уснёт, пока ты не скажешь «хватит», или столько, сколько ты выберешь. Это и есть антисон, он же антислип.
 
 **А с закрытой крышкой?**
 Можно, если включить эту настройку. Не клади работающий MacBook в сумку: он греется. При низком заряде и перегреве Night Off сам выключит этот режим.
@@ -199,7 +199,7 @@ Night Off, Светлая, Тёмная, Сияние и Сказка: ночн�
 Раздел «Кофеин» делает то же основное дело. Разница в том, что Night Off умеет и наоборот: усыплять Мак по таймеру.
 
 **Программа следит за мной?**
-Нет. Раз в сутки она спрашивает у GitHub, нет ли новой версии, и это можно выключить. Аккаунтов, рекламы и слежки нет.
+Нет. Раз в сутки она спрашивает у GitHub, нет ли новой версии, и это можно выключить. Аккаунтов, рекламы и слежки нет. Журнал лежит только на твоём Маке и хранит последние семь дней.
 
 **Поддержать меня** можно по адресам из [таблицы выше](#support-the-project). Одна чашка кофе равна примерно трём исправленным ошибкам и одной новой. Нашёл ошибку или есть идея, пиши в [Telegram](https://t.me/ofkarat).
 
@@ -268,7 +268,7 @@ Night Off, Світла, Темна, Сяйво і Казка: нічний лі
 Відкрий Night Off, натисни швидку кнопку, наприклад «+30 хв», або введи час і натисни «Запустити». За хвилину до сну Мак попередить: можна скасувати або додати 15 хвилин.
 
 **Як зробити, щоб Мак не йшов у сон?**
-Відкрий розділ «Кофеїн», обери термін і натисни на чашку.
+Відкрий розділ «Кофеїн» і натисни на чашку. Мак не засне, доки ти не скажеш «досить», або стільки, скільки ти обереш.
 
 **А із закритою кришкою?**
 Можна, якщо ввімкнути цей параметр. Не клади працюючий MacBook у сумку: він гріється. За низького заряду та перегріву Night Off сам вимкне цей режим.
@@ -280,7 +280,7 @@ Night Off, Світла, Темна, Сяйво і Казка: нічний лі
 Розділ «Кофеїн» робить те саме. Різниця в тому, що Night Off уміє й навпаки: присипляти Мак за таймером.
 
 **Програма стежить за мною?**
-Ні. Раз на добу вона питає в GitHub, чи немає нової версії, і це можна вимкнути. Акаунтів, реклами та стеження немає.
+Ні. Раз на добу вона питає в GitHub, чи немає нової версії, і це можна вимкнути. Акаунтів, реклами та стеження немає. Журнал лежить тільки на твоєму Маку і зберігає останні сім днів.
 
 **Підтримати мене** можна за адресами з [таблиці вище](#support-the-project). Одна чашка кави дорівнює приблизно трьом виправленим помилкам і одній новій. Знайшов помилку або маєш ідею, пиши в [Telegram](https://t.me/ofkarat).
 

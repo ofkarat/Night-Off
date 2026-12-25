@@ -19,13 +19,13 @@ enum Reorder {
     }
 }
 
-/// Rows that change places: by dragging their handle, with the arrow keys on it, and through VoiceOver.
+/// Rows that change places: by dragging their handle and through VoiceOver. A handle is never "chosen": it is taken, moved and let go.
 struct ReorderRows<ID: Hashable, Row: View>: View {
     let ids: [ID]
     /// For VoiceOver.
     let name: (ID) -> String
     let move: (_ from: Int, _ to: Int) -> Void
-    /// Nil: the rows cannot be removed. Otherwise with a right click, the Delete key on the handle and through VoiceOver.
+    /// Nil: the rows cannot be removed. Otherwise with a right click and through VoiceOver.
     var delete: ((ID) -> Void)?
     @ViewBuilder let row: (ID) -> Row
 
@@ -33,7 +33,6 @@ struct ReorderRows<ID: Hashable, Row: View>: View {
     @UIState private var dragged: ID?
     @UIState private var start: (index: Int, heights: [CGFloat]) = (0, [])
     @UIState private var offset: CGFloat = 0
-    @FocusState private var focused: ID?
     @Environment(\.palette) private var palette
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
@@ -64,24 +63,10 @@ struct ReorderRows<ID: Hashable, Row: View>: View {
     }
 
     private func handle(_ id: ID) -> some View {
-        let shape = RoundedRectangle(cornerRadius: 6, style: .continuous)
-        return Grip()
+        Grip()
             .foregroundStyle(palette.secondary.color)
             .frame(width: 24, height: 28)
-            .focusRing(shape, focused == id)
-            .contentShape(shape)
-            .focusable(true, interactions: .edit)
-            .focused($focused, equals: id)
-            .focusEffectDisabled()
-            .onKeyPress(keys: [.upArrow, .downArrow], phases: [.down, .repeat]) { key in
-                step(id, by: key.key == .upArrow ? -1 : 1)
-                return .handled
-            }
-            .onKeyPress(keys: [.delete, .deleteForward]) { _ in
-                guard let delete else { return .ignored }
-                delete(id)
-                return .handled
-            }
+            .contentShape(Rectangle())
             .gesture(drag(id))
             .help(L("Change the order"))
             .accessibilityElement()
@@ -111,6 +96,7 @@ struct ReorderRows<ID: Hashable, Row: View>: View {
             .onChanged { change in
                 guard let index = ids.firstIndex(of: id) else { return }
                 if dragged != id {
+                    NSApp.keyWindow?.makeFirstResponder(nil)
                     dragged = id
                     start = (index, ids.map { heights[$0] ?? 48 })
                 }

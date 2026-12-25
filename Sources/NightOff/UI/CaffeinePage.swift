@@ -21,7 +21,7 @@ struct CaffeinePage: View {
             Spacer(minLength: 0)
             Card {
                 Heading(L("For how long")).padding(.bottom, 9)
-                ButtonGrid(list: settings.caffeineButtons + [0], title: Self.title, isSelected: { settings.caffeineTime == $0 }) { seconds in
+                ButtonGrid(list: settings.caffeineButtons, title: Self.title, isSelected: { settings.caffeineTime == $0 }) { seconds in
                     settings.caffeineTime = seconds
                     // At once, and counted from this minute.
                     if caffeine.isOn { caffeine.start(seconds: seconds) }

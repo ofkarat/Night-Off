@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.6.2
+
+It was little things that kept me awake, not the caffeine.
+
+- **Caffeine without a limit.** By default it now keeps the Mac awake until you say when. The “No limit” button can be dragged to any place.
+- **Caffeine stays put.** In the menu bar it no longer jumps to the top when you turn it on: its buttons open right under it. I had to cut its dose.
+- **The dots let go.** Drag, drop, done. The dots no longer stay lit, as if they were waiting for praise.
+- **A log with a short memory.** It keeps the last 7 days and forgets the rest by itself. I do not remember that much myself.
+
 ## 2.6.1
 
 A small update. I pressed Reset myself and only thought about it afterwards.

@@ -32,18 +32,16 @@ private struct SectionButtons: View {
         _rows = UIState(initialValue: TimeList.rows(section == .sleep ? settings.buttons : settings.caffeineButtons))
     }
 
-    private var limit: Int { section == .sleep ? QuickButtons.limit : QuickButtons.caffeineLimit }
-
     var body: some View {
         VStack(alignment: .leading, spacing: 13) {
-            TimeList(limit: limit, hasSeconds: section == .sleep, last: section == .caffeine ? L("No limit") : nil, save: save, rows: $rows)
+            TimeList(hasSeconds: section == .sleep, save: save, rows: $rows)
             HStack {
-                TimeList.addButton($rows, limit: limit)
+                TimeList.addButton($rows, limit: QuickButtons.limit)
                 Spacer()
                 Button(action: restoreStandard) { Text(verbatim: L("Restore defaults")).font(.system(size: 13, weight: .medium)) }
                     .buttonStyle(WordButtonStyle(tone: \.secondary))
             }
-            Text(verbatim: section == .sleep ? L("Up to six buttons. Drag to change the order.") : L("Up to five buttons, and “No limit” always comes last."))
+            Text(verbatim: L("Up to six buttons. Drag to change the order."))
                 .font(.system(size: 11.5))
                 .foregroundStyle(palette.secondary.color)
                 .fixedSize(horizontal: false, vertical: true)

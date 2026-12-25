@@ -6,11 +6,19 @@ import SwiftUI
 /// Where the panel stands: under its sign, as a whole on the screen.
 enum PanelPlace {
     static let margin: CGFloat = 8, gap: CGFloat = 6
+    /// At both sides of the panel, for its shadow.
+    static let air: CGFloat = 36
 
     static func frame(_ size: CGSize, under sign: CGRect, on screen: CGRect) -> CGRect {
         let x = min(max(sign.midX - size.width / 2, screen.minX + margin), screen.maxX - size.width - margin)
         let top = min(sign.minY, screen.maxY) - gap
         return CGRect(x: x.rounded(), y: max(top - size.height, screen.minY + margin).rounded(), width: size.width, height: size.height)
+    }
+
+    /// The window around the panel reaches down to the edge of the screen and can be seen only where the panel is. It stays as it is while the
+    /// panel grows and shrinks in it: a window that changes its size flickers.
+    static func window(around panel: CGRect, on screen: CGRect) -> CGRect {
+        CGRect(x: panel.minX - air, y: screen.minY, width: panel.width + 2 * air, height: panel.maxY + gap - screen.minY)
     }
 }
 
@@ -18,7 +26,7 @@ enum PanelPlace {
 @MainActor
 final class PanelController {
     private let makeContent: () -> LivePanel
-    private var panel: NSPanel?
+    private var panel: KeyPanel?
     private var place: (sign: CGRect, screen: CGRect) = (.zero, .zero)
     private var observers: [(NotificationCenter, NSObjectProtocol)] = []
     private var monitor: Any?
@@ -46,7 +54,8 @@ final class PanelController {
         new.isReleasedWhenClosed = false
         new.isOpaque = false
         new.backgroundColor = .clear
-        new.hasShadow = true
+        // The panel has a shadow of its own: it grows together with it.
+        new.hasShadow = false
         new.animationBehavior = .utilityWindow
         new.title = "Night Off"
         new.onCancel = { [weak self] in self?.close() }
@@ -76,11 +85,11 @@ final class PanelController {
         onChange?()
     }
 
-    /// The upper edge stays where it is.
     private func fit(_ size: CGSize) {
         guard let panel, size.height > 0 else { return }
-        panel.setFrame(PanelPlace.frame(size, under: place.sign, on: place.screen), display: true)
-        panel.invalidateShadow()
+        let face = PanelPlace.frame(size, under: place.sign, on: place.screen), frame = PanelPlace.window(around: face, on: place.screen)
+        if panel.frame != frame { panel.setFrame(frame, display: true) }
+        panel.face = face
     }
 
     /// A click elsewhere, another desktop or other displays: the panel goes away.
@@ -100,9 +109,17 @@ final class PanelController {
 
     private final class KeyPanel: NSPanel {
         var onCancel: (() -> Void)?
+        /// What can be seen of it, on the screen.
+        var face = CGRect.zero
         override var canBecomeKey: Bool { true }
         override var canBecomeMain: Bool { false }
         override func cancelOperation(_ sender: Any?) { onCancel?() }
+
+        /// Next to the panel there is nothing but its shadow: a click there is a click elsewhere.
+        override func sendEvent(_ event: NSEvent) {
+            let isClick = [.leftMouseDown, .rightMouseDown, .otherMouseDown].contains(event.type)
+            if isClick, !face.contains(convertPoint(toScreen: event.locationInWindow)) { onCancel?() } else { super.sendEvent(event) }
+        }
     }
 
     /// Tells the height of the content, which changes with what is on.
@@ -112,6 +129,7 @@ final class PanelController {
         func body(content: Content) -> some View {
             content
                 .background(GeometryReader { area in Color.clear.onChange(of: area.size, initial: true) { report(area.size) } })
+                .padding(.top, PanelPlace.gap)
                 .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
         }
     }

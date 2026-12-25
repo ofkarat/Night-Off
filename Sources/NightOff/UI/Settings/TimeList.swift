@@ -7,48 +7,43 @@ struct TimeList: View {
     struct Row: Identifiable, Equatable {
         let id = UUID()
         var seconds: Int
+        /// "No limit" of Caffeine: it can be moved, but not changed or deleted.
+        var hasNoLimit = false
         var isNew = false
+
+        var title: String { hasNoLimit ? L("No limit") : Fmt.exact(seconds) }
     }
 
-    let limit: Int
     /// The last ones cannot be deleted.
     var least = 0
     var hasSeconds = false
-    /// A row that is always there and comes last.
-    var last: String?
     let save: ([Int]) -> Void
     /// What is on the page: a new or half-typed row is here but not in the settings yet.
     @Binding var rows: [Row]
     @Environment(\.palette) private var palette
 
-    static func rows(_ times: [Int]) -> [Row] { times.map { Row(seconds: $0) } }
+    /// A zero among them is "No limit".
+    static func rows(_ times: [Int]) -> [Row] { times.map { Row(seconds: $0, hasNoLimit: $0 == 0) } }
 
     var body: some View {
-        if !rows.isEmpty || last != nil {
+        if !rows.isEmpty {
             Card(padding: 0) {
-                VStack(spacing: 0) {
-                    ReorderRows(ids: rows.map(\.id), name: { id in rows.first { $0.id == id }.map { Fmt.exact($0.seconds) } ?? "" }, move: { from, to in
-                        rows.insert(rows.remove(at: from), at: to)
-                        store()
-                    }) { id in
-                        if let row = rows.first(where: { $0.id == id }) { line(row) }
-                    }
-                    if let last {
-                        if !rows.isEmpty { Divide().padding(.horizontal, 14) }
-                        Text(verbatim: last)
-                            .font(.system(size: 13, weight: .medium))
-                            .foregroundStyle(palette.secondary.color)
-                            .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
-                            .padding(.leading, 44)
-                    }
+                ReorderRows(ids: rows.map(\.id), name: { id in rows.first { $0.id == id }?.title ?? "" }, move: { from, to in
+                    rows.insert(rows.remove(at: from), at: to)
+                    store()
+                }) { id in
+                    if let row = rows.first(where: { $0.id == id }) { line(row) }
                 }
             }
         }
     }
 
+    /// Where a new row comes: as long as "No limit" is the last one, it stays the last one.
+    static func place(in rows: [Row]) -> Int { rows.last?.hasNoLimit == true ? rows.count - 1 : rows.count }
+
     /// "Add" under the list.
     static func addButton(_ rows: Binding<[Row]>, limit: Int) -> some View {
-        Button { rows.wrappedValue.append(Row(seconds: 0, isNew: true)) } label: {
+        Button { rows.wrappedValue.insert(Row(seconds: 0, isNew: true), at: place(in: rows.wrappedValue)) } label: {
             HStack(spacing: 7) {
                 Image(systemName: "plus").font(.system(size: 11, weight: .semibold))
                 Text(verbatim: L("Add"))
@@ -60,25 +55,34 @@ struct TimeList: View {
 
     private func line(_ row: Row) -> some View {
         HStack(spacing: 7) {
-            number(row, L("hours"), 3600, 24)
-            unit(L("h"))
-            number(row, L("minutes"), 60, 60, startsFocused: row.isNew)
-            unit(L("min"))
-            if hasSeconds {
-                number(row, L("seconds"), 1, 60)
-                unit(L("s"))
+            if row.hasNoLimit {
+                Text(verbatim: row.title).font(.system(size: 13, weight: .medium)).lineLimit(1).padding(.leading, 3)
+                Spacer(minLength: 0)
+            } else {
+                time(row)
             }
-            Spacer(minLength: 4)
-            Button { delete(row) } label: { Image(systemName: "xmark.circle").font(.system(size: 15)) }
-                .buttonStyle(WordButtonStyle(tone: \.secondary))
-                .disabled(rows.count <= least)
-                .opacity(rows.count <= least ? 0.4 : 1)
-                .help(L("Delete"))
-                .accessibilityLabel(Text(verbatim: L("Delete")))
         }
         .frame(height: 48)
         .accessibilityElement(children: .contain)
-        .accessibilityLabel(Text(verbatim: Fmt.exact(row.seconds)))
+        .accessibilityLabel(Text(verbatim: row.title))
+    }
+
+    @ViewBuilder private func time(_ row: Row) -> some View {
+        number(row, L("hours"), 3600, 24)
+        unit(L("h"))
+        number(row, L("minutes"), 60, 60, startsFocused: row.isNew)
+        unit(L("min"))
+        if hasSeconds {
+            number(row, L("seconds"), 1, 60)
+            unit(L("s"))
+        }
+        Spacer(minLength: 4)
+        Button { delete(row) } label: { Image(systemName: "xmark.circle").font(.system(size: 15)) }
+            .buttonStyle(WordButtonStyle(tone: \.secondary))
+            .disabled(rows.count <= least)
+            .opacity(rows.count <= least ? 0.4 : 1)
+            .help(L("Delete"))
+            .accessibilityLabel(Text(verbatim: L("Delete")))
     }
 
     private func unit(_ text: String) -> some View {
@@ -95,7 +99,8 @@ struct TimeList: View {
             }), size: .small, startsFocused: startsFocused)
     }
 
-    private func store() { save(rows.map(\.seconds)) }
+    /// A time that is still zero is not one yet.
+    private func store() { save(rows.filter { $0.seconds > 0 || $0.hasNoLimit }.map(\.seconds)) }
 
     private func delete(_ row: Row) {
         rows.removeAll { $0.id == row.id }

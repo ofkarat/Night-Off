@@ -45,6 +45,7 @@ final class Caffeine: ObservableObject {
 
     /// Also a new time while it is on: counted from this minute. 0: without a limit.
     func start(seconds: Int) {
+        if let session, session.end == nil, seconds <= 0 { return }
         let now = clock()
         last = now
         begin(Session(start: now.wall, end: seconds > 0 ? now.wall.addingTimeInterval(TimeInterval(seconds)) : nil))
