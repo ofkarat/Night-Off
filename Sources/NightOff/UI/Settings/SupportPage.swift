@@ -107,7 +107,6 @@ struct SupportSheet: View {
         private struct Face: View {
             let configuration: Configuration
             @Environment(\.palette) private var palette
-            @Environment(\.isFocused) private var isFocused
             @UIState private var isHovered = false
 
             var body: some View {
@@ -117,7 +116,6 @@ struct SupportSheet: View {
                     .frame(maxWidth: .infinity, minHeight: 46)
                     .background((configuration.isPressed ? palette.buttonPressed : isHovered ? palette.buttonHover : palette.button).color, in: shape)
                     .overlay { if palette.increased { shape.strokeBorder(palette.line.color, lineWidth: 1) } }
-                    .focusRing(shape, isFocused)
                     .contentShape(shape)
                     .onHover { isHovered = $0 }
             }

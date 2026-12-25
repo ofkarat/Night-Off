@@ -87,9 +87,6 @@ struct SettingsView: View {
                 }
             }
             .background(ThemeBackground())
-            // A click on an empty place ends the typing: no number stays chosen.
-            .contentShape(Rectangle())
-            .gesture(TapGesture().onEnded { NSApp.keyWindow?.makeFirstResponder(nil) })
         }
     }
 
@@ -165,7 +162,6 @@ private struct Sidebar: View {
             let configuration: Configuration
             let isSelected: Bool
             @Environment(\.palette) private var palette
-            @Environment(\.isFocused) private var isFocused
             @UIState private var isHovered = false
 
             var body: some View {
@@ -177,7 +173,6 @@ private struct Sidebar: View {
                     .background {
                         if isSelected { shape.fill(palette.on.gradient) } else if isHovered || configuration.isPressed { shape.fill((configuration.isPressed ? palette.buttonPressed : palette.button).color) }
                     }
-                    .focusRing(shape, isFocused)
                     .contentShape(shape)
                     .onHover { isHovered = $0 }
             }

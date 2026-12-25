@@ -49,7 +49,7 @@ import Foundation
         let changes = try String(contentsOf: repository.appendingPathComponent("CHANGELOG.md"), encoding: .utf8)
         let lines = changes.components(separatedBy: .newlines).filter { !$0.isEmpty && !$0.hasPrefix("# ") }
         equal(lines, zip(all, english).flatMap { ["## " + $0.version, $1.intro] + $1.points.map { "- **\($0.title)** \($0.text)" } })
-        equal(all.map(\.version), ["2.6.2", "2.6.1", "2.6", "2.5", "2.4", "2.3", "2.2", "2.1", "2.0", "1.0"])
+        equal(all.map(\.version), ["2.6.3", "2.6.2", "2.6.1", "2.6", "2.5", "2.4", "2.3", "2.2", "2.1", "2.0", "1.0"])
         equal(all.first?.version, try String(contentsOf: repository.appendingPathComponent("VERSION"), encoding: .utf8).trimmingCharacters(in: .whitespacesAndNewlines))
         func texts(_ story: VersionNews.Story) -> [String] { [story.intro] + story.points.flatMap { [$0.title, $0.text] } }
         for (news, original) in zip(all, english) {

@@ -32,7 +32,7 @@ struct NumberEntry: Equatable {
     }
 }
 
-/// A focusable number: digits, ▲▼, scrolling over it, Tab goes on to the next one.
+/// A number that can be typed: digits, ▲▼, scrolling over it, Tab goes on to the next one. Nothing is drawn around it, whoever has the keyboard.
 struct NumberField: View {
     enum Size {
         /// With arrows and a caption; in the panel; in a row of the settings.
@@ -108,7 +108,7 @@ struct NumberField: View {
             .padding(.leading, 8)
             .padding(.trailing, 6)
             .frame(width: width, height: size.height)
-            .modifier(FieldSurface(shape: shape, isFocused: isFocused, isHovered: isHovered))
+            .modifier(FieldSurface(shape: shape, isHovered: isHovered))
         case .medium, .small:
             Text(verbatim: format?(value) ?? String(value))
                 .font(.system(size: size == .medium ? 17 : 13, weight: size == .medium ? .semibold : .medium))
@@ -118,7 +118,7 @@ struct NumberField: View {
                 .padding(.horizontal, 4)
                 .frame(maxWidth: size == .medium ? .infinity : nil)
                 .frame(width: size == .medium ? nil : width ?? 44, height: size.height)
-                .modifier(FieldSurface(shape: shape, isFocused: isFocused, isHovered: isHovered))
+                .modifier(FieldSurface(shape: shape, isHovered: isHovered))
         }
     }
 
@@ -174,20 +174,14 @@ struct NumberField: View {
 
 private struct FieldSurface: ViewModifier {
     let shape: RoundedRectangle
-    let isFocused: Bool
     let isHovered: Bool
     @Environment(\.palette) private var palette
 
     func body(content: Content) -> some View {
         content
+            .background { if isHovered { shape.fill(palette.buttonHover.color) } }
             .background(palette.field.color, in: shape)
-            .overlay {
-                if isFocused {
-                    shape.inset(by: -1).stroke(palette.accent.color, lineWidth: 2)
-                } else if isHovered || palette.increased {
-                    shape.strokeBorder(palette.line.color, lineWidth: 1)
-                }
-            }
+            .overlay { if palette.increased { shape.strokeBorder(palette.line.color, lineWidth: 1) } }
     }
 }
 

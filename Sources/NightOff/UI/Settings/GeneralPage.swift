@@ -215,7 +215,6 @@ private struct PictureChoice<Picture: View>: View {
         let configuration: ButtonStyleConfiguration
         let isSelected: Bool
         @Environment(\.palette) private var palette
-        @Environment(\.isFocused) private var isFocused
         @UIState private var isHovered = false
 
         var body: some View {
@@ -227,7 +226,6 @@ private struct PictureChoice<Picture: View>: View {
                 .minimumScaleFactor(0.8)
                 .frame(maxWidth: .infinity)
                 .opacity(configuration.isPressed ? 0.7 : 1)
-                .focusRing(RoundedRectangle(cornerRadius: 10, style: .continuous), isFocused)
                 .contentShape(Rectangle())
                 .onHover { isHovered = $0 }
         }

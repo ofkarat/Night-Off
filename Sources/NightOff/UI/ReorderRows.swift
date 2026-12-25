@@ -96,7 +96,6 @@ struct ReorderRows<ID: Hashable, Row: View>: View {
             .onChanged { change in
                 guard let index = ids.firstIndex(of: id) else { return }
                 if dragged != id {
-                    NSApp.keyWindow?.makeFirstResponder(nil)
                     dragged = id
                     start = (index, ids.map { heights[$0] ?? 48 })
                 }

@@ -78,5 +78,11 @@ private final class TurnedWindow: NSWindow {
     override var contentMinSize: NSSize { get { super.contentMinSize } set { super.contentMinSize = raised(newValue) } }
     private func raised(_ size: NSSize) -> NSSize { NSSize(width: max(size.width, floor.width), height: max(size.height, floor.height)) }
 
+    /// A click ends the typing. The number that has been clicked takes the keyboard again by itself.
+    override func sendEvent(_ event: NSEvent) {
+        if event.type == .leftMouseDown, firstResponder !== self { makeFirstResponder(nil) }
+        super.sendEvent(event)
+    }
+
     override var windowTitlebarLayoutDirection: NSUserInterfaceLayoutDirection { Loc.isRightToLeft ? .rightToLeft : .leftToRight }
 }

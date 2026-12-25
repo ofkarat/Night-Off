@@ -43,6 +43,371 @@
  },
  "versions": [
   {
+   "version": "2.6.3",
+   "stories": {
+    "en": {
+     "intro": "I used to draw a circle around everything you touched. I would have made a strict teacher.",
+     "points": [
+      {
+       "title": "No more outlines.",
+       "text": "Press an arrow, a number or a button: nothing lights up around it and stays there until you quit. Frames are for photos."
+      }
+     ]
+    },
+    "uk": {
+     "intro": "Я обводив усе, до чого ти торкнешся. З мене вийшов би суворий учитель.",
+     "points": [
+      {
+       "title": "Жодних обводок.",
+       "text": "Натисни на стрілку, число чи кнопку: навколо більше нічого не загоряється й не висить, доки не закриєш програму. Рамки потрібні фотографіям."
+      }
+     ]
+    },
+    "ru": {
+     "intro": "Я обводил всё, до чего ты дотронешься. Из меня вышел бы строгий учитель.",
+     "points": [
+      {
+       "title": "Никаких обводок.",
+       "text": "Нажми на стрелку, число или кнопку: вокруг больше ничего не загорается и не висит, пока не закроешь программу. Рамки нужны фотографиям."
+      }
+     ]
+    },
+    "de": {
+     "intro": "Ich habe alles eingekreist, was du angefasst hast. Aus mir wäre ein strenger Lehrer geworden.",
+     "points": [
+      {
+       "title": "Keine Umrandungen mehr.",
+       "text": "Drück auf einen Pfeil, eine Zahl oder eine Taste: Drumherum leuchtet nichts mehr auf, was dann bis zum Beenden stehen bleibt. Rahmen sind für Fotos da."
+      }
+     ]
+    },
+    "fr": {
+     "intro": "J’entourais tout ce que tu touchais. J’aurais fait un professeur sévère.",
+     "points": [
+      {
+       "title": "Plus aucun contour.",
+       "text": "Appuie sur une flèche, un nombre ou un bouton : plus rien ne s’allume autour pour y rester jusqu’à la fermeture de l’app. Les cadres, c’est pour les photos."
+      }
+     ]
+    },
+    "es": {
+     "intro": "Rodeaba con un círculo todo lo que tocabas. Habría sido un profesor estricto.",
+     "points": [
+      {
+       "title": "Se acabaron los contornos.",
+       "text": "Pulsa una flecha, un número o un botón: ya nada se ilumina alrededor ni se queda ahí hasta que cierras la app. Los marcos son para las fotos."
+      }
+     ]
+    },
+    "es-419": {
+     "intro": "Encerraba en un círculo todo lo que tocabas. Habría sido un maestro estricto.",
+     "points": [
+      {
+       "title": "Se acabaron los contornos.",
+       "text": "Presiona una flecha, un número o un botón: ya nada se ilumina alrededor ni se queda ahí hasta que cierras la app. Los marcos son para las fotos."
+      }
+     ]
+    },
+    "it": {
+     "intro": "Cerchiavo tutto quello che toccavi. Sarei stato un insegnante severo.",
+     "points": [
+      {
+       "title": "Basta contorni.",
+       "text": "Premi una freccia, un numero o un pulsante: intorno non si accende più nulla che resti lì finché non chiudi l’app. Le cornici sono per le foto."
+      }
+     ]
+    },
+    "pt-BR": {
+     "intro": "Eu circulava tudo o que você tocava. Eu teria sido um professor rigoroso.",
+     "points": [
+      {
+       "title": "Chega de contornos.",
+       "text": "Aperte uma seta, um número ou um botão: nada mais acende em volta nem fica ali até você fechar o app. Molduras são para fotos."
+      }
+     ]
+    },
+    "pt-PT": {
+     "intro": "Eu punha um círculo à volta de tudo o que tocavas. Teria dado um professor severo.",
+     "points": [
+      {
+       "title": "Acabaram-se os contornos.",
+       "text": "Prime uma seta, um número ou um botão: já nada se acende à volta nem fica ali até fechares a aplicação. As molduras são para as fotografias."
+      }
+     ]
+    },
+    "nl": {
+     "intro": "Ik omcirkelde alles wat je aanraakte. Ik was vast een strenge leraar geworden.",
+     "points": [
+      {
+       "title": "Geen randen meer.",
+       "text": "Druk op een pijl, een getal of een knop: er licht niets meer omheen op en er blijft niets staan tot je de app sluit. Lijsten zijn voor foto’s."
+      }
+     ]
+    },
+    "pl": {
+     "intro": "Obrysowywałem wszystko, czego dotkniesz. Byłby ze mnie surowy nauczyciel.",
+     "points": [
+      {
+       "title": "Koniec z obwódkami.",
+       "text": "Naciśnij strzałkę, liczbę albo przycisk: nic się już wokół nie zapala i nie wisi aż do zamknięcia aplikacji. Ramki są do zdjęć."
+      }
+     ]
+    },
+    "cs": {
+     "intro": "Kroužkoval jsem všechno, na co sáhneš. Byl by ze mě přísný učitel.",
+     "points": [
+      {
+       "title": "Žádné rámečky.",
+       "text": "Stiskni šipku, číslo nebo tlačítko: kolem už se nic nerozsvítí a nezůstane tam, dokud aplikaci nezavřeš. Rámečky patří k fotkám."
+      }
+     ]
+    },
+    "sk": {
+     "intro": "Krúžkoval som všetko, čoho sa dotkneš. Bol by zo mňa prísny učiteľ.",
+     "points": [
+      {
+       "title": "Žiadne rámiky.",
+       "text": "Stlač šípku, číslo alebo tlačidlo: okolo sa už nič nerozsvieti a nezostane tam, kým apku nezavrieš. Rámiky patria k fotkám."
+      }
+     ]
+    },
+    "sl": {
+     "intro": "Obkrožil sem vse, česar se dotakneš. Iz mene bi bil strog učitelj.",
+     "points": [
+      {
+       "title": "Nič več obrob.",
+       "text": "Pritisni puščico, število ali gumb: okoli se nič več ne zasveti in ne ostane tam, dokler ne zapreš aplikacije. Okvirji so za fotografije."
+      }
+     ]
+    },
+    "hr": {
+     "intro": "Zaokruživao sam sve što dotakneš. Bio bih strog učitelj.",
+     "points": [
+      {
+       "title": "Nema više obruba.",
+       "text": "Pritisni strelicu, broj ili tipku: oko njih se više ništa ne pali i ne ostaje dok ne zatvoriš aplikaciju. Okviri su za fotografije."
+      }
+     ]
+    },
+    "hu": {
+     "intro": "Mindent bekarikáztam, amihez hozzáértél. Szigorú tanár lett volna belőlem.",
+     "points": [
+      {
+       "title": "Nincs több keret.",
+       "text": "Nyomj meg egy nyilat, számot vagy gombot: körülötte már semmi sem gyullad ki, ami aztán kilépésig ott marad. A keret a fényképekre való."
+      }
+     ]
+    },
+    "ro": {
+     "intro": "Încercuiam tot ce atingeai. Aș fi fost un profesor sever.",
+     "points": [
+      {
+       "title": "Gata cu contururile.",
+       "text": "Apasă pe o săgeată, un număr sau un buton: în jur nu se mai aprinde nimic care să rămână acolo până închizi aplicația. Ramele sunt pentru fotografii."
+      }
+     ]
+    },
+    "bg": {
+     "intro": "Ограждах всичко, до което се докоснеш. От мен щеше да излезе строг учител.",
+     "points": [
+      {
+       "title": "Никакви контури.",
+       "text": "Натисни стрелка, число или бутон: наоколо вече нищо не светва и не виси, докато не затвориш приложението. Рамките са за снимки."
+      }
+     ]
+    },
+    "el": {
+     "intro": "Κύκλωνα ό,τι άγγιζες. Θα γινόμουν αυστηρός δάσκαλος.",
+     "points": [
+      {
+       "title": "Τέλος τα περιγράμματα.",
+       "text": "Πάτησε ένα βέλος, έναν αριθμό ή ένα κουμπί: γύρω του δεν ανάβει πια τίποτα που να μένει εκεί μέχρι να κλείσεις την εφαρμογή. Τα πλαίσια είναι για τις φωτογραφίες."
+      }
+     ]
+    },
+    "tr": {
+     "intro": "Dokunduğun her şeyi daire içine alıyordum. Benden sert bir öğretmen olurdu.",
+     "points": [
+      {
+       "title": "Çerçeve yok artık.",
+       "text": "Bir oka, sayıya ya da düğmeye bas: çevresinde artık hiçbir şey yanmıyor ve uygulama kapanana kadar orada kalmıyor. Çerçeveler fotoğraflar içindir."
+      }
+     ]
+    },
+    "sv": {
+     "intro": "Jag ringade in allt du rörde vid. Jag hade blivit en sträng lärare.",
+     "points": [
+      {
+       "title": "Inga fler ramar.",
+       "text": "Tryck på en pil, en siffra eller en knapp: inget lyser längre upp runt om och blir kvar tills du avslutar. Ramar är till för foton."
+      }
+     ]
+    },
+    "da": {
+     "intro": "Jeg satte en ring om alt, hvad du rørte ved. Jeg var blevet en streng lærer.",
+     "points": [
+      {
+       "title": "Ikke flere rammer.",
+       "text": "Tryk på en pil, et tal eller en knap: Der lyser ikke længere noget op omkring den, som bliver hængende, til du slutter. Rammer er til fotos."
+      }
+     ]
+    },
+    "nb": {
+     "intro": "Jeg satte ring rundt alt du tok på. Jeg ville blitt en streng lærer.",
+     "points": [
+      {
+       "title": "Ingen flere rammer.",
+       "text": "Trykk på en pil, et tall eller en knapp: Ingenting lyser opp rundt den lenger og blir hengende til du avslutter. Rammer er for bilder."
+      }
+     ]
+    },
+    "fi": {
+     "intro": "Ympyröin kaiken, mihin koskit. Minusta olisi tullut ankara opettaja.",
+     "points": [
+      {
+       "title": "Ei enää kehyksiä.",
+       "text": "Paina nuolta, lukua tai painiketta: ympärille ei enää syty mitään, mikä jäisi siihen lopettamiseen asti. Kehykset ovat valokuvia varten."
+      }
+     ]
+    },
+    "et": {
+     "intro": "Ma tõmbasin ringi ümber kõigele, mida puudutasid. Minust oleks saanud range õpetaja.",
+     "points": [
+      {
+       "title": "Ei mingeid raame.",
+       "text": "Vajuta noolt, arvu või nuppu: selle ümber ei sütti enam midagi, mis jääks sinna kuni rakenduse sulgemiseni. Raamid on fotode jaoks."
+      }
+     ]
+    },
+    "lv": {
+     "intro": "Es apvilku visu, kam pieskāries. No manis būtu iznācis stingrs skolotājs.",
+     "points": [
+      {
+       "title": "Nekādu apmaļu.",
+       "text": "Nospied bultiņu, skaitli vai pogu: apkārt vairs nekas neiedegas un nepaliek, līdz aizver lietotni. Rāmīši ir fotogrāfijām."
+      }
+     ]
+    },
+    "lt": {
+     "intro": "Apvesdavau viską, prie ko prisiliesi. Iš manęs būtų išėjęs griežtas mokytojas.",
+     "points": [
+      {
+       "title": "Jokių apvadų.",
+       "text": "Paspausk rodyklę, skaičių ar mygtuką: aplink niekas nebeužsidega ir nelieka, kol uždarysi programą. Rėmeliai skirti nuotraukoms."
+      }
+     ]
+    },
+    "ca": {
+     "intro": "Encerclava tot el que tocaves. Hauria estat un professor estricte.",
+     "points": [
+      {
+       "title": "S’han acabat els contorns.",
+       "text": "Prem una fletxa, un número o un botó: ja no s’il·lumina res al voltant ni s’hi queda fins que tanques l’app. Els marcs són per a les fotos."
+      }
+     ]
+    },
+    "ja": {
+     "intro": "触れたものを何でも丸で囲んでいました。きっと厳しい先生になれたでしょう。",
+     "points": [
+      {
+       "title": "枠はもう出ません。",
+       "text": "矢印、数字、ボタンを押しても、まわりに枠が光って終了まで残ることはありません。額縁は写真のためのものです。"
+      }
+     ]
+    },
+    "ko": {
+     "intro": "손대는 곳마다 동그라미를 치고 있었어요. 엄한 선생님이 됐을 거예요.",
+     "points": [
+      {
+       "title": "테두리는 이제 없어요.",
+       "text": "화살표, 숫자, 버튼을 눌러도 둘레에 테두리가 켜져서 종료할 때까지 남는 일이 없어요. 액자는 사진에나 어울리죠."
+      }
+     ]
+    },
+    "zh-Hans": {
+     "intro": "以前你碰到什么，我就圈什么。我当老师一定很严格。",
+     "points": [
+      {
+       "title": "不再有边框。",
+       "text": "点箭头、数字或按钮，周围不会再亮起一圈边框，一直留到退出App。相框还是留给照片吧。"
+      }
+     ]
+    },
+    "zh-Hant": {
+     "intro": "以前你碰到什麼，我就圈什麼。我當老師一定很嚴格。",
+     "points": [
+      {
+       "title": "不再有外框。",
+       "text": "按箭頭、數字或按鈕，周圍不會再亮起一圈外框，一直留到結束App。相框還是留給照片吧。"
+      }
+     ]
+    },
+    "vi": {
+     "intro": "Trước đây bạn chạm vào đâu là tôi khoanh tròn ở đó. Tôi mà làm thầy giáo thì nghiêm lắm.",
+     "points": [
+      {
+       "title": "Không còn đường viền.",
+       "text": "Nhấn mũi tên, con số hay nút: xung quanh không còn gì sáng lên rồi nằm lì ở đó cho đến khi bạn thoát ứng dụng. Khung là để dành cho ảnh."
+      }
+     ]
+    },
+    "th": {
+     "intro": "เมื่อก่อนคุณแตะตรงไหน ผมก็วงกลมตรงนั้น ถ้าเป็นครูผมคงดุน่าดู",
+     "points": [
+      {
+       "title": "ไม่มีกรอบอีกแล้ว",
+       "text": "กดลูกศร ตัวเลข หรือปุ่มได้เลย จะไม่มีอะไรสว่างขึ้นรอบ ๆ แล้วค้างอยู่จนกว่าจะออกจากแอป กรอบมีไว้ใส่รูปถ่าย"
+      }
+     ]
+    },
+    "id": {
+     "intro": "Dulu semua yang kamu sentuh saya lingkari. Saya pasti jadi guru yang galak.",
+     "points": [
+      {
+       "title": "Tak ada lagi garis tepi.",
+       "text": "Tekan panah, angka, atau tombol: tak ada lagi yang menyala di sekelilingnya dan bertahan sampai app ditutup. Bingkai itu untuk foto."
+      }
+     ]
+    },
+    "ms": {
+     "intro": "Dulu semua yang awak sentuh saya bulatkan. Saya pasti menjadi guru yang garang.",
+     "points": [
+      {
+       "title": "Tiada lagi garisan tepi.",
+       "text": "Tekan anak panah, nombor atau butang: tiada lagi yang menyala di sekelilingnya dan kekal di situ sehingga app ditutup. Bingkai adalah untuk foto."
+      }
+     ]
+    },
+    "hi": {
+     "intro": "तुम जिसे भी छूते थे, मैं उस पर घेरा बना देता था। मैं सख़्त अध्यापक बनता।",
+     "points": [
+      {
+       "title": "अब कोई घेरा नहीं।",
+       "text": "तीर, संख्या या बटन दबाओ: अब उसके चारों ओर कुछ नहीं जलता जो ऐप बंद होने तक वहीं टिका रहे। फ़्रेम तो तस्वीरों के लिए होते हैं।"
+      }
+     ]
+    },
+    "ar": {
+     "intro": "كنت أرسم دائرة حول كل ما تلمسه. كنت سأصبح معلّمًا صارمًا.",
+     "points": [
+      {
+       "title": "لا إطارات بعد الآن.",
+       "text": "اضغط على سهم أو رقم أو زر: لن يضيء حوله شيء ويبقى هناك حتى تغلق التطبيق. الإطارات للصور."
+      }
+     ]
+    },
+    "he": {
+     "intro": "הקפתי בעיגול כל דבר שנגעת בו. היה יוצא ממני מורה קפדן.",
+     "points": [
+      {
+       "title": "אין יותר מסגרות.",
+       "text": "לוחצים על חץ, מספר או כפתור, ושום דבר כבר לא נדלק מסביב ונשאר שם עד שסוגרים את היישום. מסגרות הן לתמונות."
+      }
+     ]
+    }
+   }
+  },
+  {
    "version": "2.6.2",
    "stories": {
     "en": {

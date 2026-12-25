@@ -131,7 +131,6 @@ private struct CupButtonStyle: ButtonStyle {
         let configuration: Configuration
         let isOn: Bool
         @Environment(\.palette) private var palette
-        @Environment(\.isFocused) private var isFocused
         @UIState private var isHovered = false
 
         var body: some View {
@@ -146,7 +145,6 @@ private struct CupButtonStyle: ButtonStyle {
                         Circle().strokeBorder(palette.line.color, lineWidth: 1)
                     }
                 }
-                .focusRing(Circle(), isFocused)
                 .contentShape(Circle())
                 .onHover { isHovered = $0 }
         }

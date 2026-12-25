@@ -191,7 +191,6 @@ private struct MenuBuilder: View {
             let configuration: Configuration
             let isSelected: Bool
             @Environment(\.palette) private var palette
-            @Environment(\.isFocused) private var isFocused
             @UIState private var isHovered = false
 
             var body: some View {
@@ -201,7 +200,6 @@ private struct MenuBuilder: View {
                     .frame(maxWidth: 58, minHeight: 36)
                     .background((configuration.isPressed ? palette.buttonPressed : isHovered ? palette.buttonHover : palette.button).color, in: shape)
                     .overlay { if isSelected { shape.inset(by: 1).stroke(palette.accent.color, lineWidth: 2) } }
-                    .focusRing(shape, isFocused)
                     .contentShape(shape)
                     .onHover { isHovered = $0 }
             }

@@ -4,7 +4,7 @@ import AppKit
 import SwiftUI
 
 // The controls of all windows, drawn in the colors of the theme. Each one has all its states:
-// usual, under the pointer, pressed, chosen, inactive and with the keyboard focus.
+// usual, under the pointer, pressed, chosen and inactive. Nothing is ever outlined because it has been pressed.
 
 // MARK: - Surfaces
 
@@ -50,25 +50,6 @@ struct Divide: View {
     var body: some View { palette.line.color.frame(height: 1).accessibilityHidden(true) }
 }
 
-// MARK: - Keyboard focus
-
-/// The ring around the control the keyboard works with.
-private struct FocusRing<S: InsettableShape>: ViewModifier {
-    let shape: S
-    let isOn: Bool
-    @Environment(\.palette) private var palette
-
-    func body(content: Content) -> some View {
-        content.overlay {
-            if isOn { shape.inset(by: -3).stroke(palette.accent.color, lineWidth: 2) }
-        }
-    }
-}
-
-extension View {
-    func focusRing<S: InsettableShape>(_ shape: S, _ isOn: Bool) -> some View { modifier(FocusRing(shape: shape, isOn: isOn)) }
-}
-
 // MARK: - Buttons
 
 /// "Start", and the main button of a page or a sheet.
@@ -88,7 +69,6 @@ struct StartButtonStyle: ButtonStyle {
         let quiet: Bool
         @Environment(\.palette) private var palette
         @Environment(\.isEnabled) private var isEnabled
-        @Environment(\.isFocused) private var isFocused
         @UIState private var isHovered = false
 
         var body: some View {
@@ -108,7 +88,6 @@ struct StartButtonStyle: ButtonStyle {
                     }
                 }
                 .overlay { if quiet || palette.increased { Capsule().strokeBorder(palette.line.color, lineWidth: 1) } }
-                .focusRing(Capsule(), isFocused)
                 .contentShape(Capsule())
                 .onHover { isHovered = $0 }
         }
@@ -140,7 +119,6 @@ struct ChipButtonStyle: ButtonStyle {
         let margin: CGFloat
         @Environment(\.palette) private var palette
         @Environment(\.isEnabled) private var isEnabled
-        @Environment(\.isFocused) private var isFocused
         @UIState private var isHovered = false
 
         /// While there is nothing to press, it is as gray as the others.
@@ -164,7 +142,6 @@ struct ChipButtonStyle: ButtonStyle {
                     }
                 }
                 .overlay { if bordered || palette.increased { Capsule().strokeBorder(palette.line.color, lineWidth: 1) } }
-                .focusRing(Capsule(), isFocused)
                 .contentShape(Capsule())
                 .onHover { isHovered = $0 }
         }
@@ -192,7 +169,6 @@ struct RoundButtonStyle: ButtonStyle {
         let isSwitch: Bool
         @Environment(\.palette) private var palette
         @Environment(\.isEnabled) private var isEnabled
-        @Environment(\.isFocused) private var isFocused
         @UIState private var isHovered = false
 
         var body: some View {
@@ -208,7 +184,6 @@ struct RoundButtonStyle: ButtonStyle {
                     }
                 }
                 .overlay { if palette.increased { Circle().strokeBorder(palette.line.color, lineWidth: 1) } }
-                .focusRing(Circle(), isFocused)
                 .contentShape(Circle())
                 .onHover { isHovered = $0 }
         }
@@ -226,14 +201,12 @@ struct WordButtonStyle: ButtonStyle {
         let tone: KeyPath<Palette, Tone>
         @Environment(\.palette) private var palette
         @Environment(\.isEnabled) private var isEnabled
-        @Environment(\.isFocused) private var isFocused
         @UIState private var isHovered = false
 
         var body: some View {
             configuration.label
                 .foregroundStyle((isEnabled ? isHovered ? palette.text : palette[keyPath: tone] : palette.secondary).color)
                 .opacity(configuration.isPressed ? 0.7 : 1)
-                .focusRing(RoundedRectangle(cornerRadius: 4, style: .continuous), isFocused)
                 .contentShape(Rectangle())
                 .onHover { isHovered = $0 && isEnabled }
         }
@@ -247,14 +220,12 @@ struct RowButtonStyle: ButtonStyle {
     private struct Face: View {
         let configuration: Configuration
         @Environment(\.palette) private var palette
-        @Environment(\.isFocused) private var isFocused
         @UIState private var isHovered = false
 
         var body: some View {
             let shape = RoundedRectangle(cornerRadius: 9, style: .continuous)
             configuration.label
                 .background { if isHovered || configuration.isPressed { shape.fill((configuration.isPressed ? palette.buttonPressed : palette.button).color).padding(.vertical, 3).padding(.horizontal, -4) } }
-                .focusRing(shape, isFocused)
                 .contentShape(shape)
                 .onHover { isHovered = $0 }
         }
@@ -305,7 +276,6 @@ struct Segments<Value: Hashable>: View {
         let configuration: ButtonStyleConfiguration
         let selected: Bool
         @Environment(\.palette) private var palette
-        @Environment(\.isFocused) private var isFocused
         @UIState private var isHovered = false
 
         var body: some View {
@@ -323,7 +293,6 @@ struct Segments<Value: Hashable>: View {
                     }
                 }
                 .opacity(configuration.isPressed && !selected ? 0.7 : 1)
-                .focusRing(Capsule(), isFocused)
                 .contentShape(Capsule())
                 .onHover { isHovered = $0 }
         }
@@ -348,7 +317,6 @@ struct ThemeToggleStyle: ToggleStyle {
         let isPressed: Bool
         @Environment(\.palette) private var palette
         @Environment(\.isEnabled) private var isEnabled
-        @Environment(\.isFocused) private var isFocused
         @Environment(\.accessibilityReduceMotion) private var reduceMotion
         @UIState private var isHovered = false
 
@@ -364,7 +332,6 @@ struct ThemeToggleStyle: ToggleStyle {
                 }
                 .frame(width: 38, height: 22)
                 .opacity(isEnabled ? 1 : 0.45)
-                .focusRing(Capsule(), isFocused)
                 .contentShape(Capsule())
                 .animation(reduceMotion ? nil : .easeOut(duration: 0.15), value: isOn)
                 .onHover { isHovered = $0 }
@@ -384,7 +351,6 @@ struct ThemeSlider: View {
     @Environment(\.palette) private var palette
     @Environment(\.layoutDirection) private var direction
     @Environment(\.isEnabled) private var isEnabled
-    @FocusState private var isFocused: Bool
     private static let knob: CGFloat = 18, line: CGFloat = 5
 
     var body: some View {
@@ -398,7 +364,6 @@ struct ThemeSlider: View {
                     .shadow(color: .black.opacity(0.3), radius: 1.5, y: 0.5)
                     .overlay { if palette.increased { Circle().strokeBorder(palette.line.color, lineWidth: 1) } }
                     .frame(width: Self.knob, height: Self.knob)
-                    .focusRing(Circle(), isFocused)
                     .offset(x: room * share)
             }
             .frame(maxHeight: .infinity)
@@ -413,8 +378,6 @@ struct ThemeSlider: View {
         }
         .frame(height: 28)
         .focusable(true, interactions: .activate)
-        .focused($isFocused)
-        .focusEffectDisabled()
         .onMoveCommand { move in
             switch move {
             case .left: set(value + (direction == .rightToLeft ? 1 : -1))
@@ -476,7 +439,6 @@ struct PopUp<Value: Hashable>: View {
     private struct Face: View {
         let configuration: ButtonStyleConfiguration
         @Environment(\.palette) private var palette
-        @Environment(\.isFocused) private var isFocused
         @UIState private var isHovered = false
 
         var body: some View {
@@ -487,7 +449,6 @@ struct PopUp<Value: Hashable>: View {
                 .frame(minHeight: 28)
                 .background((configuration.isPressed ? palette.buttonPressed : isHovered ? palette.buttonHover : palette.button).color, in: shape)
                 .overlay { if palette.increased { shape.strokeBorder(palette.line.color, lineWidth: 1) } }
-                .focusRing(shape, isFocused)
                 .contentShape(shape)
                 .onHover { isHovered = $0 }
         }

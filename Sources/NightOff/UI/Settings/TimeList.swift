@@ -29,8 +29,9 @@ struct TimeList: View {
         if !rows.isEmpty {
             Card(padding: 0) {
                 ReorderRows(ids: rows.map(\.id), name: { id in rows.first { $0.id == id }?.title ?? "" }, move: { from, to in
-                    rows.insert(rows.remove(at: from), at: to)
-                    store()
+                    var new = rows
+                    new.insert(new.remove(at: from), at: to)
+                    change(new)
                 }) { id in
                     if let row = rows.first(where: { $0.id == id }) { line(row) }
                 }
@@ -93,17 +94,19 @@ struct TimeList: View {
         NumberField(title: title, range: 0...(count - 1), value: Binding(
             get: { row.seconds / size % count },
             set: { value in
-                guard let index = rows.firstIndex(where: { $0.id == row.id }) else { return }
-                rows[index].seconds += (value - rows[index].seconds / size % count) * size
-                store()
+                var new = rows
+                guard let index = new.firstIndex(where: { $0.id == row.id }) else { return }
+                new[index].seconds += (value - new[index].seconds / size % count) * size
+                change(new)
             }), size: .small, startsFocused: startsFocused)
     }
 
-    /// A time that is still zero is not one yet.
-    private func store() { save(rows.filter { $0.seconds > 0 || $0.hasNoLimit }.map(\.seconds)) }
-
-    private func delete(_ row: Row) {
-        rows.removeAll { $0.id == row.id }
-        store()
+    /// Shows and saves the same rows: while a key is being handled, "rows" still gives back what it was before.
+    private func change(_ new: [Row]) {
+        rows = new
+        // A time that is still zero is not one yet.
+        save(new.filter { $0.seconds > 0 || $0.hasNoLimit }.map(\.seconds))
     }
+
+    private func delete(_ row: Row) { change(rows.filter { $0.id != row.id }) }
 }

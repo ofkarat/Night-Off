@@ -121,7 +121,6 @@ struct CalendarView: View {
         let size: CGFloat
         @Environment(\.palette) private var palette
         @Environment(\.isEnabled) private var isEnabled
-        @Environment(\.isFocused) private var isFocused
         @UIState private var isHovered = false
 
         var body: some View {
@@ -138,7 +137,6 @@ struct CalendarView: View {
                         Capsule().fill((configuration.isPressed ? palette.buttonPressed : palette.buttonHover).color)
                     }
                 }
-                .focusRing(Capsule(), isFocused)
                 .contentShape(Capsule())
                 .onHover { isHovered = $0 }
         }

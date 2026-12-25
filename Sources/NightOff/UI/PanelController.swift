@@ -115,10 +115,13 @@ final class PanelController {
         override var canBecomeMain: Bool { false }
         override func cancelOperation(_ sender: Any?) { onCancel?() }
 
-        /// Next to the panel there is nothing but its shadow: a click there is a click elsewhere.
+        /// Next to the panel there is nothing but its shadow: a click there is a click elsewhere. On the panel a click ends the typing.
         override func sendEvent(_ event: NSEvent) {
-            let isClick = [.leftMouseDown, .rightMouseDown, .otherMouseDown].contains(event.type)
-            if isClick, !face.contains(convertPoint(toScreen: event.locationInWindow)) { onCancel?() } else { super.sendEvent(event) }
+            if [.leftMouseDown, .rightMouseDown, .otherMouseDown].contains(event.type) {
+                guard face.contains(convertPoint(toScreen: event.locationInWindow)) else { onCancel?(); return }
+                if firstResponder !== self { makeFirstResponder(nil) }
+            }
+            super.sendEvent(event)
         }
     }
 

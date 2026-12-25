@@ -385,7 +385,6 @@ private struct FallAsleepStyle: ButtonStyle {
         let wide: Bool
         @Environment(\.palette) private var palette
         @Environment(\.isEnabled) private var isEnabled
-        @Environment(\.isFocused) private var isFocused
         @UIState private var isHovered = false
 
         var body: some View {
@@ -401,7 +400,6 @@ private struct FallAsleepStyle: ButtonStyle {
                 .frame(height: wide ? 40 : 37)
                 .background((isEnabled ? palette.start : [palette.button]).gradient.brightness(configuration.isPressed ? -0.07 : isHovered && isEnabled ? 0.035 : 0))
                 .clipShape(shape)
-                .focusRing(shape, isFocused)
                 .contentShape(shape)
                 .onHover { isHovered = $0 }
         }
@@ -417,7 +415,6 @@ private struct TimeButtonStyle: ButtonStyle {
         let configuration: Configuration
         let height: CGFloat
         @Environment(\.palette) private var palette
-        @Environment(\.isFocused) private var isFocused
         @UIState private var isHovered = false
 
         var body: some View {
@@ -428,8 +425,7 @@ private struct TimeButtonStyle: ButtonStyle {
                 .padding(.horizontal, 5)
                 .frame(maxWidth: .infinity, minHeight: height)
                 .background((configuration.isPressed ? palette.buttonPressed : isHovered ? palette.buttonHover : palette.button).color, in: shape)
-                .overlay { if isHovered || palette.increased { shape.strokeBorder((palette.increased ? palette.line : palette.accent).color, lineWidth: 1) } }
-                .focusRing(shape, isFocused)
+                .overlay { if palette.increased { shape.strokeBorder(palette.line.color, lineWidth: 1) } }
                 .contentShape(shape)
                 .onHover { isHovered = $0 }
         }

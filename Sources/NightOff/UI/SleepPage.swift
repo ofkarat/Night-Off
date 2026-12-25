@@ -213,14 +213,12 @@ private struct TimeCards: View {
         private struct Face: View {
             let configuration: Configuration
             @Environment(\.palette) private var palette
-            @Environment(\.isFocused) private var isFocused
             @UIState private var isHovered = false
 
             var body: some View {
                 let shape = RoundedRectangle(cornerRadius: 10, style: .continuous)
                 configuration.label
                     .background { if isHovered || configuration.isPressed { shape.fill((configuration.isPressed ? palette.buttonPressed : palette.button).color) } }
-                    .focusRing(shape, isFocused)
                     .contentShape(shape)
                     .onHover { isHovered = $0 }
             }

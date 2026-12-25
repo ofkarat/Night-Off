@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.6.3
+
+I used to draw a circle around everything you touched. I would have made a strict teacher.
+
+- **No more outlines.** Press an arrow, a number or a button: nothing lights up around it and stays there until you quit. Frames are for photos.
+
 ## 2.6.2
 
 It was little things that kept me awake, not the caffeine.
